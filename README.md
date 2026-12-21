@@ -1,10 +1,3 @@
----
-title: Job Source Agent
-emoji: 🔎
-sdk: docker
-app_port: 7860
----
-
 # LinkedIn Job Source Agent
 
 Give it a LinkedIn job posting URL. It finds the company, the company's website, its careers
@@ -17,6 +10,10 @@ https://www.linkedin.com/jobs/view/4427787182/
 ```
 
 Jobnova take-home, Part 2.
+
+**Live demo:** https://job-source-agent-6le4.onrender.com (single URL or a batch of up to 10).
+It runs on Render's free plan, so read [the deployed version](#the-deployed-version) before judging it:
+the first request after idle takes about a minute, and it works without the headless browser.
 
 ---
 
@@ -92,22 +89,24 @@ API, or links to several job ads on the page).
 | Tuning | `data/test_urls.txt` | 15/20 (75%) | used to develop the agent, so not an unbiased measure |
 | Held-out 1 | `data/final_urls.txt` | 14/20 (70%) | first unseen set |
 | Held-out 2 | `data/final2_urls.txt` | 9/20 (45%) | many large enterprise portals; exposed generic gaps (unknown job boards, parked domains, slow JS sites), which were then fixed |
-| **Held-out 3** | `data/final3_urls.txt` | **16/20 (80%)** | after those fixes; see the manual check below |
+| Held-out 3 | `data/final3_urls.txt` | 16/20 (80%) | after those fixes; manual check 14–15/20 right |
 | Held-out 4 | `data/final4_urls.txt` | 14/20 (70%) | careers page reached 18/20; manual check 13/20 right; exposed 3 bugs, fixed afterwards |
 | Held-out 5 (40 URLs) | `data/final_40_urls.txt` | 30/40 (75%) | careers page reached 34/40 (85%); manual check 24–26/40 right; 4 false successes from bugs, fixed afterwards |
-| Same 40 URLs, final code | `data/final_40_urls.txt` | 29/40 (72%) | careers page reached 33/40 (82%); manual check 27–28/40 right (68–70%); no earlier-correct company lost |
+| **Same 40 URLs, final code** | `data/final_40_urls.txt` | **29/40 (72%)** | careers page reached 33/40 (82%); manual check 27–28/40 right (68–70%); no earlier-correct company lost |
 
 Every run's report, CSV, full per-URL traces and terminal output are in [`evaluation/`](evaluation/).
 
-**Manual check of the final run.** Every result was opened by hand: 14 of the 16 verified answers are clearly right;
-1 is a regional board that doesn't list the LinkedIn job (Xebia APAC); 1 was wrong (a Recruitee analytics host taken
-for a job board, since fixed). So **14–15/20 (70–75%) correct** on a set the agent had never seen. Of the
-4 non-successes: 1 was LinkedIn rate-limiting (HTTP 429), 1 a website behind a bot wall, and 2 were careers pages whose
-job lists the agent reached but couldn't confirm.
+**Manual check of the final run.** Every result of the final 40-URL run was opened by hand
+([`manual_check.md`](evaluation/7-final40-fixed-20261221-181137/manual_check.md)): 27 of the 29 verified answers are
+clearly right, 1 is a sub-list of the right site (Goodstart: traineeships rather than all jobs) and 1 is wrong
+(Simplicity: a single apprenticeship ad taken for the list). So **27–28/40 (68–70%) correct**, and the agent reached
+the right careers page for 33/40. Of the 11 non-successes: 3 companies had no usable website on LinkedIn and none
+was found another way, 4 sites had no careers link it could follow (two are recruitment agencies), and 4 were careers pages
+whose job lists it reached but couldn't confirm.
 
 Why the runs vary: with 20 URLs, one set can easily be 20+ points away from another, depending on how many large
-enterprise portals (heavy JavaScript, custom job systems) it contains. Across all three held-out sets the agent
-identified the company on LinkedIn for 59/60 postings and found the company website for 58/60.
+enterprise portals (heavy JavaScript, custom job systems) it contains. In the final run the agent identified the company
+on LinkedIn for 40/40 postings and found the company website for 37/40.
 
 So nearly all failures are in the last step, on careers sites that load their job list with JavaScript widgets the rules can't see. That is where the optional
 LLM web agent (set `ANTHROPIC_API_KEY`) is meant to help.
@@ -163,28 +162,43 @@ judgment beats rules. Its choice is still checked by the same job-list test befo
 
 ## Deploying (for the "deployed website URL")
 
-The `Dockerfile` runs the web app with Chromium included. Any of these work:
+The `Dockerfile` runs the web app (FastAPI + uvicorn) with Chromium included and listens on `$PORT`.
 
-**Hugging Face Spaces (free, 16 GB RAM, easiest):** create a new Space → SDK "Docker" → push this
-folder to it. This README already starts with the block Hugging Face needs:
+### The deployed version
+
+The live demo runs on **Render's free plan** (0.1 CPU, 512 MB RAM), deployed straight from this repo
+with the Dockerfile and one environment variable, `USE_BROWSER=never`. Compared with running it locally:
+
+* **No headless browser.** 512 MB isn't enough for Chromium, so pages that load their jobs with
+  JavaScript can only be read through the links and job-board URLs in their HTML. Example: for the
+  Harvey job it returns `harvey.ai/careers` (marked "careers page found, job list not confirmed"),
+  while the local version also reads the 300+ jobs the page loads and reports the Ashby board.
+  Supercell and Epidemic Sound, for example, are fully verified on the deployed version too.
+* **LinkedIn sometimes blocks cloud servers.** It occasionally answers Render's IPs with HTTP 999
+  for company pages. The agent then falls back to guessing and searching for the website, which is
+  less reliable. Setting `LINKEDIN_PROXY_URL` to a residential proxy avoids this.
+* **Cold starts.** Free services sleep after 15 minutes without traffic; the first request wakes it
+  (about a minute).
+
+The evaluation results above were all produced with the full version on a home connection.
+
+### Deploying your own copy
+
+* **Render:** New → Web Service → this repo → language Docker → set `USE_BROWSER=never` on the free
+  plan, or leave it at `auto` on a plan with at least 1 GB of RAM.
+* **Railway / Fly.io / any Docker host:** same Dockerfile; they set `PORT` themselves.
+* **Hugging Face Spaces** (Docker SDK, now a paid feature): add this block at the top of the Space's
+  README, then push the repo to the Space:
 
 ```yaml
 ---
 title: Job Source Agent
-emoji: 🔎
 sdk: docker
 app_port: 7860
 ---
 ```
 
-Add `ANTHROPIC_API_KEY` (optional) under the Space's Settings → Secrets.
-
-**Render / Railway / Fly.io:** deploy from the repo with the Dockerfile; they set `PORT`
-themselves. Use at least 1 GB of RAM for the headless browser (on 512 MB, set `USE_BROWSER=never`).
-
-**LinkedIn from cloud servers:** LinkedIn sometimes answers datacenter IPs with an auth wall or
-HTTP 999. If the deployed app reports "LinkedIn blocked", set `LINKEDIN_PROXY_URL` to a residential
-proxy (only LinkedIn traffic goes through it). Running from your own machine usually isn't affected.
+`ANTHROPIC_API_KEY` is optional everywhere (it enables the last-resort LLM step).
 
 ## Settings
 
