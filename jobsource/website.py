@@ -153,6 +153,10 @@ def domain_candidates(company: str, company_linkedin_url: str = "") -> list[str]
     cc = re.match(r"https?://([a-z]{2})\.linkedin\.com", company_linkedin_url or "")
     tlds = ([_COUNTRY_TLD[cc.group(1)]] if cc and cc.group(1) in _COUNTRY_TLD else []) + ["com", "io", "ai", "co"]
     out = []
+    # A LinkedIn slug like "harvey-ai" or "acme-io" usually spells the real domain: try harvey.ai first
+    raw = [t for t in re.split(r"[-_]+", m.group(1).lower()) if t] if m else []
+    if len(raw) >= 2 and raw[-1] in ("ai", "io", "app", "co", "com", "dev", "tech", "so", "xyz", "net", "org"):
+        out.append(f"https://{''.join(raw[:-1])}.{raw[-1]}/")
     for b in bases[:3]:
         for t in tlds:
             u = f"https://{b}.{t}/"

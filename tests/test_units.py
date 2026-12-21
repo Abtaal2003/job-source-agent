@@ -230,3 +230,9 @@ def test_umlauts_and_distinctive_tokens():
     assert name_matches_page("Mühlbauer Group", "Mühlbauer Group | Home", "")
     assert distinctive_token_in("Krankenhaus Düren", "www.artemed-klinikum-dueren.de")
     assert not distinctive_token_in("Far East Organization", "www.sap.com", "SAP Software Solutions")
+
+
+def test_linkedin_slug_tld_hint_comes_first():
+    from jobsource.website import domain_candidates
+    c = domain_candidates("Harvey", "https://www.linkedin.com/company/harvey-ai")
+    assert c[0] == "https://harvey.ai/"
