@@ -1,0 +1,113 @@
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run pytest -q
+................................................................................................    [100%]
+============================================ warnings summary ============================================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+96 passed, 1 warning in 20.87s
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python scripts/sample_linkedin_urls.py --n 40 --seed 6066 --out data/final_40_urls.txt
+  (LinkedIn answered HTTP 429; slowing down)
+  'operations' in France: 0 jobs, 0 companies so far
+  'data scientist' in Finland: 10 jobs, 3 companies so far
+  'sales' in Singapore: 10 jobs, 6 companies so far
+  'backend' in France: 10 jobs, 9 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'data scientist' in Singapore: 0 jobs, 9 companies so far
+  'customer success' in United Kingdom: 10 jobs, 12 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'product manager' in Australia: 0 jobs, 12 companies so far
+  'accountant' in Sweden: 10 jobs, 15 companies so far
+  'nurse' in Germany: 10 jobs, 18 companies so far
+  'devops' in United Kingdom: 10 jobs, 21 companies so far
+  'frontend' in Germany: 10 jobs, 24 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'marketing' in Ireland: 0 jobs, 24 companies so far
+  'sales' in Sweden: 10 jobs, 27 companies so far
+  'data scientist' in Ireland: 10 jobs, 30 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'legal counsel' in Finland: 0 jobs, 30 companies so far
+  'customer success' in Australia: 10 jobs, 33 companies so far
+  'data scientist' in Remote: 10 jobs, 36 companies so far
+  'machine learning' in Germany: 10 jobs, 39 companies so far
+  'product manager' in Sweden: 10 jobs, 42 companies so far
+  'recruiter' in Finland: 10 jobs, 45 companies so far
+  'product manager' in Ireland: 10 jobs, 47 companies so far
+  'devops' in Sweden: 10 jobs, 50 companies so far
+  'recruiter' in Australia: 10 jobs, 53 companies so far
+  'data scientist' in Netherlands: 10 jobs, 56 companies so far
+  'analyst' in France: 10 jobs, 59 companies so far
+  'operations' in Canada: 10 jobs, 62 companies so far
+  'machine learning' in Remote: 10 jobs, 65 companies so far
+  'recruiter' in Ireland: 10 jobs, 68 companies so far
+  'analyst' in Sweden: 10 jobs, 71 companies so far
+  'accountant' in Australia: 10 jobs, 74 companies so far
+  'legal counsel' in United Kingdom: 10 jobs, 77 companies so far
+  'designer' in Remote: 10 jobs, 80 companies so far
+  'designer' in Germany: 10 jobs, 83 companies so far
+  'analyst' in Singapore: 10 jobs, 85 companies so far
+  'hr' in Singapore: 10 jobs, 88 companies so far
+  'frontend' in Australia: 10 jobs, 91 companies so far
+  'product manager' in Finland: 10 jobs, 94 companies so far
+  'machine learning' in Australia: 10 jobs, 97 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'customer success' in Canada: 0 jobs, 97 companies so far
+  'legal counsel' in Ireland: 10 jobs, 100 companies so far
+  'operations' in Germany: 10 jobs, 103 companies so far
+  'product manager' in United Kingdom: 10 jobs, 106 companies so far
+  'nurse' in Ireland: 10 jobs, 109 companies so far
+  'sales' in Australia: 10 jobs, 112 companies so far
+  'marketing' in Netherlands: 10 jobs, 115 companies so far
+  'sales' in Germany: 10 jobs, 118 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'legal counsel' in Remote: 0 jobs, 118 companies so far
+  'operations' in United Kingdom: 10 jobs, 121 companies so far
+
+Wrote 40 random job URLs to data/final_40_urls.txt
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python -m jobsource.eval data/final_40_urls.txt
+Running the agent on 40 LinkedIn job URLs (concurrency 3)
+
+ 1/40 OK  Eitech SE                    https://etb-ellarm.teamtailor.com/jobs  (9.73s)
+ 2/40 OK  BluMetric                    https://blumetric.bamboohr.com/careers  (13.03s)
+ 3/40 OK  Auto & General Australia     https://www.autogeneral.com.au/careers/  (35.59s)
+ 4/40 ~   Autohaus AHG Gruppe – AHG Gm https://ahg-online.de/karriere-ausbildung/  (39.06s)
+ 5/40 OK  Goodstart Early Learning     https://www.goodstart.org.au/careers/roles/traineeships  (58.14s)
+ 6/40 OK  Epidemic Sound               https://jobs.ashbyhq.com/epidemic-sound  (10.46s)
+ 7/40 XX  Newmark                      no careers page found  (24.19s)
+ 8/40 OK  Smadex                       https://smadexslu.applytojob.com/apply  (22.34s)
+ 9/40 OK  RMS                          https://www.rmscloud.com/careers  (28.86s)
+10/40 ~   Paperclicks                  https://paperclicks.nl/werk-bij-paperclicks/  (21.15s)
+11/40 OK  Diconium                     https://diconium.wd3.myworkdayjobs.com/diconium  (13.31s)
+12/40 OK  Curam Care Homes             https://curamcarehomes.ie/career/current-vacancies/  (17.1s)
+13/40 OK  Nordea                       https://www.nordea.com/en/careers/open-jobs  (16.69s)
+14/40 OK  TOMRA                        https://www.tomra.com/careers  (8.68s)
+15/40 XX  ABR Talent l Customer Succes no careers page found  (61.02s)
+16/40 OK  Far East Organization        https://jobs.sap.com/en/jobs/  (31.81s)
+17/40 OK  ABN AMRO Bank N.V.           https://www.werkenbijabnamro.nl/vacatures  (50.92s)
+18/40 OK  ZF Group                     https://jobs.zf.com/  (21.27s)
+19/40 OK  Saab                         https://www.saab.com/career/job-opportunities  (20.98s)
+20/40 OK  ELIS                         https://fi.elis.com/fi/yritys/liity-meihin/avoimet-tyopaikat  (23.92s)
+21/40 OK  If Insurance                 https://if.wd502.myworkdayjobs.com/Careers  (9.43s)
+22/40 OK  IBM                          https://careers.ibm.com/en_US/careers  (65.94s)
+23/40 XX  GO! Express & Logistics      company website not found  (13.02s)
+24/40 OK  Joule Resources              https://careers.jouleresources.com.au/  (21.91s)
+25/40 XX  BaseUp Technologies Inc.     no careers page found  (14.43s)
+26/40 OK  Spruce                       https://jobs.ashbyhq.com/spruce  (25.79s)
+27/40 OK  EXL                          https://fa-ewjt-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2  (34.61s)
+28/40 OK  Simplicity networks          https://jobs.simplicity.ag/art-director-e-commerce  (12.7s)
+29/40 OK  viadee Unternehmensberatung  https://www.viadee.de/karriere/jobs/  (12.55s)
+30/40 OK  Supercell                    https://supercell.com/en/careers/  (26.42s)
+31/40 ~   Sequoia                      https://www.sequoia.com/company/careers/  (16.17s)
+32/40 OK  Endeavour Group              https://endeavourgroupcareers.com.au/  (32.42s)
+33/40 ~   develop                      https://www.developrec.net/contact-candidates  (22.07s)
+34/40 XX  L'Atelier                    no careers page found  (33.12s)
+35/40 OK  Mühlbauer Group              https://careers.muehlbauer.de/  (41.65s)
+36/40 OK  HARMAN International         https://harmanglobal.avature.net/talentcommunity  (19.69s)
+37/40 OK  Krankenhaus Düren            https://careers.smartrecruiters.com/ni  (11.31s)
+38/40 OK  Launchmetrics                https://launchmetrics.teamtailor.com/jobs  (10.49s)
+39/40 XX  Us3 Consulting               no careers page found  (20.19s)
+40/40 OK  SRK Consulting               https://www.srk.com/en/career-opportunities  (70.48s)
+
+Success rate: 30/40 = 75%   (partial: 4, total time 383s)
+Report: results\20261221-174259\report.md

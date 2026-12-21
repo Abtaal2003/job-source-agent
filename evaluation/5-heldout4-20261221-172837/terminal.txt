@@ -1,0 +1,104 @@
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run pytest -q
+.............................................................................................       [100%]
+============================================ warnings summary ============================================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+93 passed, 1 warning in 21.08s
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python -m jobsource https://www.linkedin.com/jobs/view/4485164474/
+[   0.0s]  - linkedin  Job id 4485164474; reading the public job page
+[   0.5s] OK linkedin  Company: Harvey | Job: Deal Operations Analyst
+[  11.5s] OK website   Website from LinkedIn company page: http://www.harvey.ai
+[  11.7s] OK careers   Loaded homepage: 'Harvey | AI for legal and professional services', 79 links
+[  11.7s]  - careers   Best candidate links: 'Careers → Join our team and he' (19)
+[  12.0s]  - careers   Opened 'Careers → Join our team and help Harvey ' -> 'Careers | Harvey'
+[  18.6s]  - careers   Rendered the careers page in a headless browser to see JavaScript-loaded jobs
+[  18.7s] OK verify    self-hosted list: 318 jobs in the data the page loads; the LinkedIn job is listed here
+[  20.0s] OK verify    The LinkedIn job is also on the ashby board behind this page: https://jobs.ashbyhq.com/harvey (318 open jobs)
+[  20.0s] OK done      SUCCESS: https://www.harvey.ai/careers
+
+Company      : Harvey  (https://www.harvey.ai/)
+Job list page: https://www.harvey.ai/careers
+Job board    : https://jobs.ashbyhq.com/harvey  (the same jobs, on the company's ATS)
+Status       : success  via crawl_list
+Time         : 19.98s
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python scripts/sample_linkedin_urls.py --n 20 --seed 5055 --out data/final4_urls.txt
+  'frontend' in United Kingdom: 10 jobs, 3 companies so far
+  'devops' in France: 10 jobs, 6 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'analyst' in France: 0 jobs, 6 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'operations' in Ireland: 0 jobs, 6 companies so far
+  'backend' in Germany: 10 jobs, 9 companies so far
+  'sales' in Sweden: 10 jobs, 12 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'marketing' in Singapore: 0 jobs, 12 companies so far
+  'designer' in Canada: 10 jobs, 15 companies so far
+  'data scientist' in United States: 10 jobs, 18 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'legal counsel' in Remote: 0 jobs, 18 companies so far
+  'customer success' in Remote: 10 jobs, 21 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'marketing' in Australia: 0 jobs, 21 companies so far
+  'machine learning' in Sweden: 10 jobs, 24 companies so far
+  'data scientist' in Remote: 10 jobs, 27 companies so far
+  'operations' in Netherlands: 10 jobs, 30 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'nurse' in Singapore: 0 jobs, 30 companies so far
+  'customer success' in Singapore: 10 jobs, 33 companies so far
+  'frontend' in Australia: 10 jobs, 35 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'backend' in Singapore: 0 jobs, 35 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'legal counsel' in France: 0 jobs, 35 companies so far
+  'operations' in Finland: 10 jobs, 38 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'frontend' in Canada: 0 jobs, 38 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'customer success' in Netherlands: 0 jobs, 38 companies so far
+  'designer' in United Kingdom: 10 jobs, 41 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'designer' in Ireland: 0 jobs, 41 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'accountant' in Netherlands: 0 jobs, 41 companies so far
+  'data scientist' in Australia: 10 jobs, 44 companies so far
+  'accountant' in Remote: 10 jobs, 47 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'data scientist' in United Kingdom: 0 jobs, 47 companies so far
+  'nurse' in Australia: 10 jobs, 49 companies so far
+  'legal counsel' in Germany: 10 jobs, 52 companies so far
+  'software engineer' in Germany: 10 jobs, 55 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'analyst' in Netherlands: 0 jobs, 55 companies so far
+  'data scientist' in Singapore: 10 jobs, 58 companies so far
+  'machine learning' in United States: 10 jobs, 61 companies so far
+
+Wrote 20 random job URLs to data/final4_urls.txt
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python -m jobsource.eval data/final4_urls.txt
+Running the agent on 20 LinkedIn job URLs (concurrency 3)
+
+ 1/20 OK  Tutus Data                   https://cresiliens.teamtailor.com/jobs  (12.7s)
+ 2/20 OK  RWWA                         https://careers.smartrecruiters.com/RWWA  (10.5s)
+ 3/20 OK  Evoluir - Pessoas e Resultad https://evoluirassessoria.kretos.cc/  (29.56s)
+ 4/20 ~   Ascent                       https://www.ascent-store.com/pages/careers  (29.99s)
+ 5/20 ~   InnoCellence                 https://innocellence.com/careers  (10.36s)
+ 6/20 OK  Silver Hills                 https://jobs.ashbyhq.com/silver  (10.13s)
+ 7/20 OK  Vivecti Group                https://vivecti-group.com/unternehmen/karriere  (18.25s)
+ 8/20 OK  Capco                        https://job-boards.greenhouse.io/capco  (14.06s)
+ 9/20 OK  Alstom                       https://career5.successfactors.eu/career?company=ALSTOM  (27.18s)
+10/20 OK  Bigblue                      https://www.bigblue.uk.com/jobs/  (14.85s)
+11/20 OK  Intelligent Employment       https://jobs.intelligentemployment.com/  (21.7s)
+12/20 OK  Laboratoires Pierre Fabre    https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site  (10.42s)
+13/20 ~   J BIL                        https://www.jbil.se/jobb/  (25.06s)
+14/20 ~   Schneider Electric           https://www.se.com/ww/en/about-us/careers/overview/  (61.85s)
+15/20 XX  DHL Express                  no careers page found  (82.29s)
+16/20 OK  Airbnb                       https://careers.airbnb.com/positions/  (25.25s)
+17/20 OK  Taktile                      https://jobs.ashbyhq.com/taktile  (5.03s)
+18/20 XX  CleanStart                   no careers page found  (13.77s)
+19/20 OK  Whiteshield                  https://apply.workable.com/whiteshield/  (8.75s)
+20/20 OK  American Bureau of Shipping  https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1  (16.57s)
+
+Success rate: 14/20 = 70%   (partial: 4, total time 158s)
+Report: results\20261221-172837\report.md

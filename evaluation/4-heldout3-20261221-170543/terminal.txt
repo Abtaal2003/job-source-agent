@@ -1,0 +1,69 @@
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run pytest -q
+.....................................................................................               [100%]
+============================================ warnings summary ============================================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+85 passed, 1 warning in 16.34s
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python scripts/sample_linkedin_urls.py --n 20 --seed 4044 --out data/final3_urls.txt
+  'analyst' in Singapore: 10 jobs, 3 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'designer' in Singapore: 0 jobs, 3 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'frontend' in Singapore: 0 jobs, 3 companies so far
+  'machine learning' in Finland: 10 jobs, 5 companies so far
+  'backend' in Remote: 10 jobs, 8 companies so far
+  'customer success' in France: 10 jobs, 11 companies so far
+  'devops' in Sweden: 10 jobs, 14 companies so far
+  'devops' in Canada: 10 jobs, 17 companies so far
+  'sales' in United Kingdom: 10 jobs, 20 companies so far
+  'product manager' in Singapore: 10 jobs, 23 companies so far
+  'marketing' in United States: 10 jobs, 26 companies so far
+  'software engineer' in United States: 10 jobs, 29 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'nurse' in Australia: 0 jobs, 29 companies so far
+  'accountant' in Canada: 10 jobs, 32 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'analyst' in Finland: 0 jobs, 32 companies so far
+  'accountant' in United Kingdom: 10 jobs, 35 companies so far
+  'frontend' in Netherlands: 10 jobs, 38 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'sales' in United States: 0 jobs, 38 companies so far
+  'nurse' in Sweden: 10 jobs, 40 companies so far
+  'devops' in Australia: 10 jobs, 43 companies so far
+  'recruiter' in Ireland: 10 jobs, 46 companies so far
+  'operations' in Netherlands: 10 jobs, 49 companies so far
+  'devops' in United Kingdom: 10 jobs, 52 companies so far
+  'backend' in Netherlands: 10 jobs, 55 companies so far
+  'marketing' in Netherlands: 10 jobs, 58 companies so far
+  'software engineer' in Finland: 10 jobs, 61 companies so far
+
+Wrote 20 random job URLs to data/final3_urls.txt
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python -m jobsource.eval data/final3_urls.txt
+Running the agent on 20 LinkedIn job URLs (concurrency 3)
+
+ 1/20 XX  Love2shop                    homepage unreachable (blocked or down)  (26.58s)
+ 2/20 OK  LSH Auto UK Limited          https://apply.workable.com/lsh-auto-1/  (29.56s)
+ 3/20 XX                               LinkedIn blocked/unavailable: HTTP 429 (https://www.linkedin.com/jobs/  (31.45s)
+ 4/20 OK  Avant Arte                   https://avantarte.recruitee.com/  (15.7s)
+ 5/20 OK  SSENSE                       https://careers.ssense.com/  (31.84s)
+ 6/20 OK  LVIS                         https://lviscorp.com/en/careers/  (20.96s)
+ 7/20 OK  Grid Dynamics                https://www.griddynamics.com/careers  (37.97s)
+ 8/20 OK  Sentient Foundation          https://jobs.ashbyhq.com/sentient-foundation  (15.96s)
+ 9/20 OK  Sprints & Sneakers | Growth  https://careers-analytics.recruitee.com/  (9.13s)
+10/20 OK  Cloud Imperium Games Montrea https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers  (8.4s)
+11/20 ~   Shopee                       https://careers.shopee.sg/jobs  (42.6s)
+12/20 OK  HelloFresh                   https://careers.hellofresh.com/global/en  (50.47s)
+13/20 OK  Aimo                         https://career.aimopark.se/jobs  (4.99s)
+14/20 OK  Veeva Systems                https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=  (19.34s)
+15/20 OK  Scandit                      https://job-boards.greenhouse.io/scandit  (18.84s)
+16/20 OK  PLASKOLITE                   https://recruiting.ultipro.com/PLA1018PSK/JobBoard/1288925e-295c-4ebf-9900-53a08aba4bef  (12.24s)
+17/20 OK  Xebia                        https://job-boards.greenhouse.io/xebiaapac  (15.01s)
+18/20 OK  JPMorganChase                https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001  (13.64s)
+19/20 OK  Codefield                    https://codefield.nl/vacatures  (10.91s)
+20/20 ~   MDA Space                    https://mda.space/careers  (29.8s)
+
+Success rate: 16/20 = 80%   (partial: 2, total time 152s)
+Report: results\20261221-170543\report.md

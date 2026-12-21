@@ -1,0 +1,1847 @@
+{
+  "summary": {
+    "total": 20,
+    "success": 14,
+    "success_rate": 0.7,
+    "partial": 4,
+    "linkedin_step_ok": 20,
+    "website_step_ok": 20,
+    "methods": {
+      "crawl_ats": 5,
+      "crawl_list": 5,
+      "guess_ats": 1,
+      "ats_slug_probe": 1,
+      "homepage_ats": 2
+    },
+    "ats": {
+      "teamtailor": 1,
+      "self-hosted": 5,
+      "smartrecruiters": 1,
+      "ashby": 2,
+      "successfactors": 1,
+      "greenhouse": 1,
+      "workday": 1,
+      "workable": 1,
+      "oracle": 1
+    },
+    "failed_stage": {
+      "careers": 6
+    },
+    "avg_seconds": 22.4,
+    "expected_checked": 0,
+    "expected_matched": 0
+  },
+  "results": [
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4498167483/",
+      "job_id": "4498167483",
+      "job_title": "Senior AI Engineer",
+      "company_name": "Tutus Data",
+      "company_linkedin_url": "https://se.linkedin.com/company/tutus-data",
+      "company_website": "https://www.tutus.se/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://cresiliens.teamtailor.com/jobs",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "teamtailor",
+      "verified": true,
+      "job_count": 16,
+      "note": "teamtailor API: 16 open jobs; the LinkedIn job is on this board",
+      "failed_stage": "",
+      "elapsed_s": 12.7,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4498167483; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4498167483/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Tutus Data | Job: Senior AI Engineer",
+          "url": "https://se.linkedin.com/company/tutus-data",
+          "ok": true,
+          "t": 0.5
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.tutus.se",
+          "url": "http://www.tutus.se",
+          "ok": true,
+          "t": 7.88
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Tutus (sv) | Tutus', 70 links",
+          "url": "https://tutus.se/",
+          "ok": true,
+          "t": 8.15
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Att jobba p\u00e5 Tutus' (18); 'Lediga tj\u00e4nster' (10); 'L\u00e4r dig mer om kryptologi' (8)",
+          "url": "",
+          "ok": null,
+          "t": 8.16
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Att jobba p\u00e5 Tutus' -> 'Tutus (sv) | Att jobba p\u00e5 Tutus'",
+          "url": "https://tutus.se/karriar/att-jobba-pa-tutus/",
+          "ok": null,
+          "t": 8.22
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://tutus.se/karriar/att-jobba-pa-tutus/",
+          "ok": null,
+          "t": 11.38
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Lediga tj\u00e4nster' -> 'Tutus Data'",
+          "url": "https://jobb.tutus.se/",
+          "ok": null,
+          "t": 11.93
+        },
+        {
+          "stage": "verify",
+          "message": "teamtailor board https://cresiliens.teamtailor.com/jobs: teamtailor API: 16 open jobs; the LinkedIn job is on this board",
+          "url": "https://cresiliens.teamtailor.com/jobs",
+          "ok": true,
+          "t": 12.7
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://cresiliens.teamtailor.com/jobs",
+          "url": "https://cresiliens.teamtailor.com/jobs",
+          "ok": true,
+          "t": 12.7
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4502499260/",
+      "job_id": "4502499260",
+      "job_title": "Analista de Sucesso do Cliente - Customer Success (CS)",
+      "company_name": "Evoluir - Pessoas e Resultados",
+      "company_linkedin_url": "https://br.linkedin.com/company/evoluir-assessoria",
+      "company_website": "https://evoluirassessoria.com.br/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://evoluirassessoria.kretos.cc/",
+      "job_list_url": "https://evoluirassessoria.kretos.cc/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 7 job links, 1 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 29.56,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4502499260; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4502499260/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Evoluir - Pessoas e Resultados | Job: Analista de Sucesso do Cliente - Customer Success (CS)",
+          "url": "https://br.linkedin.com/company/evoluir-assessoria",
+          "ok": true,
+          "t": 12.15
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://evoluirassessoria.com.br/",
+          "url": "https://evoluirassessoria.com.br/",
+          "ok": true,
+          "t": 15.01
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage (rendered): 'EVOLUIR - Pessoas e Resultados  - HOME', 8 links",
+          "url": "https://evoluirassessoria.com.br/",
+          "ok": true,
+          "t": 21.03
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'VAGAS' (11)",
+          "url": "",
+          "ok": null,
+          "t": 21.03
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'VAGAS' -> 'Junte-se a n\u00f3s e evolua!'",
+          "url": "https://evoluirassessoria.kretos.cc/",
+          "ok": null,
+          "t": 21.79
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 7 job links, 1 with role titles; the LinkedIn job is listed here",
+          "url": "https://evoluirassessoria.kretos.cc/",
+          "ok": true,
+          "t": 21.81
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://evoluirassessoria.kretos.cc/",
+          "url": "https://evoluirassessoria.kretos.cc/",
+          "ok": true,
+          "t": 29.56
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4473905329/",
+      "job_id": "4473905329",
+      "job_title": "Operations Co\u00f6rdinator",
+      "company_name": "Ascent",
+      "company_linkedin_url": "https://nl.linkedin.com/company/ascent-store",
+      "company_website": "https://ascent-store.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.ascent-store.com/pages/careers",
+      "job_list_url": "https://www.ascent-store.com/pages/careers",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 29.99,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4473905329; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4473905329/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Ascent | Job: Operations Co\u00f6rdinator",
+          "url": "https://nl.linkedin.com/company/ascent-store",
+          "ok": true,
+          "t": 5.1
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://ascent-store.com",
+          "url": "http://ascent-store.com",
+          "ok": true,
+          "t": 10.7
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Ascent Refillable Parfum | Unisex, Niche & Vegan Scents', 226 links",
+          "url": "https://www.ascent-store.com/",
+          "ok": true,
+          "t": 11.55
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (18)",
+          "url": "",
+          "ok": null,
+          "t": 11.56
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers\\n \u2013 Ascent'",
+          "url": "https://www.ascent-store.com/pages/careers",
+          "ok": null,
+          "t": 12.03
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.ascent-store.com/pages/careers",
+          "ok": null,
+          "t": 25.69
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 26.22
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://www.ascent-store.com/pages/careers",
+          "ok": null,
+          "t": 28.85
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 28.85
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://www.ascent-store.com/pages/careers",
+          "url": "https://www.ascent-store.com/pages/careers",
+          "ok": false,
+          "t": 29.99
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4494772885/",
+      "job_id": "4494772885",
+      "job_title": "Data Scientist",
+      "company_name": "RWWA",
+      "company_linkedin_url": "https://au.linkedin.com/company/racing-&-wagering-wa-rwwa",
+      "company_website": "https://www.rwwa.com.au/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.rwwa.com.au/careers",
+      "job_list_url": "https://careers.smartrecruiters.com/RWWA",
+      "ats_board": "",
+      "status": "success",
+      "method": "guess_ats",
+      "ats": "smartrecruiters",
+      "verified": true,
+      "job_count": 4,
+      "note": "smartrecruiters API: 4 open jobs; the LinkedIn job is on this board",
+      "failed_stage": "",
+      "elapsed_s": 10.5,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4494772885; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4494772885/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: RWWA | Job: Data Scientist",
+          "url": "https://au.linkedin.com/company/racing-&-wagering-wa-rwwa",
+          "ok": true,
+          "t": 4.15
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.rwwa.com.au",
+          "url": "http://www.rwwa.com.au",
+          "ok": true,
+          "t": 6.94
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Racing and Wagering Western Australia', 13 links",
+          "url": "https://www.rwwa.com.au/",
+          "ok": true,
+          "t": 8.34
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 8.34
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Career opportunities'",
+          "url": "https://www.rwwa.com.au/careers",
+          "ok": null,
+          "t": 10.38
+        },
+        {
+          "stage": "verify",
+          "message": "smartrecruiters board https://careers.smartrecruiters.com/RWWA: smartrecruiters API: 4 open jobs; the LinkedIn job is on this board",
+          "url": "https://careers.smartrecruiters.com/RWWA",
+          "ok": true,
+          "t": 10.5
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://careers.smartrecruiters.com/RWWA",
+          "url": "https://careers.smartrecruiters.com/RWWA",
+          "ok": true,
+          "t": 10.5
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4497377484/",
+      "job_id": "4497377484",
+      "job_title": "Data Scientist/Senior Data Scientist \u2013 Digital Health & AI",
+      "company_name": "InnoCellence",
+      "company_linkedin_url": "https://sg.linkedin.com/company/innocellence",
+      "company_website": "https://innocellence.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://innocellence.com/careers",
+      "job_list_url": "https://innocellence.com/careers",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 10.36,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4497377484; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4497377484/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: InnoCellence | Job: Data Scientist/Senior Data Scientist \u2013 Digital Health & AI",
+          "url": "https://sg.linkedin.com/company/innocellence",
+          "ok": true,
+          "t": 0.42
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://innocellence.com/",
+          "url": "https://innocellence.com/",
+          "ok": true,
+          "t": 3.35
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'InnoCellence | Excellence in Digital Innovation', 16 links",
+          "url": "https://innocellence.com/",
+          "ok": true,
+          "t": 3.61
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Join us' (19)",
+          "url": "",
+          "ok": null,
+          "t": 3.61
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Join us' -> 'Join us | InnoCellence'",
+          "url": "https://innocellence.com/careers",
+          "ok": null,
+          "t": 3.92
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://innocellence.com/careers",
+          "ok": null,
+          "t": 7.23
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 7.27
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://innocellence.com/careers",
+          "ok": null,
+          "t": 9.37
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 9.37
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://innocellence.com/careers",
+          "url": "https://innocellence.com/careers",
+          "ok": false,
+          "t": 10.36
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4501267951/",
+      "job_id": "4501267951",
+      "job_title": "Designer",
+      "company_name": "Silver Hills",
+      "company_linkedin_url": "https://ca.linkedin.com/company/silver-hills-bakery",
+      "company_website": "https://silverhills.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://jobs.ashbyhq.com/silver",
+      "ats_board": "",
+      "status": "success",
+      "method": "ats_slug_probe",
+      "ats": "ashby",
+      "verified": true,
+      "job_count": 38,
+      "note": "ashby board 'silver' has 38 open jobs, including the LinkedIn job's title",
+      "failed_stage": "",
+      "elapsed_s": 10.13,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4501267951; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4501267951/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Silver Hills | Job: Designer",
+          "url": "https://ca.linkedin.com/company/silver-hills-bakery",
+          "ok": true,
+          "t": 0.43
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://silverhills.com",
+          "url": "https://silverhills.com",
+          "ok": true,
+          "t": 3.57
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Silver Hills | Empowered People. Healthy Choices.', 9 links",
+          "url": "https://silverhills.com/",
+          "ok": true,
+          "t": 3.65
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Current Opportunities' (13)",
+          "url": "",
+          "ok": null,
+          "t": 3.65
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Current Opportunities' -> 'Current Opportunities | Silver Hills'",
+          "url": "https://silverhills.com/current-opportunities/",
+          "ok": null,
+          "t": 4.0
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 4.02
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 9.0
+        },
+        {
+          "stage": "fallback",
+          "message": "ashby board 'silver' has 38 open jobs, including the LinkedIn job's title",
+          "url": "https://jobs.ashbyhq.com/silver",
+          "ok": true,
+          "t": 10.13
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://jobs.ashbyhq.com/silver",
+          "url": "https://jobs.ashbyhq.com/silver",
+          "ok": true,
+          "t": 10.13
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4468153245/",
+      "job_id": "4468153245",
+      "job_title": "Concepteur senior CMF",
+      "company_name": "Alstom",
+      "company_linkedin_url": "https://fr.linkedin.com/company/alstom",
+      "company_website": "https://www.alstom.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://jobsearch.alstom.com/",
+      "job_list_url": "https://career5.successfactors.eu/career?company=ALSTOM",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "successfactors",
+      "verified": true,
+      "job_count": null,
+      "note": "successfactors board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 27.18,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4468153245; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4468153245/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Alstom | Job: Concepteur senior CMF",
+          "url": "https://fr.linkedin.com/company/alstom",
+          "ok": true,
+          "t": 16.01
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.alstom.com",
+          "url": "http://www.alstom.com",
+          "ok": true,
+          "t": 19.19
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Realise the power of rail | Alstom', 153 links",
+          "url": "https://www.alstom.com/",
+          "ok": true,
+          "t": 19.52
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19); 'Job search (Open in a new tab)' (18); 'Job search' (11)",
+          "url": "",
+          "ok": null,
+          "t": 19.53
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Your career at Alstom starts here | Alstom'",
+          "url": "https://www.alstom.com/careers",
+          "ok": null,
+          "t": 19.66
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 2 job links, 1 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.alstom.com/careers",
+          "ok": true,
+          "t": 19.75
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.alstom.com/careers",
+          "ok": null,
+          "t": 22.6
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Job search (Open in a new tab)' -> 'Join Alstom | Alstom'",
+          "url": "https://www.alstom.com/careers/join-alstom",
+          "ok": null,
+          "t": 22.92
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.alstom.com/careers/join-alstom",
+          "ok": null,
+          "t": 25.95
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Your career at Alstom' -> 'Your career at Alstom | Alstom'",
+          "url": "https://www.alstom.com/careers/your-career-alstom",
+          "ok": null,
+          "t": 26.25
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Job search' -> 'Jobs at Alstom'",
+          "url": "https://jobsearch.alstom.com/",
+          "ok": null,
+          "t": 26.9
+        },
+        {
+          "stage": "verify",
+          "message": "successfactors board https://career5.successfactors.eu/career?company=ALSTOM: successfactors board loads (HTTP 200)",
+          "url": "https://career5.successfactors.eu/career?company=ALSTOM",
+          "ok": true,
+          "t": 27.18
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://career5.successfactors.eu/career?company=ALSTOM",
+          "url": "https://career5.successfactors.eu/career?company=ALSTOM",
+          "ok": true,
+          "t": 27.18
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4474086156/",
+      "job_id": "4474086156",
+      "job_title": "Senior Backend Developer (m/w/d) \u2013 C# / .NET",
+      "company_name": "Vivecti Group",
+      "company_linkedin_url": "https://de.linkedin.com/company/vivecti-group",
+      "company_website": "https://www.vivecti-group.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://vivecti-group.com/unternehmen/karriere",
+      "job_list_url": "https://vivecti-group.com/unternehmen/karriere",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 8 job links, 6 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 18.25,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4474086156; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4474086156/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Vivecti Group | Job: Senior Backend Developer (m/w/d) \u2013 C# / .NET",
+          "url": "https://de.linkedin.com/company/vivecti-group",
+          "ok": true,
+          "t": 3.44
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.vivecti-group.com",
+          "url": "http://www.vivecti-group.com",
+          "ok": true,
+          "t": 6.31
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Home | Vivecti Group', 30 links",
+          "url": "https://vivecti-group.com/",
+          "ok": true,
+          "t": 7.23
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Karriere' (18)",
+          "url": "",
+          "ok": null,
+          "t": 7.24
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Karriere' -> 'Karriere | Vivecti Group'",
+          "url": "https://vivecti-group.com/unternehmen/karriere",
+          "ok": null,
+          "t": 7.42
+        },
+        {
+          "stage": "careers",
+          "message": "Found the jobs in the page's embedded widget: https://vivecti-group.softgarden.io/widgets/jobs?config=eyJzaG93Sm9iTGlzdCI6eyJhdWRpZW5jZSI6dHJ1ZSwiam9iY2F0ZWdvcnkiOnRydWUsIlByb2plY3RHZW9Mb2NhdGlvbkNpdHkiOnRydWUsInNnX2NvbXBhbnlfaWQiOnRydWUsInNob3dEYXRlSW5Gcm9udGVuZCI6ZmFsc2V9LCJzaG93RmlsdGVyIjp7ImF1ZGllbmNlIjp0cnVlLCJqb2JjYXRlZ29yeSI6dHJ1ZSwiUHJvamVjdEdlb0xvY2F0aW9uQ2l0eSI6dHJ1ZSwic2dfY29tcGFueV9pZCI6dHJ1ZX0sInByZWZpbGxGaWx0ZXIiOnsiYXVkaWVuY2UiOiIiLCJqb2JjYXRlZ29yeSI6IiIsInNnX2NvbXBhbnlfaWQiOiJkMTIwMGUzYi1hODVjLTQyMTMtOTNiYS1hY2E1MDMyYzA0MWE7OGVlM2MzYjMtODcwYi00MDJjLTg0ZTctMDJiZDczYjZiYzI4O2U2YmY3MDlhLTI5MDktNDlhYy1hY2Q2LWQ5N2Q1YWIwOTEzNyIsIlByb2plY3RHZW9Mb2NhdGlvbkNpdHkiOiIiLCJQcm9qZWN0R2VvTG9jYXRpb25DaXR5UmFkaXVzIjoiMjUifSwibnVtYmVyT2ZKb2JzIjoxNX0=",
+          "url": "https://vivecti-group.softgarden.io/widgets/jobs?config=eyJzaG93Sm9iTGlzdCI6eyJhdWRpZW5jZSI6dHJ1ZSwiam9iY2F0ZWdvcnkiOnRydWUsIlByb2plY3RHZW9Mb2NhdGlvbkNpdHkiOnRydWUsInNnX2NvbXBhbnlfaWQiOnRydWUsInNob3dEYXRlSW5Gcm9udGVuZCI6ZmFsc2V9LCJzaG93RmlsdGVyIjp7ImF1ZGllbmNlIjp0cnVlLCJqb2JjYXRlZ29yeSI6dHJ1ZSwiUHJvamVjdEdlb0xvY2F0aW9uQ2l0eSI6dHJ1ZSwic2dfY29tcGFueV9pZCI6dHJ1ZX0sInByZWZpbGxGaWx0ZXIiOnsiYXVkaWVuY2UiOiIiLCJqb2JjYXRlZ29yeSI6IiIsInNnX2NvbXBhbnlfaWQiOiJkMTIwMGUzYi1hODVjLTQyMTMtOTNiYS1hY2E1MDMyYzA0MWE7OGVlM2MzYjMtODcwYi00MDJjLTg0ZTctMDJiZDczYjZiYzI4O2U2YmY3MDlhLTI5MDktNDlhYy1hY2Q2LWQ5N2Q1YWIwOTEzNyIsIlByb2plY3RHZW9Mb2NhdGlvbkNpdHkiOiIiLCJQcm9qZWN0R2VvTG9jYXRpb25DaXR5UmFkaXVzIjoiMjUifSwibnVtYmVyT2ZKb2JzIjoxNX0=",
+          "ok": true,
+          "t": 7.78
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 8 job links, 6 with role titles; the LinkedIn job is listed here",
+          "url": "https://vivecti-group.com/unternehmen/karriere",
+          "ok": true,
+          "t": 7.78
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://vivecti-group.com/unternehmen/karriere",
+          "url": "https://vivecti-group.com/unternehmen/karriere",
+          "ok": true,
+          "t": 18.25
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4499831789/",
+      "job_id": "4499831789",
+      "job_title": "Frontend Developer - Angular / React (Mid-Level)",
+      "company_name": "Capco",
+      "company_linkedin_url": "https://uk.linkedin.com/company/capco",
+      "company_website": "https://www.capco.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.capco.com/en/Careers/Job%20Search/Office%20Detail?gh_jid=8355178&location=&department=&keywords=",
+      "job_list_url": "https://job-boards.greenhouse.io/capco",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "greenhouse",
+      "verified": true,
+      "job_count": 661,
+      "note": "greenhouse API: 661 open jobs; the LinkedIn job is on this board",
+      "failed_stage": "",
+      "elapsed_s": 14.06,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4499831789; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4499831789/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Capco | Job: Frontend Developer - Angular / React (Mid-Level)",
+          "url": "https://uk.linkedin.com/company/capco",
+          "ok": true,
+          "t": 1.69
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.capco.com",
+          "url": "http://www.capco.com",
+          "ok": true,
+          "t": 4.38
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Capco - Global business and technology consultancy', 51 links",
+          "url": "https://www.capco.com/",
+          "ok": true,
+          "t": 4.71
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Career search' (18); 'Entry level / ATP' (8); 'Experienced hires' (8)",
+          "url": "",
+          "ok": null,
+          "t": 4.71
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Career search' -> 'Capco: Career search'",
+          "url": "https://www.capco.com/Careers/Job-Search",
+          "ok": null,
+          "t": 4.92
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.capco.com/Careers/Job-Search",
+          "ok": null,
+          "t": 13.59
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 13 job links, 10 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.capco.com/Careers/Job-Search",
+          "ok": true,
+          "t": 13.64
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Business Analyst* \u2013 Capital Markets (Mid' -> 'Capco: Apply now'",
+          "url": "https://www.capco.com/en/Careers/Job%20Search/Office%20Detail?gh_jid=8355178&location=&department=&keywords=",
+          "ok": null,
+          "t": 13.87
+        },
+        {
+          "stage": "verify",
+          "message": "greenhouse board https://job-boards.greenhouse.io/capco: greenhouse API: 661 open jobs; the LinkedIn job is on this board",
+          "url": "https://job-boards.greenhouse.io/capco",
+          "ok": true,
+          "t": 14.06
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://job-boards.greenhouse.io/capco",
+          "url": "https://job-boards.greenhouse.io/capco",
+          "ok": true,
+          "t": 14.06
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4503200814/",
+      "job_id": "4503200814",
+      "job_title": "Graphic Designer",
+      "company_name": "Bigblue",
+      "company_linkedin_url": "https://uk.linkedin.com/company/bigblue-search",
+      "company_website": "https://www.bigblue.uk.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.bigblue.uk.com/jobs/",
+      "job_list_url": "https://www.bigblue.uk.com/jobs/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 20 job links, 18 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 14.85,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4503200814; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4503200814/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Bigblue | Job: Graphic Designer",
+          "url": "https://uk.linkedin.com/company/bigblue-search",
+          "ok": true,
+          "t": 0.52
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.bigblue.uk.com/",
+          "url": "http://www.bigblue.uk.com/",
+          "ok": true,
+          "t": 13.1
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Construction & Fit-Out Recruitment | Bigblue', 32 links",
+          "url": "https://www.bigblue.uk.com/",
+          "ok": true,
+          "t": 13.39
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Search Jobs' (31); 'Work With Us' (19); 'Find Your Next Job' (11)",
+          "url": "",
+          "ok": null,
+          "t": 13.39
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Search Jobs' -> 'Construction & Fit-Out Jobs | Bigblue Recruitment'",
+          "url": "https://www.bigblue.uk.com/jobs/",
+          "ok": null,
+          "t": 13.52
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 20 job links, 18 with role titles; the LinkedIn job is listed here",
+          "url": "https://www.bigblue.uk.com/jobs/",
+          "ok": true,
+          "t": 13.54
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.bigblue.uk.com/jobs/",
+          "url": "https://www.bigblue.uk.com/jobs/",
+          "ok": true,
+          "t": 14.85
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4492942160/",
+      "job_id": "4492942160",
+      "job_title": "Supervisor Operations Schiphol",
+      "company_name": "DHL Express",
+      "company_linkedin_url": "https://de.linkedin.com/company/dhlexpress",
+      "company_website": "https://discover.dhl.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "ats_board": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "no careers page found",
+      "failed_stage": "careers",
+      "elapsed_s": 82.29,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4492942160; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4492942160/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: DHL Express | Job: Supervisor Operations Schiphol",
+          "url": "https://de.linkedin.com/company/dhlexpress",
+          "ok": true,
+          "t": 3.28
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://discover.dhl.com",
+          "url": "http://discover.dhl.com",
+          "ok": true,
+          "t": 8.57
+        },
+        {
+          "stage": "careers",
+          "message": "Homepage didn't load (ReadTimeout: ); trying the usual careers addresses directly",
+          "url": "https://discover.dhl.com/",
+          "ok": false,
+          "t": 69.62
+        },
+        {
+          "stage": "careers",
+          "message": "Found 'DHL Careers - Find Jobs with DHL | DHL JOBS'",
+          "url": "https://careers.dhl.com/global/en",
+          "ok": true,
+          "t": 70.57
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'DHL Careers - Find Jobs with DHL | DHL JOBS', 78 links",
+          "url": "https://careers.dhl.com/global/en",
+          "ok": true,
+          "t": 70.72
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Career Site Cookie Settings' (19); 'Jobs in Ahmedabad' (18); 'Jobs in Chennai' (18)",
+          "url": "",
+          "ok": null,
+          "t": 70.73
+        },
+        {
+          "stage": "careers",
+          "message": "Time budget (40s) used up",
+          "url": "",
+          "ok": null,
+          "t": 70.73
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 70.73
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: no careers page found",
+          "url": "",
+          "ok": false,
+          "t": 82.29
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4500823391/",
+      "job_id": "4500823391",
+      "job_title": "Data center Operations Manager",
+      "company_name": "Intelligent Employment",
+      "company_linkedin_url": "https://fi.linkedin.com/company/intelligent-employment",
+      "company_website": "https://intelligentemployment.com/",
+      "website_source": "domain_guess",
+      "apply_url": "",
+      "careers_page": "https://jobs.intelligentemployment.com/",
+      "job_list_url": "https://jobs.intelligentemployment.com/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 9 job links, 8 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 21.7,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4500823391; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4500823391/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Intelligent Employment | Job: Data center Operations Manager",
+          "url": "https://fi.linkedin.com/company/intelligent-employment",
+          "ok": true,
+          "t": 6.76
+        },
+        {
+          "stage": "website",
+          "message": "LinkedIn company page: no website listed on the LinkedIn company page",
+          "url": "https://fi.linkedin.com/company/intelligent-employment",
+          "ok": false,
+          "t": 19.14
+        },
+        {
+          "stage": "website",
+          "message": "Trying likely domains for the company name",
+          "url": "",
+          "ok": null,
+          "t": 19.14
+        },
+        {
+          "stage": "website",
+          "message": "Website found by checking likely domains: https://intelligentemployment.com/",
+          "url": "https://intelligentemployment.com/",
+          "ok": true,
+          "t": 19.9
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Intelligent Employment | Recruitment Partner for New & Emerging Techno', 59 links",
+          "url": "https://intelligentemployment.com/",
+          "ok": true,
+          "t": 19.9
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'FOR JOB SEEKERS' (20); 'CONNECT WITH US' (10)",
+          "url": "",
+          "ok": null,
+          "t": 19.91
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'FOR JOB SEEKERS' -> 'Careers in Emerging Technologies - Intelligent Employment'",
+          "url": "https://jobs.intelligentemployment.com/",
+          "ok": null,
+          "t": 20.32
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 9 job links, 8 with role titles; the LinkedIn job is listed here",
+          "url": "https://jobs.intelligentemployment.com/",
+          "ok": true,
+          "t": 20.35
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://jobs.intelligentemployment.com/",
+          "url": "https://jobs.intelligentemployment.com/",
+          "ok": true,
+          "t": 21.7
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4501827870/",
+      "job_id": "4501827870",
+      "job_title": "Customer Success Manager,  Government",
+      "company_name": "Schneider Electric",
+      "company_linkedin_url": "https://fr.linkedin.com/company/schneider-electric",
+      "company_website": "https://www.se.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.se.com/ww/en/about-us/careers/overview/",
+      "job_list_url": "https://www.se.com/ww/en/about-us/careers/overview/",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 61.85,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4501827870; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4501827870/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Schneider Electric | Job: Customer Success Manager,  Government",
+          "url": "https://fr.linkedin.com/company/schneider-electric",
+          "ok": true,
+          "t": 1.84
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.se.com/",
+          "url": "https://www.se.com/",
+          "ok": true,
+          "t": 15.17
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage (rendered): 'Schneider Electric Global | Your Energy Technology Partner', 40 links",
+          "url": "https://www.se.com/ww/en/",
+          "ok": true,
+          "t": 26.48
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers opens new tab' (16)",
+          "url": "",
+          "ok": null,
+          "t": 26.49
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers opens new tab' -> 'Work at Schneider Electric | Schneider Electric' (rendered)",
+          "url": "https://www.se.com/ww/en/about-us/careers/overview/",
+          "ok": null,
+          "t": 37.77
+        },
+        {
+          "stage": "careers",
+          "message": "Couldn't load 'Early careers' (ReadTimeout: )",
+          "url": "https://careers.se.com/early-careers?lang=en-US",
+          "ok": false,
+          "t": 60.88
+        },
+        {
+          "stage": "careers",
+          "message": "Time budget (40s) used up",
+          "url": "",
+          "ok": null,
+          "t": 60.88
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://www.se.com/ww/en/about-us/careers/overview/",
+          "ok": null,
+          "t": 60.88
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 60.88
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://www.se.com/ww/en/about-us/careers/overview/",
+          "url": "https://www.se.com/ww/en/about-us/careers/overview/",
+          "ok": false,
+          "t": 61.85
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4485727541/",
+      "job_id": "4485727541",
+      "job_title": "Country Legal & Compliance Counsel DACH",
+      "company_name": "Laboratoires Pierre Fabre",
+      "company_linkedin_url": "https://fr.linkedin.com/company/pierre-fabre",
+      "company_website": "https://www.pierre-fabre.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site",
+      "ats_board": "",
+      "status": "success",
+      "method": "homepage_ats",
+      "ats": "workday",
+      "verified": true,
+      "job_count": null,
+      "note": "workday board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 10.42,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4485727541; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4485727541/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Laboratoires Pierre Fabre | Job: Country Legal & Compliance Counsel DACH",
+          "url": "https://fr.linkedin.com/company/pierre-fabre",
+          "ok": true,
+          "t": 0.46
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.pierre-fabre.com",
+          "url": "https://www.pierre-fabre.com",
+          "ok": true,
+          "t": 10.0
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'A Global Pharmaceutical and dermo-cosmetics company | Laboratoires Pie', 104 links",
+          "url": "https://www.pierre-fabre.com/en",
+          "ok": true,
+          "t": 10.08
+        },
+        {
+          "stage": "verify",
+          "message": "workday board https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site: workday board loads (HTTP 200)",
+          "url": "https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site",
+          "ok": true,
+          "t": 10.42
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site",
+          "url": "https://pierrefabre.wd3.myworkdayjobs.com/External_Career_Site",
+          "ok": true,
+          "t": 10.42
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4497986420/",
+      "job_id": "4497986420",
+      "job_title": "S\u00e4ljare till J BIL Helsingborg",
+      "company_name": "J BIL",
+      "company_linkedin_url": "https://se.linkedin.com/company/j-bil",
+      "company_website": "https://jbil.se/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.jbil.se/jobb/",
+      "job_list_url": "https://www.jbil.se/jobb/",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 25.06,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4497986420; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4497986420/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: J BIL | Job: S\u00e4ljare till J BIL Helsingborg",
+          "url": "https://se.linkedin.com/company/j-bil",
+          "ok": true,
+          "t": 7.97
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://jbil.se",
+          "url": "https://jbil.se",
+          "ok": true,
+          "t": 18.33
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'J BIL | Nya & begagnade bilar, transportbilar, privatleasing & service', 50 links",
+          "url": "https://www.jbil.se/",
+          "ok": true,
+          "t": 18.95
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Jobb' (19)",
+          "url": "",
+          "ok": null,
+          "t": 18.96
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Jobb' -> 'V\u00e5ra lediga tj\u00e4nster | J BIL'",
+          "url": "https://www.jbil.se/jobb/",
+          "ok": null,
+          "t": 19.04
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.jbil.se/jobb/",
+          "ok": null,
+          "t": 22.36
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 22.42
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://www.jbil.se/jobb/",
+          "ok": null,
+          "t": 24.12
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 24.12
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://www.jbil.se/jobb/",
+          "url": "https://www.jbil.se/jobb/",
+          "ok": false,
+          "t": 25.06
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4471842229/",
+      "job_id": "4471842229",
+      "job_title": "Senior Machine Learning Engineer, Trust",
+      "company_name": "Airbnb",
+      "company_linkedin_url": "https://www.linkedin.com/company/airbnb",
+      "company_website": "https://airbnb.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.airbnb.com/positions/",
+      "job_list_url": "https://careers.airbnb.com/positions/",
+      "ats_board": "https://job-boards.greenhouse.io/airbnb",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 10 job links, 10 with role titles; the same jobs are on greenhouse: https://job-boards.greenhouse.io/airbnb",
+      "failed_stage": "",
+      "elapsed_s": 25.25,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4471842229; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4471842229/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Airbnb | Job: Senior Machine Learning Engineer, Trust",
+          "url": "https://www.linkedin.com/company/airbnb",
+          "ok": true,
+          "t": 6.98
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://airbnb.com",
+          "url": "http://airbnb.com",
+          "ok": true,
+          "t": 9.93
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Airbnb: Vacation Rentals, Cabins, Beach Houses, Unique Homes & Experie', 11 links",
+          "url": "https://www.airbnb.com/",
+          "ok": true,
+          "t": 11.08
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 11.09
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Home - Careers at Airbnb'",
+          "url": "https://careers.airbnb.com/",
+          "ok": null,
+          "t": 12.04
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.airbnb.com/",
+          "ok": null,
+          "t": 15.38
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Life at Airbnb' -> 'Life at Airbnb - Careers at Airbnb'",
+          "url": "https://careers.airbnb.com/life-at-airbnb/",
+          "ok": null,
+          "t": 15.95
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.airbnb.com/life-at-airbnb/",
+          "ok": null,
+          "t": 19.08
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Job Search' -> 'Positions Archive - Careers at Airbnb'",
+          "url": "https://careers.airbnb.com/positions/",
+          "ok": null,
+          "t": 20.08
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 10 job links, 10 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://careers.airbnb.com/positions/",
+          "ok": true,
+          "t": 20.1
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Early Career Program: Intern' -> 'Positions Archive - Careers at Airbnb'",
+          "url": "https://careers.airbnb.com/positions/?_departments=early-career-program-intern",
+          "ok": null,
+          "t": 20.6
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Apply now' -> 'Airbnb Talent Community' (rendered)",
+          "url": "https://magnit-airbnb.talentnet.community/",
+          "ok": null,
+          "t": 24.36
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://careers.airbnb.com/positions/",
+          "url": "https://careers.airbnb.com/positions/",
+          "ok": true,
+          "t": 24.37
+        },
+        {
+          "stage": "verify",
+          "message": "The LinkedIn job is also on the greenhouse board behind this page: https://job-boards.greenhouse.io/airbnb (187 open jobs)",
+          "url": "https://job-boards.greenhouse.io/airbnb",
+          "ok": true,
+          "t": 25.25
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://careers.airbnb.com/positions/",
+          "url": "https://careers.airbnb.com/positions/",
+          "ok": true,
+          "t": 25.25
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4492249092/",
+      "job_id": "4492249092",
+      "job_title": "Customer Experience Manager",
+      "company_name": "CleanStart",
+      "company_linkedin_url": "https://www.linkedin.com/company/cleanstart-official",
+      "company_website": "https://digitalterminal.in/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "ats_board": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "no careers page found",
+      "failed_stage": "careers",
+      "elapsed_s": 13.77,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4492249092; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4492249092/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: CleanStart | Job: Customer Experience Manager",
+          "url": "https://www.linkedin.com/company/cleanstart-official",
+          "ok": true,
+          "t": 0.43
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://digitalterminal.in/interview/you-cannot-plan-a-migration-effectively-if-you-do-not-know-what-you-are-dealing-with",
+          "url": "https://digitalterminal.in/interview/you-cannot-plan-a-migration-effectively-if-you-do-not-know-what-you-are-dealing-with",
+          "ok": true,
+          "t": 8.64
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: \"DIGITAL TERMINAL I  India's Leading Tech News Website I\", 32 links",
+          "url": "https://digitalterminal.in/",
+          "ok": true,
+          "t": 8.85
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 8.86
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 12.79
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: no careers page found",
+          "url": "",
+          "ok": false,
+          "t": 13.77
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4497696066/",
+      "job_id": "4497696066",
+      "job_title": "Senior Full-Stack Engineer - Platform",
+      "company_name": "Taktile",
+      "company_linkedin_url": "https://www.linkedin.com/company/taktile1",
+      "company_website": "https://www.taktile.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://taktile.com/careers",
+      "job_list_url": "https://jobs.ashbyhq.com/taktile",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "ashby",
+      "verified": true,
+      "job_count": 46,
+      "note": "ashby API: 46 open jobs; the LinkedIn job is on this board",
+      "failed_stage": "",
+      "elapsed_s": 5.03,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4497696066; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4497696066/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Taktile | Job: Senior Full-Stack Engineer - Platform",
+          "url": "https://www.linkedin.com/company/taktile1",
+          "ok": true,
+          "t": 0.44
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.taktile.com",
+          "url": "https://www.taktile.com",
+          "ok": true,
+          "t": 3.53
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Taktile | The Agentic Decision Platform for Banking and Insurance', 78 links",
+          "url": "https://taktile.com/",
+          "ok": true,
+          "t": 4.56
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 4.58
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers | Taktile'",
+          "url": "https://taktile.com/careers",
+          "ok": null,
+          "t": 4.97
+        },
+        {
+          "stage": "verify",
+          "message": "ashby board https://jobs.ashbyhq.com/taktile: ashby API: 46 open jobs; the LinkedIn job is on this board",
+          "url": "https://jobs.ashbyhq.com/taktile",
+          "ok": true,
+          "t": 5.03
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://jobs.ashbyhq.com/taktile",
+          "url": "https://jobs.ashbyhq.com/taktile",
+          "ok": true,
+          "t": 5.03
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4461038872/",
+      "job_id": "4461038872",
+      "job_title": "Whiteshield Data Scientist - AI Economics Unit",
+      "company_name": "Whiteshield",
+      "company_linkedin_url": "https://ae.linkedin.com/company/whiteshield-ai",
+      "company_website": "https://www.whiteshield.ai/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.whiteshield.ai/careers",
+      "job_list_url": "https://apply.workable.com/whiteshield/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "workable",
+      "verified": true,
+      "job_count": null,
+      "note": "workable board (bot check prevented a content check)",
+      "failed_stage": "",
+      "elapsed_s": 8.75,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4461038872; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4461038872/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Whiteshield | Job: Whiteshield Data Scientist - AI Economics Unit",
+          "url": "https://ae.linkedin.com/company/whiteshield-ai",
+          "ok": true,
+          "t": 1.81
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.whiteshield.ai",
+          "url": "http://www.whiteshield.ai",
+          "ok": true,
+          "t": 7.51
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Whiteshield | Sovereign intelligence for governments', 41 links",
+          "url": "https://www.whiteshield.ai/",
+          "ok": true,
+          "t": 8.24
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 8.26
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers | Whiteshield'",
+          "url": "https://www.whiteshield.ai/careers",
+          "ok": null,
+          "t": 8.43
+        },
+        {
+          "stage": "verify",
+          "message": "workable board https://apply.workable.com/whiteshield/: workable board (bot check prevented a content check)",
+          "url": "https://apply.workable.com/whiteshield/",
+          "ok": true,
+          "t": 8.75
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://apply.workable.com/whiteshield/",
+          "url": "https://apply.workable.com/whiteshield/",
+          "ok": true,
+          "t": 8.75
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4468168554/",
+      "job_id": "4468168554",
+      "job_title": "Data Scientist",
+      "company_name": "American Bureau of Shipping (ABS)",
+      "company_linkedin_url": "https://www.linkedin.com/company/american-bureau-of-shipping",
+      "company_website": "https://www.eagle.org/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+      "ats_board": "",
+      "status": "success",
+      "method": "homepage_ats",
+      "ats": "oracle",
+      "verified": true,
+      "job_count": null,
+      "note": "oracle board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 16.57,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4468168554; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4468168554/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: American Bureau of Shipping (ABS) | Job: Data Scientist",
+          "url": "https://www.linkedin.com/company/american-bureau-of-shipping",
+          "ok": true,
+          "t": 2.89
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.eagle.org",
+          "url": "http://www.eagle.org",
+          "ok": true,
+          "t": 13.58
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'American Bureau of Shipping (ABS)', 275 links",
+          "url": "https://ww2.eagle.org/en.html",
+          "ok": true,
+          "t": 15.61
+        },
+        {
+          "stage": "verify",
+          "message": "oracle board https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1: oracle board loads (HTTP 200)",
+          "url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+          "ok": true,
+          "t": 16.57
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+          "url": "https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
+          "ok": true,
+          "t": 16.57
+        }
+      ]
+    }
+  ]
+}

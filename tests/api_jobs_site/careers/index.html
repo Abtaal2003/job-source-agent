@@ -1,0 +1,10 @@
+<!doctype html><html><head><title>Careers | Nordlys Robotics</title></head><body>
+<nav><a href="/">Home</a><a href="/about">About</a><a href="/careers/">Careers</a><a href="/news">News</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></nav>
+<h1>Join us</h1><div id="jobs"></div>
+<script>
+fetch("/api/jobs.json").then(r => r.json()).then(d => {
+  // drawn as cards with click handlers, no <a> links (like many careers apps)
+  document.getElementById("jobs").innerHTML = d.data.job_list.map(j =>
+    `<div class="card" onclick="location='/apply?id=${j.id}'"><b>${j.job_name}</b> <span>${j.location}</span></div>`).join("");
+});
+</script></body></html>

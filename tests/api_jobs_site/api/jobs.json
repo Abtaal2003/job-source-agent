@@ -1,0 +1,5 @@
+{"code": 0, "data": {"total": 4, "job_list": [
+ {"id": 101, "job_name": "Senior Robotics Engineer", "location": "Oslo", "department": "R&D"},
+ {"id": 102, "job_name": "Data Analyst - Fleet", "location": "Oslo", "department": "Data"},
+ {"id": 103, "job_name": "Product Manager", "location": "Remote", "department": "Product"},
+ {"id": 104, "job_name": "Firmware Developer", "location": "Bergen", "department": "R&D"}]}}

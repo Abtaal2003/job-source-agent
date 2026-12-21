@@ -1,0 +1,10 @@
+<!doctype html><html><head><title>Careers | Orbit Freight</title></head><body>
+<nav><a href="/">Home</a><a href="/services">Services</a><a href="/about">About</a><a href="/careers/">Careers</a><a href="/news">News</a><a href="/contact">Contact</a><a href="/privacy">Privacy</a></nav>
+<h1>Careers</h1><p>Build logistics software with us.</p><div id="jobs">Loading jobs…</div>
+<script>
+setTimeout(() => {
+  const jobs = ["Senior Backend Engineer", "Warehouse Operations Manager", "Data Analyst", "Sales Executive"];
+  document.getElementById("jobs").innerHTML = jobs.map((t, i) =>
+    `<a href="/careers/jobs/${i}-${t.toLowerCase().replace(/ /g, "-")}">${t}</a>`).join("<br>");
+}, 300);
+</script></body></html>

@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Job Source Agent</title>
+<style>
+  :root {
+    --bg: #f6f7f9; --card: #fff; --ink: #14171c; --muted: #5d6673; --line: #e3e6ea;
+    --accent: #2350d8; --ok: #12805c; --warn: #b26b00; --bad: #c2312f; --code: #f1f3f6;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink); background: var(--bg); }
+  main { max-width: 980px; margin: 0 auto; padding: 32px 20px 60px; }
+  h1 { font-size: 24px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  .sub { color: var(--muted); margin: 0 0 22px; }
+  .flow { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; font-size: 13px; color: var(--muted); margin-bottom: 22px; }
+  .flow span.box { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 3px 9px; color: var(--ink); }
+  .tabs { display: flex; gap: 4px; margin-bottom: -1px; }
+  .tab { border: 1px solid var(--line); border-bottom: none; background: transparent; padding: 8px 16px; border-radius: 8px 8px 0 0; cursor: pointer; font: inherit; color: var(--muted); }
+  .tab.active { background: var(--card); color: var(--ink); font-weight: 600; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 0 10px 10px 10px; padding: 20px; }
+  .row { display: flex; gap: 10px; }
+  input[type=text], textarea { flex: 1; width: 100%; font: inherit; padding: 10px 12px; border: 1px solid var(--line); border-radius: 8px; background: #fff; }
+  textarea { min-height: 150px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 13px; }
+  button.run { background: var(--accent); color: #fff; border: none; border-radius: 8px; padding: 10px 18px; font: inherit; font-weight: 600; cursor: pointer; white-space: nowrap; }
+  button.run:disabled { opacity: .55; cursor: default; }
+  .link-btn { background: none; border: none; color: var(--accent); cursor: pointer; padding: 0; font: inherit; font-size: 13px; }
+  .hint { font-size: 13px; color: var(--muted); margin-top: 8px; }
+  .steps { list-style: none; margin: 18px 0 0; padding: 0; font-size: 13.5px; }
+  .steps li { display: grid; grid-template-columns: 52px 78px 1fr; gap: 8px; padding: 6px 0; border-top: 1px solid var(--line); }
+  .steps .t { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .badge { display: inline-block; font-size: 11.5px; font-weight: 600; text-transform: uppercase; letter-spacing: .03em; padding: 1px 7px; border-radius: 4px; background: var(--code); color: var(--muted); height: fit-content; }
+  .ok .badge { background: #e3f4ec; color: var(--ok); }
+  .bad .badge { background: #fbe6e5; color: var(--bad); }
+  .steps a, .result a, td a { color: var(--accent); word-break: break-all; }
+  .result { margin-top: 18px; border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+  .result.success { border-color: #9fd6bf; background: #f3fbf7; }
+  .result.partial { border-color: #f0cf9c; background: #fffaf1; }
+  .result.failed { border-color: #f0b8b6; background: #fff6f6; }
+  .result h3 { margin: 0 0 10px; font-size: 16px; }
+  .kv { display: grid; grid-template-columns: 150px 1fr; gap: 4px 12px; font-size: 14px; }
+  .kv div:nth-child(odd) { color: var(--muted); }
+  .big { font-size: 16px; font-weight: 600; }
+  .stats { display: flex; gap: 14px; margin: 16px 0 6px; flex-wrap: wrap; }
+  .stat { background: var(--code); border-radius: 8px; padding: 10px 14px; min-width: 120px; }
+  .stat b { display: block; font-size: 22px; }
+  .stat span { font-size: 12.5px; color: var(--muted); }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin-top: 10px; }
+  th, td { text-align: left; padding: 7px 6px; border-top: 1px solid var(--line); vertical-align: top; }
+  th { color: var(--muted); font-weight: 600; font-size: 12px; }
+  .s-success { color: var(--ok); font-weight: 600; } .s-partial { color: var(--warn); font-weight: 600; } .s-failed { color: var(--bad); font-weight: 600; }
+  .s-running { color: var(--muted); }
+  .hidden { display: none; }
+  footer { margin-top: 26px; font-size: 12.5px; color: var(--muted); }
+  @media (max-width: 640px) { .row { flex-direction: column; } .kv { grid-template-columns: 1fr; } .steps li { grid-template-columns: 44px 1fr; } .steps li .badge { display: none; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>LinkedIn Job Source Agent</h1>
+  <p class="sub">Paste a LinkedIn job posting. The agent finds the company, its website, and the page on its own site (or job board) that lists every open job.</p>
+  <div class="flow">
+    <span class="box">LinkedIn job</span>→<span class="box">company + website</span>→<span class="box">careers page</span>→<span class="box">job list page</span>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-tab="single">Single URL</button>
+    <button class="tab" data-tab="batch">Batch test</button>
+  </div>
+
+  <section class="card" id="tab-single">
+    <div class="row">
+      <input type="text" id="url" placeholder="https://www.linkedin.com/jobs/view/4427787182/">
+      <button class="run" id="go">Find job list</button>
+    </div>
+    <div class="hint">Try the example: <button class="link-btn" id="example">Harvey (Ashby board)</button></div>
+    <div id="out"></div>
+  </section>
+
+  <section class="card hidden" id="tab-batch">
+    <textarea id="batch" placeholder="One LinkedIn job URL per line (up to 30)"></textarea>
+    <div class="row" style="margin-top:10px; justify-content: space-between; align-items:center">
+      <div class="hint" style="margin:0">Runs 3 at a time and reports the success rate.</div>
+      <button class="run" id="gobatch">Run batch</button>
+    </div>
+    <div id="bstats"></div>
+    <div id="bout"></div>
+  </section>
+
+  <footer>Verification: job boards are checked through the job board's own public API (open-job count) where it has one; self-hosted pages must link to several individual job ads.</footer>
+</main>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const esc = (s) => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const link = (u) => u ? `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u)}</a>` : "-";
+
+document.querySelectorAll(".tab").forEach(b => b.onclick = () => {
+  document.querySelectorAll(".tab").forEach(x => x.classList.toggle("active", x === b));
+  $("tab-single").classList.toggle("hidden", b.dataset.tab !== "single");
+  $("tab-batch").classList.toggle("hidden", b.dataset.tab !== "batch");
+});
+$("example").onclick = () => { $("url").value = "https://www.linkedin.com/jobs/view/4427787182/"; runOne(); };
+$("go").onclick = runOne;
+$("url").addEventListener("keydown", e => { if (e.key === "Enter") runOne(); });
+
+function resultCard(r) {
+  const title = {success: "Job list page found", partial: "Careers page found (job list not confirmed)", failed: "Not found"}[r.status] || r.status;
+  const jobs = r.job_count != null ? `${r.job_count} open jobs` : "";
+  return `<div class="result ${esc(r.status)}">
+    <h3>${esc(title)}</h3>
+    <div class="kv">
+      <div>Job list page</div><div class="big">${link(r.job_list_url)}</div>
+      ${r.ats_board ? `<div>Job board</div><div>${link(r.ats_board)} <span class="badge">same jobs, on the ATS</span></div>` : ""}
+      <div>Company</div><div>${esc(r.company_name || "-")}</div>
+      <div>Website</div><div>${link(r.company_website)} ${r.website_source ? `<span class="badge">${esc(r.website_source)}</span>` : ""}</div>
+      <div>Careers page</div><div>${link(r.careers_page)}</div>
+      <div>Found via</div><div>${esc(r.method || "-")} ${r.ats ? `<span class="badge">${esc(r.ats)}</span>` : ""} ${esc(jobs)}</div>
+      <div>Check</div><div>${esc(r.note || "-")}</div>
+      <div>Time</div><div>${esc(r.elapsed_s)}s</div>
+    </div></div>`;
+}
+
+function runOne() {
+  const url = $("url").value.trim();
+  if (!url) return;
+  $("go").disabled = true;
+  $("out").innerHTML = `<ul class="steps" id="steps"></ul><div id="res"></div>`;
+  const es = new EventSource(`/api/stream?url=${encodeURIComponent(url)}`);
+  es.addEventListener("step", e => {
+    const s = JSON.parse(e.data);
+    if (s.stage === "done") return;
+    const li = document.createElement("li");
+    li.className = s.ok === true ? "ok" : s.ok === false ? "bad" : "";
+    li.innerHTML = `<span class="t">${s.t.toFixed(1)}s</span><span class="badge">${esc(s.stage)}</span><span>${esc(s.message)}${s.url ? `<br>${link(s.url)}` : ""}</span>`;
+    $("steps").appendChild(li);
+  });
+  es.addEventListener("result", e => { $("res").innerHTML = resultCard(JSON.parse(e.data)); });
+  const end = () => { es.close(); $("go").disabled = false; };
+  es.addEventListener("result", end);
+  es.onerror = () => { if (!$("res").innerHTML) $("res").innerHTML = `<div class="result failed"><h3>Connection lost</h3></div>`; end(); };
+}
+
+$("gobatch").onclick = async () => {
+  const urls = $("batch").value.split("\n").map(s => s.split("#")[0].trim()).filter(Boolean).slice(0, 30);
+  if (!urls.length) return;
+  $("gobatch").disabled = true;
+  const rows = urls.map((u, i) => ({i, u, r: null}));
+  const render = () => {
+    const done = rows.filter(x => x.r);
+    const ok = done.filter(x => x.r.status === "success").length;
+    const part = done.filter(x => x.r.status === "partial").length;
+    const avg = done.length ? (done.reduce((a, x) => a + (x.r.elapsed_s || 0), 0) / done.length).toFixed(1) : "-";
+    $("bstats").innerHTML = `<div class="stats">
+      <div class="stat"><b>${done.length ? Math.round(100 * ok / done.length) : 0}%</b><span>success rate (${ok}/${done.length})</span></div>
+      <div class="stat"><b>${part}</b><span>partial</span></div>
+      <div class="stat"><b>${done.length}/${rows.length}</b><span>done</span></div>
+      <div class="stat"><b>${avg}s</b><span>avg time</span></div></div>`;
+    $("bout").innerHTML = `<table><tr><th>#</th><th>Company</th><th>Job list page</th><th>Status</th><th>Via</th></tr>` +
+      rows.map(x => x.r
+        ? `<tr><td>${x.i + 1}</td><td>${esc(x.r.company_name || "?")}</td><td>${x.r.job_list_url ? link(x.r.job_list_url) : esc(x.r.note || "")}</td><td class="s-${esc(x.r.status)}">${esc(x.r.status)}</td><td>${esc(x.r.method || "")}${x.r.ats ? " · " + esc(x.r.ats) : ""}</td></tr>`
+        : `<tr><td>${x.i + 1}</td><td colspan="2">${esc(x.u)}</td><td class="s-running">running…</td><td></td></tr>`).join("") + `</table>`;
+  };
+  render();
+  let next = 0;
+  const worker = async () => {
+    while (next < rows.length) {
+      const row = rows[next++];
+      try {
+        const resp = await fetch(`/api/resolve?url=${encodeURIComponent(row.u)}`);
+        row.r = resp.ok ? await resp.json() : {status: "failed", note: `HTTP ${resp.status}`};
+      } catch (e) { row.r = {status: "failed", note: String(e)}; }
+      render();
+    }
+  };
+  await Promise.all([worker(), worker(), worker()]);
+  $("gobatch").disabled = false;
+};
+</script>
+</body>
+</html>

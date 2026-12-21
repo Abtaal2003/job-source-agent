@@ -1,0 +1,1858 @@
+{
+  "summary": {
+    "total": 20,
+    "success": 17,
+    "success_rate": 0.85,
+    "partial": 1,
+    "linkedin_step_ok": 20,
+    "website_step_ok": 20,
+    "methods": {
+      "crawl_ats": 8,
+      "crawl_list": 7,
+      "ats_slug_probe": 1,
+      "homepage_ats": 1
+    },
+    "ats": {
+      "ashby": 1,
+      "greenhouse": 4,
+      "self-hosted": 7,
+      "recruitee": 1,
+      "workday": 3,
+      "adp": 1
+    },
+    "failed_stage": {
+      "careers": 3
+    },
+    "avg_seconds": 21.3,
+    "expected_checked": 0,
+    "expected_matched": 0
+  },
+  "results": [
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4334756710/",
+      "job_id": "4334756710",
+      "job_title": "Software Engineer (Full-Stack)",
+      "company_name": "CorePlan",
+      "company_linkedin_url": "https://au.linkedin.com/company/coreplan",
+      "company_website": "https://www.coreplan.io/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.coreplan.io/careers",
+      "job_list_url": "https://jobs.ashbyhq.com/coreplan",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "ashby",
+      "verified": true,
+      "job_count": 10,
+      "note": "ashby API: 10 open jobs",
+      "failed_stage": "",
+      "elapsed_s": 11.06,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4334756710; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4334756710/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: CorePlan | Job: Software Engineer (Full-Stack)",
+          "url": "https://au.linkedin.com/company/coreplan",
+          "ok": true,
+          "t": 0.49
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.coreplan.io",
+          "url": "https://www.coreplan.io",
+          "ok": true,
+          "t": 7.59
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'CorePlan | Drilling Management Software', 41 links",
+          "url": "https://www.coreplan.io/",
+          "ok": true,
+          "t": 9.22
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 9.23
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers at CorePlan'",
+          "url": "https://www.coreplan.io/careers",
+          "ok": null,
+          "t": 10.77
+        },
+        {
+          "stage": "verify",
+          "message": "ashby board https://jobs.ashbyhq.com/coreplan: ashby API: 10 open jobs",
+          "url": "https://jobs.ashbyhq.com/coreplan",
+          "ok": true,
+          "t": 11.06
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://jobs.ashbyhq.com/coreplan",
+          "url": "https://jobs.ashbyhq.com/coreplan",
+          "ok": true,
+          "t": 11.06
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4502894474/",
+      "job_id": "4502894474",
+      "job_title": "Product Software Engineer",
+      "company_name": "QHeat",
+      "company_linkedin_url": "https://fi.linkedin.com/company/qheat",
+      "company_website": "https://qheat.fi/",
+      "website_source": "domain_guess",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "no careers page found",
+      "failed_stage": "careers",
+      "elapsed_s": 23.32,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4502894474; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4502894474/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: QHeat | Job: Product Software Engineer",
+          "url": "https://fi.linkedin.com/company/qheat",
+          "ok": true,
+          "t": 2.45
+        },
+        {
+          "stage": "website",
+          "message": "LinkedIn company page: no website listed on the LinkedIn company page",
+          "url": "https://fi.linkedin.com/company/qheat",
+          "ok": false,
+          "t": 18.64
+        },
+        {
+          "stage": "website",
+          "message": "Trying likely domains for the company name",
+          "url": "",
+          "ok": null,
+          "t": 18.64
+        },
+        {
+          "stage": "website",
+          "message": "Website found by checking likely domains: https://qheat.fi/",
+          "url": "https://qheat.fi/",
+          "ok": true,
+          "t": 19.02
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'QHeat | Clean Geothermal Energy for Built Environments', 19 links",
+          "url": "https://www.qheat.com/",
+          "ok": true,
+          "t": 19.02
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 19.03
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name",
+          "url": "",
+          "ok": null,
+          "t": 21.79
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: no careers page found",
+          "url": "",
+          "ok": false,
+          "t": 23.32
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4472294278/",
+      "job_id": "4472294278",
+      "job_title": "Senior Product Manager (Roadmap) - Star Trek Fleet Command",
+      "company_name": "Scopely",
+      "company_linkedin_url": "https://www.linkedin.com/company/scopely",
+      "company_website": "https://www.scopely.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.scopely.com/us/en/search-results",
+      "job_list_url": "https://job-boards.greenhouse.io/scopely",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "greenhouse",
+      "verified": true,
+      "job_count": 155,
+      "note": "greenhouse API: 155 open jobs",
+      "failed_stage": "",
+      "elapsed_s": 26.69,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4472294278; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4472294278/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Scopely | Job: Senior Product Manager (Roadmap) - Star Trek Fleet Command",
+          "url": "https://www.linkedin.com/company/scopely",
+          "ok": true,
+          "t": 4.59
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.scopely.com",
+          "url": "http://www.scopely.com",
+          "ok": true,
+          "t": 17.42
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Scopely | Global interactive Mobile-first video game company', 19 links",
+          "url": "https://www.scopely.com/en",
+          "ok": true,
+          "t": 17.94
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Join us' (18); 'Life at Scopely' (10)",
+          "url": "",
+          "ok": null,
+          "t": 17.94
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Join us' -> 'Scopely: Inspire Play, Every Day'",
+          "url": "https://careers.scopely.com/us/en",
+          "ok": null,
+          "t": 19.26
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.scopely.com/us/en",
+          "ok": null,
+          "t": 25.48
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Browse open positions' -> 'job openings at Scopely'",
+          "url": "https://careers.scopely.com/us/en/search-results",
+          "ok": null,
+          "t": 26.45
+        },
+        {
+          "stage": "verify",
+          "message": "greenhouse board https://job-boards.greenhouse.io/scopely: greenhouse API: 155 open jobs",
+          "url": "https://job-boards.greenhouse.io/scopely",
+          "ok": true,
+          "t": 26.69
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://job-boards.greenhouse.io/scopely",
+          "url": "https://job-boards.greenhouse.io/scopely",
+          "ok": true,
+          "t": 26.69
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4503447346/",
+      "job_id": "4503447346",
+      "job_title": "Marketing Manager",
+      "company_name": "Stellar Recruitment",
+      "company_linkedin_url": "https://au.linkedin.com/company/stellar-recruitment",
+      "company_website": "https://stellarrecruitment.com.au/",
+      "website_source": "domain_guess",
+      "apply_url": "",
+      "careers_page": "https://www.stellarrecruitment.com/job-results#/",
+      "job_list_url": "https://www.stellarrecruitment.com/job-results#/",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 15 job links, 0 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 39.27,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4503447346; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4503447346/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Stellar Recruitment | Job: Marketing Manager",
+          "url": "https://au.linkedin.com/company/stellar-recruitment",
+          "ok": true,
+          "t": 12.3
+        },
+        {
+          "stage": "website",
+          "message": "LinkedIn company page: no website listed on the LinkedIn company page",
+          "url": "https://au.linkedin.com/company/stellar-recruitment",
+          "ok": false,
+          "t": 24.02
+        },
+        {
+          "stage": "website",
+          "message": "Trying likely domains for the company name",
+          "url": "",
+          "ok": null,
+          "t": 24.02
+        },
+        {
+          "stage": "website",
+          "message": "Website found by checking likely domains: https://stellarrecruitment.com.au/",
+          "url": "https://stellarrecruitment.com.au/",
+          "ok": true,
+          "t": 25.82
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Stellar Recruitment connects job seekers  and employers', 62 links",
+          "url": "https://www.stellarrecruitment.com/",
+          "ok": true,
+          "t": 25.82
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Browse Jobs' (23); 'Join Us' (19); 'Agriculture & Primary Industri' (11)",
+          "url": "",
+          "ok": null,
+          "t": 25.83
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Browse Jobs' -> 'Job Search | Stellar Recruitment'",
+          "url": "https://www.stellarrecruitment.com/job-results",
+          "ok": null,
+          "t": 25.94
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.stellarrecruitment.com/job-results#/",
+          "ok": null,
+          "t": 33.8
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 15 job links, 0 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.stellarrecruitment.com/job-results#/",
+          "ok": true,
+          "t": 33.89
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Join Us' -> 'Join Stellar Recruitment Australia New Zealand'",
+          "url": "https://www.stellarrecruitment.com/join-us",
+          "ok": null,
+          "t": 34.04
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.stellarrecruitment.com/join-us",
+          "ok": null,
+          "t": 38.73
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'APPLY NOW' -> 'Job Application | Stellar Recruitment | NZ & AU'",
+          "url": "https://www.stellarrecruitment.com/job-application?jobID=0dd0e2b3-022a-4430-9542-7c43128eab1b",
+          "ok": null,
+          "t": 38.88
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'APPLY NOW' -> 'Job Application | Stellar Recruitment | NZ & AU'",
+          "url": "https://www.stellarrecruitment.com/job-application?jobID=0eb155c2-7530-435f-9ecb-a53c170e140c",
+          "ok": null,
+          "t": 39.24
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://www.stellarrecruitment.com/job-results#/",
+          "url": "https://www.stellarrecruitment.com/job-results#/",
+          "ok": true,
+          "t": 39.27
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.stellarrecruitment.com/job-results#/",
+          "url": "https://www.stellarrecruitment.com/job-results#/",
+          "ok": true,
+          "t": 39.27
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4487749232/",
+      "job_id": "4487749232",
+      "job_title": "Senior Product Designer",
+      "company_name": "Mentimeter",
+      "company_linkedin_url": "https://se.linkedin.com/company/mentimeter",
+      "company_website": "https://www.mentimeter.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.mentimeter.com/jobs",
+      "job_list_url": "https://job-boards.eu.greenhouse.io/mentimeter",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "greenhouse",
+      "verified": true,
+      "job_count": 16,
+      "note": "greenhouse API: 16 open jobs",
+      "failed_stage": "",
+      "elapsed_s": 16.08,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4487749232; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4487749232/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Mentimeter | Job: Senior Product Designer",
+          "url": "https://se.linkedin.com/company/mentimeter",
+          "ok": true,
+          "t": 12.24
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.mentimeter.com/?utm_source=linkedin&utm_medium=organic_social&utm_content=header website link",
+          "url": "https://www.mentimeter.com/?utm_source=linkedin&utm_medium=organic_social&utm_content=header website link",
+          "ok": true,
+          "t": 14.89
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Interactive presentation & audience engagement tool - Mentimeter', 79 links",
+          "url": "https://www.mentimeter.com/",
+          "ok": true,
+          "t": 15.39
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Jobs' (19); 'Network with us' (10)",
+          "url": "",
+          "ok": null,
+          "t": 15.4
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Jobs' -> 'Careers at Mentimeter - Mentimeter'",
+          "url": "https://www.mentimeter.com/jobs",
+          "ok": null,
+          "t": 15.92
+        },
+        {
+          "stage": "verify",
+          "message": "greenhouse board https://job-boards.eu.greenhouse.io/mentimeter: greenhouse API: 16 open jobs",
+          "url": "https://job-boards.eu.greenhouse.io/mentimeter",
+          "ok": true,
+          "t": 16.08
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://job-boards.eu.greenhouse.io/mentimeter",
+          "url": "https://job-boards.eu.greenhouse.io/mentimeter",
+          "ok": true,
+          "t": 16.08
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4496334521/",
+      "job_id": "4496334521",
+      "job_title": "Recruitment Consultant",
+      "company_name": "Henderson Scott",
+      "company_linkedin_url": "https://uk.linkedin.com/company/hendersonscott",
+      "company_website": "https://hendersonscott.co.uk/",
+      "website_source": "domain_guess",
+      "apply_url": "",
+      "careers_page": "https://www.hendersonscott.co.uk/work-for-us/",
+      "job_list_url": "https://www.hendersonscott.co.uk/work-for-us/",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 11 job links, 10 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 36.59,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4496334521; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4496334521/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Henderson Scott | Job: Recruitment Consultant",
+          "url": "https://uk.linkedin.com/company/hendersonscott",
+          "ok": true,
+          "t": 17.67
+        },
+        {
+          "stage": "website",
+          "message": "LinkedIn company page: no website listed on the LinkedIn company page",
+          "url": "https://uk.linkedin.com/company/hendersonscott",
+          "ok": false,
+          "t": 31.57
+        },
+        {
+          "stage": "website",
+          "message": "Trying likely domains for the company name",
+          "url": "",
+          "ok": null,
+          "t": 31.57
+        },
+        {
+          "stage": "website",
+          "message": "Website found by checking likely domains: https://hendersonscott.co.uk/",
+          "url": "https://hendersonscott.co.uk/",
+          "ok": true,
+          "t": 32.56
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Professional recruitment agency | Henderson Scott', 61 links",
+          "url": "https://www.hendersonscott.co.uk/",
+          "ok": true,
+          "t": 32.57
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Start your job search' (19); 'Career opportunities' (11); 'Work for us' (11)",
+          "url": "",
+          "ok": null,
+          "t": 32.57
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Start your job search' -> 'Find jobs, vacancies | Henderson Scott'",
+          "url": "https://www.hendersonscott.co.uk/jobs/",
+          "ok": null,
+          "t": 32.94
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 30 job links, 14 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.hendersonscott.co.uk/jobs/",
+          "ok": true,
+          "t": 33.04
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Create job alert' -> 'Find jobs, vacancies | Henderson Scott'",
+          "url": "https://www.hendersonscott.co.uk/jobs/?specialism=&jobTitle=&location=",
+          "ok": null,
+          "t": 34.15
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Career opportunities' -> 'Find career opportunities | Henderson Scott'",
+          "url": "https://www.hendersonscott.co.uk/career-opportunities/",
+          "ok": null,
+          "t": 34.47
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.hendersonscott.co.uk/career-opportunities/",
+          "ok": null,
+          "t": 36.32
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Work for us' -> 'Careers at Henderson Scott | Join our recruitment team | Hen'",
+          "url": "https://www.hendersonscott.co.uk/work-for-us/",
+          "ok": null,
+          "t": 36.54
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 11 job links, 10 with role titles; the LinkedIn job is listed here",
+          "url": "https://www.hendersonscott.co.uk/work-for-us/",
+          "ok": true,
+          "t": 36.59
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.hendersonscott.co.uk/work-for-us/",
+          "url": "https://www.hendersonscott.co.uk/work-for-us/",
+          "ok": true,
+          "t": 36.59
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4487843069/",
+      "job_id": "4487843069",
+      "job_title": "Senior DevOps / Cloud Engineer",
+      "company_name": "Aimo",
+      "company_linkedin_url": "https://se.linkedin.com/company/aimo-nordic",
+      "company_website": "https://www.aimo.se/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://career.aimopark.se/jobs",
+      "job_list_url": "https://career.aimopark.se/jobs",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 7 job links, 2 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 12.2,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4487843069; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4487843069/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Aimo | Job: Senior DevOps / Cloud Engineer",
+          "url": "https://se.linkedin.com/company/aimo-nordic",
+          "ok": true,
+          "t": 0.29
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.aimo.se",
+          "url": "http://www.aimo.se",
+          "ok": true,
+          "t": 11.36
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Alla dina mobilitetsbehov under ett tak - Aimo', 43 links",
+          "url": "https://www.aimo.se/",
+          "ok": true,
+          "t": 11.57
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Karri\u00e4r' (28)",
+          "url": "",
+          "ok": null,
+          "t": 11.57
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Karri\u00e4r' -> 'Lediga jobb - Aimo'",
+          "url": "https://career.aimopark.se/jobs",
+          "ok": null,
+          "t": 12.06
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 7 job links, 2 with role titles; the LinkedIn job is listed here",
+          "url": "https://career.aimopark.se/jobs",
+          "ok": true,
+          "t": 12.2
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://career.aimopark.se/jobs",
+          "url": "https://career.aimopark.se/jobs",
+          "ok": true,
+          "t": 12.2
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4482707192/",
+      "job_id": "4482707192",
+      "job_title": "Lead Product Designer | Platform Engineering",
+      "company_name": "RELEX Solutions",
+      "company_linkedin_url": "https://fi.linkedin.com/company/relexsolutions",
+      "company_website": "https://www.relexsolutions.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.relexsolutions.com/careers/",
+      "job_list_url": "https://www.relexsolutions.com/careers/",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 18 job links, 15 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 19.95,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4482707192; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4482707192/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: RELEX Solutions | Job: Lead Product Designer | Platform Engineering",
+          "url": "https://fi.linkedin.com/company/relexsolutions",
+          "ok": true,
+          "t": 1.43
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.relexsolutions.com",
+          "url": "http://www.relexsolutions.com",
+          "ok": true,
+          "t": 15.15
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'RELEX Solutions: Market-leading Supply Chain & Retail Planning', 157 links",
+          "url": "https://www.relexsolutions.com/",
+          "ok": true,
+          "t": 16.17
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19); 'Customer operations' (8); 'Marketing' (8)",
+          "url": "",
+          "ok": null,
+          "t": 16.18
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers | RELEX Solutions'",
+          "url": "https://www.relexsolutions.com/careers/",
+          "ok": null,
+          "t": 16.39
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 18 job links, 15 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.relexsolutions.com/careers/",
+          "ok": true,
+          "t": 16.49
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.relexsolutions.com/careers/",
+          "ok": null,
+          "t": 19.81
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://www.relexsolutions.com/careers/",
+          "url": "https://www.relexsolutions.com/careers/",
+          "ok": true,
+          "t": 19.95
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.relexsolutions.com/careers/",
+          "url": "https://www.relexsolutions.com/careers/",
+          "ok": true,
+          "t": 19.95
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4434039714/",
+      "job_id": "4434039714",
+      "job_title": "Senior software-ingenieur",
+      "company_name": "WaarneemApp",
+      "company_linkedin_url": "https://nl.linkedin.com/company/waarneemapp",
+      "company_website": "https://www.info.waarneemapp.nl/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://info.waarneemapp.nl/jobs",
+      "job_list_url": "https://info.waarneemapp.nl/jobs",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 4 job links, 4 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 22.08,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4434039714; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4434039714/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: WaarneemApp | Job: Senior software-ingenieur",
+          "url": "https://nl.linkedin.com/company/waarneemapp",
+          "ok": true,
+          "t": 16.15
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.info.waarneemapp.nl",
+          "url": "http://www.info.waarneemapp.nl",
+          "ok": true,
+          "t": 21.6
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'WaarneemApp | Planning voor huisartsen', 39 links",
+          "url": "https://info.waarneemapp.nl/",
+          "ok": true,
+          "t": 21.98
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Vacatures' (19)",
+          "url": "",
+          "ok": null,
+          "t": 22.0
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Vacatures' -> 'Jobs (List) | WaarneemApp nieuw'",
+          "url": "https://info.waarneemapp.nl/jobs",
+          "ok": null,
+          "t": 22.06
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 4 job links, 4 with role titles; the LinkedIn job is listed here",
+          "url": "https://info.waarneemapp.nl/jobs",
+          "ok": true,
+          "t": 22.08
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://info.waarneemapp.nl/jobs",
+          "url": "https://info.waarneemapp.nl/jobs",
+          "ok": true,
+          "t": 22.08
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4461968146/",
+      "job_id": "4461968146",
+      "job_title": "Senior Lead Recruiter",
+      "company_name": "Enterprise Solutions from Michael Page",
+      "company_linkedin_url": "https://uk.linkedin.com/company/michaelpage-enterprise-solutions",
+      "company_website": "https://www.enterprise.michaelpage.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.enterprise.michaelpage.com/advice/insights/skills-centric-organisations/beyond-credentials-skills-matter",
+      "job_list_url": "https://enterprise.recruitee.com/",
+      "status": "success",
+      "method": "ats_slug_probe",
+      "ats": "recruitee",
+      "verified": true,
+      "job_count": 8,
+      "note": "recruitee board 'enterprise' has 8 open jobs (matched by name, check it's the right company)",
+      "failed_stage": "",
+      "elapsed_s": 25.28,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4461968146; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4461968146/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Enterprise Solutions from Michael Page | Job: Senior Lead Recruiter",
+          "url": "https://uk.linkedin.com/company/michaelpage-enterprise-solutions",
+          "ok": true,
+          "t": 0.27
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.enterprise.michaelpage.com?utm_source=linkedin&utm_medium=social&utm_campaign=linkedinpage",
+          "url": "https://www.enterprise.michaelpage.com?utm_source=linkedin&utm_medium=social&utm_campaign=linkedinpage",
+          "ok": true,
+          "t": 10.83
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Outsourced & scaled recruitment solutions | Enterprise Solutions from ', 74 links",
+          "url": "https://www.enterprise.michaelpage.com/",
+          "ok": true,
+          "t": 10.99
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'What is skills-first hiring? W' (9); 'What is Project RPO? Hiring at' (9)",
+          "url": "",
+          "ok": null,
+          "t": 10.99
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'What is skills-first hiring? Why busines' -> 'Beyond Credentials: Why Skills Matter More Than Ever in Toda'",
+          "url": "https://www.enterprise.michaelpage.com/advice/insights/skills-centric-organisations/beyond-credentials-skills-matter",
+          "ok": null,
+          "t": 11.35
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.enterprise.michaelpage.com/advice/insights/skills-centric-organisations/beyond-credentials-skills-matter",
+          "ok": null,
+          "t": 14.37
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'What is Project RPO? Hiring at speed and' -> 'What is Project RPO? Scaling hiring fast for business growth'",
+          "url": "https://www.enterprise.michaelpage.com/advice/insights/talent-solutions-and-strategies/what-is-project-rpo",
+          "ok": null,
+          "t": 14.62
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.enterprise.michaelpage.com/advice/insights/talent-solutions-and-strategies/what-is-project-rpo",
+          "ok": null,
+          "t": 17.41
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'What is Recruitment Process Outsourcing?' -> 'What is Recruitment Process Outsourcing? RPO explained | Ent'",
+          "url": "https://www.enterprise.michaelpage.com/advice/insights/talent-solutions-and-strategies/what-recruitment-process-outsourcing-fast-efficient-hiring-scale",
+          "ok": null,
+          "t": 17.79
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'hiring in countries where your team has ' -> 'Master Global Recruitment with PageGroup | Enterprise Soluti'",
+          "url": "https://www.enterprise.michaelpage.com/advice/insights/talent-solutions-and-strategies/crossing-borders-challenges-and-solutions-global-recruitment-campaigns",
+          "ok": null,
+          "t": 17.96
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 17.99
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://www.enterprise.michaelpage.com/advice/insights/skills-centric-organisations/beyond-credentials-skills-matter",
+          "ok": null,
+          "t": 19.62
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name",
+          "url": "",
+          "ok": null,
+          "t": 19.62
+        },
+        {
+          "stage": "fallback",
+          "message": "recruitee board 'enterprise' has 8 open jobs (matched by name, check it's the right company)",
+          "url": "https://enterprise.recruitee.com/",
+          "ok": true,
+          "t": 25.28
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://enterprise.recruitee.com/",
+          "url": "https://enterprise.recruitee.com/",
+          "ok": true,
+          "t": 25.28
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4487561433/",
+      "job_id": "4487561433",
+      "job_title": "Intermediate Accountant",
+      "company_name": "The Arcticom Group",
+      "company_linkedin_url": "https://www.linkedin.com/company/the-arcticom-group",
+      "company_website": "https://thearcticomgroup.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://thearcticomgroup.com/careers/",
+      "job_list_url": "https://thearcticomgroup.com/careers/",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 46.05,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4487561433; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4487561433/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: The Arcticom Group | Job: Intermediate Accountant",
+          "url": "https://www.linkedin.com/company/the-arcticom-group",
+          "ok": true,
+          "t": 12.33
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://thearcticomgroup.com",
+          "url": "https://thearcticomgroup.com",
+          "ok": true,
+          "t": 19.23
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'The Arcticom Group \u2013 Leading the best in mechanical services', 64 links",
+          "url": "https://thearcticomgroup.com/",
+          "ok": true,
+          "t": 20.21
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19); 'Join Us' (19)",
+          "url": "",
+          "ok": null,
+          "t": 20.22
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers \u2013 The Arcticom Group'",
+          "url": "https://thearcticomgroup.com/careers/",
+          "ok": null,
+          "t": 20.54
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://thearcticomgroup.com/careers/",
+          "ok": null,
+          "t": 27.19
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Join Us' -> 'Join Us \u2013 The Arcticom Group'",
+          "url": "https://thearcticomgroup.com/join/",
+          "ok": null,
+          "t": 28.06
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://thearcticomgroup.com/join/",
+          "ok": null,
+          "t": 33.08
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 33.13
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Careers \u2013 The Arcticom Group'",
+          "url": "https://thearcticomgroup.com/careers/",
+          "ok": null,
+          "t": 39.69
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Careers \u2013 The Arcticom Group'",
+          "url": "https://thearcticomgroup.com/careers/",
+          "ok": null,
+          "t": 41.82
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://thearcticomgroup.com/careers/",
+          "ok": null,
+          "t": 43.59
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name",
+          "url": "",
+          "ok": null,
+          "t": 43.59
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://thearcticomgroup.com/careers/",
+          "url": "https://thearcticomgroup.com/careers/",
+          "ok": false,
+          "t": 46.05
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4338754694/",
+      "job_id": "4338754694",
+      "job_title": "Principal Machine Learning Scientist",
+      "company_name": "Fin",
+      "company_linkedin_url": "https://www.linkedin.com/company/fin",
+      "company_website": "https://fin.ai/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://fin.ai/careers",
+      "job_list_url": "https://job-boards.greenhouse.io/intercom",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "greenhouse",
+      "verified": true,
+      "job_count": 158,
+      "note": "greenhouse API: 158 open jobs",
+      "failed_stage": "",
+      "elapsed_s": 11.87,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4338754694; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4338754694/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Fin | Job: Principal Machine Learning Scientist",
+          "url": "https://www.linkedin.com/company/fin",
+          "ok": true,
+          "t": 3.93
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://fin.ai",
+          "url": "https://fin.ai",
+          "ok": true,
+          "t": 10.47
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Fin. The highest performing Customer Agent', 84 links",
+          "url": "https://fin.ai/",
+          "ok": true,
+          "t": 11.31
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 11.33
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers at Fin: Current Job Openings'",
+          "url": "https://fin.ai/careers",
+          "ok": null,
+          "t": 11.63
+        },
+        {
+          "stage": "verify",
+          "message": "greenhouse board https://job-boards.greenhouse.io/intercom: greenhouse API: 158 open jobs",
+          "url": "https://job-boards.greenhouse.io/intercom",
+          "ok": true,
+          "t": 11.87
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://job-boards.greenhouse.io/intercom",
+          "url": "https://job-boards.greenhouse.io/intercom",
+          "ok": true,
+          "t": 11.87
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4490952480/",
+      "job_id": "4490952480",
+      "job_title": "Business Systems Analyst - Support Services",
+      "company_name": "Cambia Health Solutions",
+      "company_linkedin_url": "https://www.linkedin.com/company/cambia-health-solutions",
+      "company_website": "https://www.cambiahealth.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.cambiahealth.com/careers/careers-at-cambia/",
+      "job_list_url": "https://cambiahealth.wd504.myworkdayjobs.com/External",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "workday",
+      "verified": true,
+      "job_count": null,
+      "note": "workday board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 9.59,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4490952480; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4490952480/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Cambia Health Solutions | Job: Business Systems Analyst - Support Services",
+          "url": "https://www.linkedin.com/company/cambia-health-solutions",
+          "ok": true,
+          "t": 1.35
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.cambiahealth.com",
+          "url": "http://www.cambiahealth.com",
+          "ok": true,
+          "t": 7.96
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Home \u2014 Cambia Health Solutions', 28 links",
+          "url": "https://www.cambiahealth.com/",
+          "ok": true,
+          "t": 8.69
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers at Cambia' (18); 'Job seeker resources' (18); 'Life at Cambia' (18)",
+          "url": "",
+          "ok": null,
+          "t": 8.69
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers at Cambia' -> 'Careers at Cambia \u2014 Cambia Health Solutions'",
+          "url": "https://www.cambiahealth.com/careers/careers-at-cambia/",
+          "ok": null,
+          "t": 8.85
+        },
+        {
+          "stage": "verify",
+          "message": "workday board https://cambiahealth.wd504.myworkdayjobs.com/External: workday board loads (HTTP 200)",
+          "url": "https://cambiahealth.wd504.myworkdayjobs.com/External",
+          "ok": true,
+          "t": 9.59
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://cambiahealth.wd504.myworkdayjobs.com/External",
+          "url": "https://cambiahealth.wd504.myworkdayjobs.com/External",
+          "ok": true,
+          "t": 9.59
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4504174350/",
+      "job_id": "4504174350",
+      "job_title": "Business Operations Analyst",
+      "company_name": "U.S. Bank",
+      "company_linkedin_url": "https://www.linkedin.com/company/us-bank",
+      "company_website": "https://www.usbank.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.usbank.com/global/en",
+      "job_list_url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "workday",
+      "verified": true,
+      "job_count": null,
+      "note": "workday board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 12.58,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4504174350; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4504174350/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: U.S. Bank | Job: Business Operations Analyst",
+          "url": "https://www.linkedin.com/company/us-bank",
+          "ok": true,
+          "t": 3.29
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.usbank.com/index.html",
+          "url": "https://www.usbank.com/index.html",
+          "ok": true,
+          "t": 9.91
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Personal Banking, Credit Cards, Loans & Investing | U.S. Bank', 111 links",
+          "url": "https://www.usbank.com/index.html",
+          "ok": true,
+          "t": 10.38
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (20)",
+          "url": "",
+          "ok": null,
+          "t": 10.39
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers at U.S. Bank | Find a Career'",
+          "url": "https://careers.usbank.com/global/en",
+          "ok": null,
+          "t": 11.87
+        },
+        {
+          "stage": "verify",
+          "message": "workday board https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers: workday board loads (HTTP 200)",
+          "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
+          "ok": true,
+          "t": 12.58
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
+          "url": "https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers",
+          "ok": true,
+          "t": 12.58
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4500242573/",
+      "job_id": "4500242573",
+      "job_title": "Technical Product Manager",
+      "company_name": "Qvantum Sverige",
+      "company_linkedin_url": "https://se.linkedin.com/company/qvantum-sverige",
+      "company_website": "https://www.qvantum.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "no careers page found",
+      "failed_stage": "careers",
+      "elapsed_s": 22.56,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4500242573; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4500242573/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Qvantum Sverige | Job: Technical Product Manager",
+          "url": "https://se.linkedin.com/company/qvantum-sverige",
+          "ok": true,
+          "t": 1.77
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.qvantum.com",
+          "url": "http://www.qvantum.com",
+          "ok": true,
+          "t": 10.95
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage (rendered): 'Qvantum: smarter heating and cooling for every building', 22 links",
+          "url": "https://www.qvantum.com/",
+          "ok": true,
+          "t": 15.39
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 15.39
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name",
+          "url": "",
+          "ok": null,
+          "t": 17.89
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: no careers page found",
+          "url": "",
+          "ok": false,
+          "t": 22.56
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4497250003/",
+      "job_id": "4497250003",
+      "job_title": "RN",
+      "company_name": "North Mississippi Health Services",
+      "company_linkedin_url": "https://www.linkedin.com/company/north-mississippi-health-services",
+      "company_website": "https://www.nmhs.net/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://nmhs.wd108.myworkdayjobs.com/NMHS",
+      "status": "success",
+      "method": "homepage_ats",
+      "ats": "workday",
+      "verified": true,
+      "job_count": null,
+      "note": "workday board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 11.71,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4497250003; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4497250003/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: North Mississippi Health Services | Job: RN",
+          "url": "https://www.linkedin.com/company/north-mississippi-health-services",
+          "ok": true,
+          "t": 3.63
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.nmhs.net/careers",
+          "url": "http://www.nmhs.net/careers",
+          "ok": true,
+          "t": 10.31
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'North Mississippi Health Services | NMHS', 64 links",
+          "url": "https://www.nmhs.net/",
+          "ok": true,
+          "t": 11.06
+        },
+        {
+          "stage": "verify",
+          "message": "workday board https://nmhs.wd108.myworkdayjobs.com/NMHS: workday board loads (HTTP 200)",
+          "url": "https://nmhs.wd108.myworkdayjobs.com/NMHS",
+          "ok": true,
+          "t": 11.71
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://nmhs.wd108.myworkdayjobs.com/NMHS",
+          "url": "https://nmhs.wd108.myworkdayjobs.com/NMHS",
+          "ok": true,
+          "t": 11.71
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4469518787/",
+      "job_id": "4469518787",
+      "job_title": "Software Development Engineer, GCNA-D",
+      "company_name": "Amazon Web Services (AWS)",
+      "company_linkedin_url": "https://www.linkedin.com/company/amazon-web-services",
+      "company_website": "https://aws.amazon.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+      "job_list_url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 18 job links, 8 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 28.5,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4469518787; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4469518787/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Amazon Web Services (AWS) | Job: Software Development Engineer, GCNA-D",
+          "url": "https://www.linkedin.com/company/amazon-web-services",
+          "ok": true,
+          "t": 10.55
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://aws.amazon.com",
+          "url": "http://aws.amazon.com",
+          "ok": true,
+          "t": 19.7
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Cloud Computing & AI Services - Amazon Web Services (AWS)', 295 links",
+          "url": "https://aws.amazon.com/",
+          "ok": true,
+          "t": 19.99
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (9); 'Careers' (8)",
+          "url": "",
+          "ok": null,
+          "t": 20.01
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Bring Your Ideas to Life at AWS - AWS Careers'",
+          "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+          "ok": null,
+          "t": 20.44
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 18 job links, 8 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+          "ok": true,
+          "t": 20.51
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services",
+          "ok": null,
+          "t": 23.83
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Jobs' -> 'Amazon Jobs | Impact the Future, Today | AtoZ Amazon'",
+          "url": "https://atoz.amazon/en-us/jobs",
+          "ok": null,
+          "t": 23.99
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://atoz.amazon/en-us/jobs",
+          "ok": null,
+          "t": 26.95
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View all jobs' -> 'AWS Data Center Careers | Amazon Jobs'",
+          "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services/data-centers",
+          "ok": null,
+          "t": 27.72
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View jobs' -> 'Arlington Area, Virginia'",
+          "url": "https://atoz.amazon/en-us/jobs/locations/united-states/virginia/arlington",
+          "ok": null,
+          "t": 28.45
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+          "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+          "ok": true,
+          "t": 28.5
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+          "url": "https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F",
+          "ok": true,
+          "t": 28.5
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4486810203/",
+      "job_id": "4486810203",
+      "job_title": "Enterprise Data Analyst",
+      "company_name": "MP Materials",
+      "company_linkedin_url": "https://www.linkedin.com/company/mp-materials",
+      "company_website": "https://mpmaterials.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://mpmaterials.com/careers/",
+      "job_list_url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2025028d-7acd-4c20-b3da-c49a0d760dac",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "adp",
+      "verified": true,
+      "job_count": null,
+      "note": "adp board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 7.75,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4486810203; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4486810203/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: MP Materials | Job: Enterprise Data Analyst",
+          "url": "https://www.linkedin.com/company/mp-materials",
+          "ok": true,
+          "t": 0.34
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://mpmaterials.com",
+          "url": "https://mpmaterials.com",
+          "ok": true,
+          "t": 6.57
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'MP Materials | Rare Earth Materials & Magnetics Producer', 17 links",
+          "url": "https://mpmaterials.com/",
+          "ok": true,
+          "t": 7.19
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 7.19
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers | MP Materials'",
+          "url": "https://mpmaterials.com/careers/",
+          "ok": null,
+          "t": 7.49
+        },
+        {
+          "stage": "verify",
+          "message": "adp board https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2025028d-7acd-4c20-b3da-c49a0d760dac: adp board loads (HTTP 200)",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2025028d-7acd-4c20-b3da-c49a0d760dac",
+          "ok": true,
+          "t": 7.75
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2025028d-7acd-4c20-b3da-c49a0d760dac",
+          "url": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2025028d-7acd-4c20-b3da-c49a0d760dac",
+          "ok": true,
+          "t": 7.75
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4401921304/",
+      "job_id": "4401921304",
+      "job_title": "DevOps Engineer",
+      "company_name": "Slotmill",
+      "company_linkedin_url": "https://se.linkedin.com/company/slotmill",
+      "company_website": "https://www.slotmill.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://slotmill.com/careers",
+      "job_list_url": "https://slotmill.com/careers",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 1 job links, 1 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 20.45,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4401921304; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4401921304/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Slotmill | Job: DevOps Engineer",
+          "url": "https://se.linkedin.com/company/slotmill",
+          "ok": true,
+          "t": 3.68
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.slotmill.com",
+          "url": "http://www.slotmill.com",
+          "ok": true,
+          "t": 18.96
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Slotmill | Premium Slot Games for Online Casino Operators', 70 links",
+          "url": "https://slotmill.com/",
+          "ok": true,
+          "t": 20.29
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 20.29
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'careers' -> 'Careers | Join Our Game Studio - Slotmill'",
+          "url": "https://slotmill.com/careers",
+          "ok": null,
+          "t": 20.44
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 1 job links, 1 with role titles; the LinkedIn job is listed here",
+          "url": "https://slotmill.com/careers",
+          "ok": true,
+          "t": 20.45
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://slotmill.com/careers",
+          "url": "https://slotmill.com/careers",
+          "ok": true,
+          "t": 20.45
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4489139745/",
+      "job_id": "4489139745",
+      "job_title": "Senior Product Manager, App o11y | Ireland | Remote",
+      "company_name": "Grafana Labs",
+      "company_linkedin_url": "https://www.linkedin.com/company/grafana-labs",
+      "company_website": "https://grafana.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://grafana.com/careers/",
+      "job_list_url": "https://job-boards.greenhouse.io/grafanalabs",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "greenhouse",
+      "verified": true,
+      "job_count": 105,
+      "note": "greenhouse API: 105 open jobs",
+      "failed_stage": "",
+      "elapsed_s": 22.01,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4489139745; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4489139745/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Grafana Labs | Job: Senior Product Manager, App o11y | Ireland | Remote",
+          "url": "https://www.linkedin.com/company/grafana-labs",
+          "ok": true,
+          "t": 14.38
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://grafana.com",
+          "url": "https://grafana.com",
+          "ok": true,
+          "t": 21.19
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Full-stack observability for the agentic era | Grafana Labs', 120 links",
+          "url": "https://grafana.com/",
+          "ok": true,
+          "t": 21.55
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 21.56
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers at Grafana Labs | Build the Future of Observability '",
+          "url": "https://grafana.com/careers/",
+          "ok": null,
+          "t": 21.81
+        },
+        {
+          "stage": "verify",
+          "message": "greenhouse board https://job-boards.greenhouse.io/grafanalabs: greenhouse API: 105 open jobs",
+          "url": "https://job-boards.greenhouse.io/grafanalabs",
+          "ok": true,
+          "t": 22.01
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://job-boards.greenhouse.io/grafanalabs",
+          "url": "https://job-boards.greenhouse.io/grafanalabs",
+          "ok": true,
+          "t": 22.01
+        }
+      ]
+    }
+  ]
+}

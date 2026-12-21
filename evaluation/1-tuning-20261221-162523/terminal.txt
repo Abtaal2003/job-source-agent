@@ -1,0 +1,93 @@
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run pytest -q
+......................................................................                                           [100%]
+================================================== warnings summary ===================================================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+70 passed, 1 warning in 9.39s
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python -m jobsource https://www.linkedin.com/jobs/view/4485164474/
+[   0.0s]  - linkedin  Job id 4485164474; reading the public job page
+[   0.5s] OK linkedin  Company: Harvey | Job: Deal Operations Analyst
+[   8.5s] OK website   Website from LinkedIn company page: http://www.harvey.ai
+[   8.8s] OK careers   Loaded homepage: 'Harvey | AI for legal and professional services', 79 links
+[   8.8s]  - careers   Best candidate links: 'Careers → Join our team and he' (19)
+[   9.0s]  - careers   Opened 'Careers → Join our team and help Harvey ' -> 'Careers | Harvey'
+[   9.1s] OK verify    self-hosted list: 0 job links, 0 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)
+[  10.4s]  - careers   Rendered the careers page in a headless browser to see JavaScript-loaded jobs
+[  10.6s] OK verify    Using the job list found earlier: https://www.harvey.ai/careers
+[  10.6s] OK done      SUCCESS: https://www.harvey.ai/careers
+
+Company      : Harvey  (https://www.harvey.ai/)
+Job list page: https://www.harvey.ai/careers
+Status       : success  via crawl_list
+Time         : 10.56s
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python scripts/sample_linkedin_urls.py --n 20
+  'data scientist' in Canada: 10 jobs, 3 companies so far
+  'devops' in Sweden: 10 jobs, 6 companies so far
+  'recruiter' in United Kingdom: 10 jobs, 9 companies so far
+  'accountant' in Canada: 10 jobs, 12 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'accountant' in Netherlands: 0 jobs, 12 companies so far
+  'product manager' in Sweden: 10 jobs, 15 companies so far
+  'backend' in Netherlands: 10 jobs, 18 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'designer' in Remote: 0 jobs, 18 companies so far
+  'analyst' in United States: 10 jobs, 21 companies so far
+  'legal counsel' in Sweden: 10 jobs, 24 companies so far
+  'recruiter' in Netherlands: 10 jobs, 27 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'customer success' in Sweden: 0 jobs, 27 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'hr' in Finland: 0 jobs, 27 companies so far
+  'nurse' in United States: 10 jobs, 30 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'legal counsel' in Singapore: 0 jobs, 30 companies so far
+  'frontend' in Sweden: 10 jobs, 32 companies so far
+  'machine learning' in France: 10 jobs, 35 companies so far
+  'recruiter' in Remote: 10 jobs, 38 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'analyst' in Remote: 0 jobs, 38 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'accountant' in United Kingdom: 0 jobs, 38 companies so far
+  'frontend' in Netherlands: 10 jobs, 41 companies so far
+  'frontend' in Finland: 10 jobs, 44 companies so far
+  'analyst' in Sweden: 10 jobs, 47 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'legal counsel' in United States: 0 jobs, 47 companies so far
+  'product manager' in Ireland: 10 jobs, 50 companies so far
+  'designer' in Sweden: 10 jobs, 53 companies so far
+  'software engineer' in Australia: 10 jobs, 56 companies so far
+  'marketing' in Australia: 10 jobs, 58 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'analyst' in Canada: 0 jobs, 58 companies so far
+  'machine learning' in Ireland: 10 jobs, 60 companies so far
+
+Wrote 20 random job URLs to data/test_urls.txt
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python -m jobsource.eval data/test_urls.txt
+Running the agent on 20 LinkedIn job URLs (concurrency 3)
+
+ 1/20 OK  CorePlan                     https://jobs.ashbyhq.com/coreplan  (11.06s)
+ 2/20 XX  QHeat                        no careers page found  (23.32s)
+ 3/20 OK  Scopely                      https://job-boards.greenhouse.io/scopely  (26.69s)
+ 4/20 OK  Mentimeter                   https://job-boards.eu.greenhouse.io/mentimeter  (16.08s)
+ 5/20 OK  Stellar Recruitment          https://www.stellarrecruitment.com/job-results#/  (39.27s)
+ 6/20 OK  Aimo                         https://career.aimopark.se/jobs  (12.2s)
+ 7/20 OK  Henderson Scott              https://www.hendersonscott.co.uk/work-for-us/  (36.59s)
+ 8/20 OK  RELEX Solutions              https://www.relexsolutions.com/careers/  (19.95s)
+ 9/20 OK  WaarneemApp                  https://info.waarneemapp.nl/jobs  (22.08s)
+10/20 OK  Fin                          https://job-boards.greenhouse.io/intercom  (11.87s)
+11/20 OK  Enterprise Solutions from Mi https://enterprise.recruitee.com/  (25.28s)
+12/20 OK  Cambia Health Solutions      https://cambiahealth.wd504.myworkdayjobs.com/External  (9.59s)
+13/20 OK  U.S. Bank                    https://usbank.wd1.myworkdayjobs.com/US_Bank_Careers  (12.58s)
+14/20 OK  North Mississippi Health Ser https://nmhs.wd108.myworkdayjobs.com/NMHS  (11.71s)
+15/20 ~   The Arcticom Group           https://thearcticomgroup.com/careers/  (46.05s)
+16/20 XX  Qvantum Sverige              no careers page found  (22.56s)
+17/20 OK  MP Materials                 https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=2025028d-7acd-4c20-b3da-c49a0d760dac  (7.75s)
+18/20 OK  Slotmill                     https://slotmill.com/careers  (20.45s)
+19/20 OK  Amazon Web Services (AWS)    https://atoz.amazon/en-us/jobs/teams/amazon-web-services#origurl=https%3A%2F%2Fwww.amazon.jobs%2Fcontent%2Fen%2Fteams%2Famazon-web-services%2F  (28.5s)
+20/20 OK  Grafana Labs                 https://job-boards.greenhouse.io/grafanalabs  (22.01s)
+
+Success rate: 17/20 = 85%   (partial: 1, total time 146s)
+Report: results\20261221-162523\report.md

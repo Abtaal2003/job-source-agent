@@ -1,0 +1,1846 @@
+{
+  "summary": {
+    "total": 20,
+    "success": 16,
+    "success_rate": 0.8,
+    "partial": 2,
+    "linkedin_step_ok": 19,
+    "website_step_ok": 19,
+    "methods": {
+      "homepage_ats": 3,
+      "crawl_ats": 5,
+      "crawl_list": 7,
+      "ats_slug_probe": 1
+    },
+    "ats": {
+      "workable": 1,
+      "recruitee": 2,
+      "self-hosted": 7,
+      "ashby": 1,
+      "workday": 1,
+      "greenhouse": 2,
+      "ukg": 1,
+      "oracle": 1
+    },
+    "failed_stage": {
+      "linkedin": 1,
+      "careers": 3
+    },
+    "avg_seconds": 22.3,
+    "expected_checked": 0,
+    "expected_matched": 0
+  },
+  "results": [
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4502956779/",
+      "job_id": "4502956779",
+      "job_title": "",
+      "company_name": "",
+      "company_linkedin_url": "",
+      "company_website": "",
+      "website_source": "",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "ats_board": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "LinkedIn blocked/unavailable: HTTP 429 (https://www.linkedin.com/jobs/view/4502956779/)",
+      "failed_stage": "linkedin",
+      "elapsed_s": 31.45,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4502956779; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4502956779/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "LinkedIn didn't serve the job page: HTTP 429 (https://www.linkedin.com/jobs/view/4502956779/)",
+          "url": "",
+          "ok": false,
+          "t": 31.45
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: LinkedIn blocked/unavailable: HTTP 429 (https://www.linkedin.com/jobs/view/4502956779/)",
+          "url": "",
+          "ok": false,
+          "t": 31.45
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4495599615/",
+      "job_id": "4495599615",
+      "job_title": "Senior DevOps Engineer",
+      "company_name": "Love2shop",
+      "company_linkedin_url": "https://uk.linkedin.com/company/love2shopofficial",
+      "company_website": "https://business.love2shop.co.uk/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "ats_board": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "homepage unreachable (blocked or down)",
+      "failed_stage": "careers",
+      "elapsed_s": 26.58,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4495599615; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4495599615/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Love2shop | Job: Senior DevOps Engineer",
+          "url": "https://uk.linkedin.com/company/love2shopofficial",
+          "ok": true,
+          "t": 2.99
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://business.love2shop.co.uk/",
+          "url": "https://business.love2shop.co.uk/",
+          "ok": true,
+          "t": 8.45
+        },
+        {
+          "stage": "careers",
+          "message": "Homepage didn't load (403); trying the usual careers addresses directly",
+          "url": "https://business.love2shop.co.uk/",
+          "ok": false,
+          "t": 17.27
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 25.79
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: homepage unreachable (blocked or down)",
+          "url": "",
+          "ok": false,
+          "t": 26.58
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4489779566/",
+      "job_id": "4489779566",
+      "job_title": "BYD Sales Executive",
+      "company_name": "LSH Auto UK Limited",
+      "company_linkedin_url": "https://uk.linkedin.com/company/lsh-auto-uk-limited",
+      "company_website": "https://linktr.ee/LSHAutoUK",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://apply.workable.com/lsh-auto-1/",
+      "ats_board": "",
+      "status": "success",
+      "method": "homepage_ats",
+      "ats": "workable",
+      "verified": true,
+      "job_count": 43,
+      "note": "workable API: 43 open jobs; the LinkedIn job is on this board",
+      "failed_stage": "",
+      "elapsed_s": 29.56,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4489779566; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4489779566/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: LSH Auto UK Limited | Job: BYD Sales Executive",
+          "url": "https://uk.linkedin.com/company/lsh-auto-uk-limited",
+          "ok": true,
+          "t": 16.36
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://linktr.ee/LSHAutoUK",
+          "url": "https://linktr.ee/LSHAutoUK",
+          "ok": true,
+          "t": 25.65
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage (rendered): 'LSHAutoUK Official: Instagram, X, Facebook | Linktree', 159 links",
+          "url": "https://linktr.ee/LSHAutoUK",
+          "ok": true,
+          "t": 29.23
+        },
+        {
+          "stage": "verify",
+          "message": "workable board https://apply.workable.com/lsh-auto-1/: workable API: 43 open jobs; the LinkedIn job is on this board",
+          "url": "https://apply.workable.com/lsh-auto-1/",
+          "ok": true,
+          "t": 29.56
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://apply.workable.com/lsh-auto-1/",
+          "url": "https://apply.workable.com/lsh-auto-1/",
+          "ok": true,
+          "t": 29.56
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4498535710/",
+      "job_id": "4498535710",
+      "job_title": "Operations Executive (Warehouse)",
+      "company_name": "Avant Arte",
+      "company_linkedin_url": "https://uk.linkedin.com/company/avantarte",
+      "company_website": "https://www.avantarte.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://avantarte.com/careers",
+      "job_list_url": "https://avantarte.recruitee.com/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "recruitee",
+      "verified": true,
+      "job_count": 12,
+      "note": "recruitee API: 12 open jobs; the LinkedIn job is on this board",
+      "failed_stage": "",
+      "elapsed_s": 15.7,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4498535710; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4498535710/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Avant Arte | Job: Operations Executive (Warehouse)",
+          "url": "https://uk.linkedin.com/company/avantarte",
+          "ok": true,
+          "t": 0.33
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.avantarte.com/",
+          "url": "https://www.avantarte.com/",
+          "ok": true,
+          "t": 14.98
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: \"Avant Arte \u2013 collect art from the world's most exciting artists\", 53 links",
+          "url": "https://avantarte.com/",
+          "ok": true,
+          "t": 15.19
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 15.21
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers at Avant Arte'",
+          "url": "https://avantarte.com/careers",
+          "ok": null,
+          "t": 15.34
+        },
+        {
+          "stage": "verify",
+          "message": "recruitee board https://avantarte.recruitee.com/: recruitee API: 12 open jobs; the LinkedIn job is on this board",
+          "url": "https://avantarte.recruitee.com/",
+          "ok": true,
+          "t": 15.7
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://avantarte.recruitee.com/",
+          "url": "https://avantarte.recruitee.com/",
+          "ok": true,
+          "t": 15.7
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4470763174/",
+      "job_id": "4470763174",
+      "job_title": "Sp\u00e9cialiste principal.e DevOps //  Senior DevOps Specialist",
+      "company_name": "SSENSE",
+      "company_linkedin_url": "https://ca.linkedin.com/company/ssense_2",
+      "company_website": "https://www.ssense.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.ssense.com/",
+      "job_list_url": "https://careers.ssense.com/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 10 job links, 7 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 31.84,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4470763174; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4470763174/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: SSENSE | Job: Sp\u00e9cialiste principal.e DevOps //  Senior DevOps Specialist",
+          "url": "https://ca.linkedin.com/company/ssense_2",
+          "ok": true,
+          "t": 15.16
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.ssense.com",
+          "url": "https://www.ssense.com",
+          "ok": true,
+          "t": 17.97
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Luxury fashion & independent designers | SSENSE', 65 links",
+          "url": "https://www.ssense.com/en-fi",
+          "ok": true,
+          "t": 18.07
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'careers' (20)",
+          "url": "",
+          "ok": null,
+          "t": 18.08
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'careers' -> 'WELCOME TO OUR CAREERS PAGE - SSENSE'",
+          "url": "https://careers.ssense.com/",
+          "ok": null,
+          "t": 19.21
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 10 job links, 7 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://careers.ssense.com/",
+          "ok": true,
+          "t": 19.26
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.ssense.com/",
+          "ok": null,
+          "t": 23.63
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Jobs' -> 'Current job openings - SSENSE'",
+          "url": "https://careers.ssense.com/jobs",
+          "ok": null,
+          "t": 24.72
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.ssense.com/jobs",
+          "ok": null,
+          "t": 28.58
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Lead Corporate Accountant' -> 'Lead Corporate Accountant - SSENSE'",
+          "url": "https://careers.ssense.com/jobs/756620-lead-corporate-accountant",
+          "ok": null,
+          "t": 29.92
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Senior Accounting Analyst' -> 'Senior Accounting Analyst - SSENSE'",
+          "url": "https://careers.ssense.com/jobs/756719-senior-accounting-analyst",
+          "ok": null,
+          "t": 31.04
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://careers.ssense.com/",
+          "url": "https://careers.ssense.com/",
+          "ok": true,
+          "t": 31.05
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://careers.ssense.com/",
+          "url": "https://careers.ssense.com/",
+          "ok": true,
+          "t": 31.84
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4473543452/",
+      "job_id": "4473543452",
+      "job_title": "DevOps Engineer - C#",
+      "company_name": "Grid Dynamics",
+      "company_linkedin_url": "https://www.linkedin.com/company/grid-dynamics",
+      "company_website": "https://griddynamics.com/",
+      "website_source": "domain_guess",
+      "apply_url": "",
+      "careers_page": "https://www.griddynamics.com/careers",
+      "job_list_url": "https://www.griddynamics.com/careers",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 35 job links, 0 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 37.97,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4473543452; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4473543452/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Grid Dynamics | Job: DevOps Engineer - C#",
+          "url": "https://www.linkedin.com/company/grid-dynamics",
+          "ok": true,
+          "t": 6.42
+        },
+        {
+          "stage": "website",
+          "message": "LinkedIn company page: no website listed on the LinkedIn company page",
+          "url": "https://www.linkedin.com/company/grid-dynamics",
+          "ok": false,
+          "t": 15.02
+        },
+        {
+          "stage": "website",
+          "message": "Trying likely domains for the company name",
+          "url": "",
+          "ok": null,
+          "t": 15.02
+        },
+        {
+          "stage": "website",
+          "message": "Website found by checking likely domains: https://griddynamics.com/",
+          "url": "https://griddynamics.com/",
+          "ok": true,
+          "t": 30.04
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'AI Services Engineered for Enterprise | Grid Dynamics', 82 links",
+          "url": "https://www.griddynamics.com/",
+          "ok": true,
+          "t": 30.05
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Career opportunities' (19); 'Why join our team' (18); 'Discover openings' (8)",
+          "url": "",
+          "ok": null,
+          "t": 30.06
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Career opportunities' -> 'Grid Dynamics Career Opportunities | Careers at Grid Dynamic'",
+          "url": "https://www.griddynamics.com/careers",
+          "ok": null,
+          "t": 30.19
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 35 job links, 0 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.griddynamics.com/careers",
+          "ok": true,
+          "t": 30.31
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.griddynamics.com/careers",
+          "ok": null,
+          "t": 33.22
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Why join our team' -> 'Why Join Grid Dynamics Team | Career at Grid Dynamics'",
+          "url": "https://www.griddynamics.com/careers/why-join-our-team",
+          "ok": null,
+          "t": 34.02
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.griddynamics.com/careers/why-join-our-team",
+          "ok": null,
+          "t": 36.63
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://www.griddynamics.com/careers",
+          "url": "https://www.griddynamics.com/careers",
+          "ok": true,
+          "t": 36.72
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.griddynamics.com/careers",
+          "url": "https://www.griddynamics.com/careers",
+          "ok": true,
+          "t": 37.97
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4434953668/",
+      "job_id": "4434953668",
+      "job_title": "Senior Backend Software Engineer",
+      "company_name": "LVIS",
+      "company_linkedin_url": "https://www.linkedin.com/company/lvis",
+      "company_website": "https://www.lviscorp.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://lviscorp.com/en/careers/",
+      "job_list_url": "https://lviscorp.com/en/careers/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 6 job links, 6 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 20.96,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4434953668; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4434953668/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: LVIS | Job: Senior Backend Software Engineer",
+          "url": "https://www.linkedin.com/company/lvis",
+          "ok": true,
+          "t": 9.64
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.lviscorp.com",
+          "url": "https://www.lviscorp.com",
+          "ok": true,
+          "t": 17.41
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'See The Invisible With NeuroMatch | LVIS Corporation', 41 links",
+          "url": "https://lviscorp.com/en/",
+          "ok": true,
+          "t": 19.48
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (18)",
+          "url": "",
+          "ok": null,
+          "t": 19.49
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers | LVIS Corporation'",
+          "url": "https://lviscorp.com/en/careers/",
+          "ok": null,
+          "t": 19.71
+        },
+        {
+          "stage": "verify",
+          "message": "workable board https://apply.workable.com/j/: workable board did not load: non-html content: application/json; charset=utf-8",
+          "url": "https://apply.workable.com/j/",
+          "ok": false,
+          "t": 20.04
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 6 job links, 6 with role titles; the LinkedIn job is listed here",
+          "url": "https://lviscorp.com/en/careers/",
+          "ok": true,
+          "t": 20.09
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://lviscorp.com/en/careers/",
+          "url": "https://lviscorp.com/en/careers/",
+          "ok": true,
+          "t": 20.96
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4492123805/",
+      "job_id": "4492123805",
+      "job_title": "Data Analyst - SG Business Intelligence",
+      "company_name": "Shopee",
+      "company_linkedin_url": "https://sg.linkedin.com/company/shopee",
+      "company_website": "https://careers.shopee.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.shopee.sg/jobs",
+      "job_list_url": "https://careers.shopee.sg/jobs",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 42.6,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4492123805; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4492123805/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Shopee | Job: Data Analyst - SG Business Intelligence",
+          "url": "https://sg.linkedin.com/company/shopee",
+          "ok": true,
+          "t": 0.34
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://careers.shopee.com/",
+          "url": "http://careers.shopee.com/",
+          "ok": true,
+          "t": 3.22
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage (rendered): 'Shopee Careers - Create Impact That Lasts | Shopee Singapore', 22 links",
+          "url": "https://careers.shopee.sg/",
+          "ok": true,
+          "t": 12.12
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Jobs' (28); 'Early Careers' (20); 'How We Hire' (10)",
+          "url": "",
+          "ok": null,
+          "t": 12.13
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Jobs' -> 'Shopee Careers - Jobs | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/jobs",
+          "ok": null,
+          "t": 18.12
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Early Careers' -> 'Shopee Careers - Early Careers | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/early-careers",
+          "ok": null,
+          "t": 22.72
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'How We Hire' -> 'Shopee Careers - How We Hire | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/how-we-hire",
+          "ok": null,
+          "t": 26.7
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '#LifeAtShopee' -> 'Shopee Careers - Life at Shopee | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/life-at-shopee",
+          "ok": null,
+          "t": 32.37
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Business Development & Partnerships' -> 'Create Impact That Lasts | Shopee Careers'",
+          "url": "https://careers.shopee.sg/our-teams/bd",
+          "ok": null,
+          "t": 33.08
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.shopee.sg/our-teams/bd",
+          "ok": null,
+          "t": 37.11
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Business Intelligence & Data' -> 'Create Impact That Lasts | Shopee Careers'",
+          "url": "https://careers.shopee.sg/our-teams/bi",
+          "ok": null,
+          "t": 37.4
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.shopee.sg/our-teams/bi",
+          "ok": null,
+          "t": 40.81
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Cross-border' -> 'Create Impact That Lasts | Shopee Careers'",
+          "url": "https://careers.shopee.sg/our-teams/cross-border",
+          "ok": null,
+          "t": 41.1
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://careers.shopee.sg/jobs",
+          "ok": null,
+          "t": 41.1
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 41.1
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://careers.shopee.sg/jobs",
+          "url": "https://careers.shopee.sg/jobs",
+          "ok": false,
+          "t": 42.6
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4502718892/",
+      "job_id": "4502718892",
+      "job_title": "Growth Marketeer, Online (f/m/x)",
+      "company_name": "HelloFresh",
+      "company_linkedin_url": "https://de.linkedin.com/company/hellofresh",
+      "company_website": "https://www.hellofresh.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.hellofresh.com/global/en",
+      "job_list_url": "https://careers.hellofresh.com/global/en",
+      "ats_board": "https://job-boards.greenhouse.io/hellofresh",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 5 job links, 5 with role titles; the same jobs are on greenhouse: https://job-boards.greenhouse.io/hellofresh",
+      "failed_stage": "",
+      "elapsed_s": 50.47,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4502718892; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4502718892/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: HelloFresh | Job: Growth Marketeer, Online (f/m/x)",
+          "url": "https://de.linkedin.com/company/hellofresh",
+          "ok": true,
+          "t": 2.91
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.hellofresh.com/careers/?utm_source=linkedin&utm_campaign=companyprofile&utm_medium=socialorg",
+          "url": "https://www.hellofresh.com/careers/?utm_source=linkedin&utm_campaign=companyprofile&utm_medium=socialorg",
+          "ok": true,
+          "t": 5.72
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'HelloFresh\u00ae Meal Kits | Free Breakfast for Life + 10 Free Meals', 48 links",
+          "url": "https://www.hellofresh.com/",
+          "ok": true,
+          "t": 5.83
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (20)",
+          "url": "",
+          "ok": null,
+          "t": 5.84
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers at HelloFresh | HelloFresh jobs'",
+          "url": "https://careers.hellofresh.com/global/en",
+          "ok": null,
+          "t": 6.95
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.hellofresh.com/global/en",
+          "ok": null,
+          "t": 12.62
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 5 job links, 5 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://careers.hellofresh.com/global/en",
+          "ok": true,
+          "t": 12.71
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Search Jobs' -> 'Roles  | Find available job openings at HelloFresh' (rendered)",
+          "url": "https://careers.hellofresh.com/global/en/search-results",
+          "ok": null,
+          "t": 18.85
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Apply Now Senior IT Engineer, MDM Tech (' -> '' (rendered)",
+          "url": "https://careers.hellofresh.com/global/en/apply?jobSeqNo=HELLGLOBAL8066652EXTERNALENGLOBAL&step=1&stepname=personalInformation",
+          "ok": null,
+          "t": 33.13
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Apply Now Senior IT Engineer, MDM Tech' -> '' (rendered)",
+          "url": "https://careers.hellofresh.com/global/en/apply?jobSeqNo=HELLGLOBAL8066655EXTERNALENGLOBAL&step=1&stepname=personalInformation",
+          "ok": null,
+          "t": 47.44
+        },
+        {
+          "stage": "careers",
+          "message": "Time budget (40s) used up",
+          "url": "",
+          "ok": null,
+          "t": 47.46
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://careers.hellofresh.com/global/en",
+          "url": "https://careers.hellofresh.com/global/en",
+          "ok": true,
+          "t": 47.46
+        },
+        {
+          "stage": "verify",
+          "message": "The LinkedIn job is also on the greenhouse board behind this page: https://job-boards.greenhouse.io/hellofresh (335 open jobs)",
+          "url": "https://job-boards.greenhouse.io/hellofresh",
+          "ok": true,
+          "t": 50.47
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://careers.hellofresh.com/global/en",
+          "url": "https://careers.hellofresh.com/global/en",
+          "ok": true,
+          "t": 50.47
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4503452956/",
+      "job_id": "4503452956",
+      "job_title": "Technical Product Manager",
+      "company_name": "Sentient Foundation",
+      "company_linkedin_url": "https://www.linkedin.com/company/sentient-foundation",
+      "company_website": "https://sentient.foundation/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://jobs.ashbyhq.com/sentient-foundation",
+      "ats_board": "",
+      "status": "success",
+      "method": "homepage_ats",
+      "ats": "ashby",
+      "verified": true,
+      "job_count": 1,
+      "note": "ashby API: 1 open jobs; the LinkedIn job is on this board",
+      "failed_stage": "",
+      "elapsed_s": 15.96,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4503452956; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4503452956/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Sentient Foundation | Job: Technical Product Manager",
+          "url": "https://www.linkedin.com/company/sentient-foundation",
+          "ok": true,
+          "t": 0.85
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://sentient.foundation/",
+          "url": "https://sentient.foundation/",
+          "ok": true,
+          "t": 15.63
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Sentient Foundation | Open-Source AGI', 31 links",
+          "url": "https://sentient.foundation/",
+          "ok": true,
+          "t": 15.79
+        },
+        {
+          "stage": "verify",
+          "message": "ashby board https://jobs.ashbyhq.com/sentient-foundation: ashby API: 1 open jobs; the LinkedIn job is on this board",
+          "url": "https://jobs.ashbyhq.com/sentient-foundation",
+          "ok": true,
+          "t": 15.96
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://jobs.ashbyhq.com/sentient-foundation",
+          "url": "https://jobs.ashbyhq.com/sentient-foundation",
+          "ok": true,
+          "t": 15.96
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4443349198/",
+      "job_id": "4443349198",
+      "job_title": "Performance Marketeer (Paid Social)",
+      "company_name": "Sprints & Sneakers | Growth Marketing Agency | Bcorp",
+      "company_linkedin_url": "https://nl.linkedin.com/company/sprintsandsneakers",
+      "company_website": "https://sprintsandsneakers.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://jobs.sprintsandsneakers.com/",
+      "job_list_url": "https://careers-analytics.recruitee.com/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "recruitee",
+      "verified": true,
+      "job_count": null,
+      "note": "recruitee board (bot check prevented a content check)",
+      "failed_stage": "",
+      "elapsed_s": 9.13,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4443349198; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4443349198/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Sprints & Sneakers | Growth Marketing Agency | Bcorp | Job: Performance Marketeer (Paid Social)",
+          "url": "https://nl.linkedin.com/company/sprintsandsneakers",
+          "ok": true,
+          "t": 0.31
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://sprintsandsneakers.com/",
+          "url": "https://sprintsandsneakers.com/",
+          "ok": true,
+          "t": 3.53
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Growth Marketing Agency | B Corp | Sprints & Sneakers', 23 links",
+          "url": "https://www.sprintsandsneakers.com/",
+          "ok": true,
+          "t": 4.04
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (20)",
+          "url": "",
+          "ok": null,
+          "t": 4.04
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Jobs | Sprints & Sneakers'",
+          "url": "https://jobs.sprintsandsneakers.com/",
+          "ok": null,
+          "t": 4.3
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://jobs.sprintsandsneakers.com/",
+          "ok": null,
+          "t": 8.62
+        },
+        {
+          "stage": "verify",
+          "message": "recruitee board https://careers-analytics.recruitee.com/: recruitee board (bot check prevented a content check)",
+          "url": "https://careers-analytics.recruitee.com/",
+          "ok": true,
+          "t": 9.13
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://careers-analytics.recruitee.com/",
+          "url": "https://careers-analytics.recruitee.com/",
+          "ok": true,
+          "t": 9.13
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4500521908/",
+      "job_id": "4500521908",
+      "job_title": "Comptable / Accountant",
+      "company_name": "Cloud Imperium Games Montreal",
+      "company_linkedin_url": "https://ca.linkedin.com/company/cloud-imperium-games-montreal",
+      "company_website": "https://cloudimperiumgames.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://cloudimperiumgames.com/join-us/studio/atx",
+      "job_list_url": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "workday",
+      "verified": true,
+      "job_count": null,
+      "note": "workday board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 8.4,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4500521908; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4500521908/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Cloud Imperium Games Montreal | Job: Comptable / Accountant",
+          "url": "https://ca.linkedin.com/company/cloud-imperium-games-montreal",
+          "ok": true,
+          "t": 0.37
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://cloudimperiumgames.com/join-us/studio/montreal",
+          "url": "https://cloudimperiumgames.com/join-us/studio/montreal",
+          "ok": true,
+          "t": 3.21
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Home - Cloud Imperium Games', 16 links",
+          "url": "https://cloudimperiumgames.com/",
+          "ok": true,
+          "t": 3.81
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Join us 52' (19); 'Work with us' (18)",
+          "url": "",
+          "ok": null,
+          "t": 3.81
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Join us 52' -> 'Join us - Cloud Imperium Games'",
+          "url": "https://cloudimperiumgames.com/join-us",
+          "ok": null,
+          "t": 4.4
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 9 job links, 1 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://cloudimperiumgames.com/join-us",
+          "ok": true,
+          "t": 4.42
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://cloudimperiumgames.com/join-us",
+          "ok": null,
+          "t": 7.27
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Austin 2 Open positions The capital of T' -> 'Austin, TX - Cloud Imperium Games'",
+          "url": "https://cloudimperiumgames.com/join-us/studio/atx",
+          "ok": null,
+          "t": 7.69
+        },
+        {
+          "stage": "verify",
+          "message": "workday board https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers: workday board loads (HTTP 200)",
+          "url": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers",
+          "ok": true,
+          "t": 8.4
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers",
+          "url": "https://cloudimperiumgames.wd503.myworkdayjobs.com/CIG_Global_Careers",
+          "ok": true,
+          "t": 8.4
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4492882642/",
+      "job_id": "4492882642",
+      "job_title": "Data Analyst - OpenData Commercial - Asia Pacific",
+      "company_name": "Veeva Systems",
+      "company_linkedin_url": "https://www.linkedin.com/company/veeva-systems",
+      "company_website": "https://www.veeva.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=",
+      "job_list_url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=",
+      "ats_board": "https://jobs.lever.co/veeva",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 60 job links, 8 with role titles; the same jobs are on lever: https://jobs.lever.co/veeva",
+      "failed_stage": "",
+      "elapsed_s": 19.34,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4492882642; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4492882642/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Veeva Systems | Job: Data Analyst - OpenData Commercial - Asia Pacific",
+          "url": "https://www.linkedin.com/company/veeva-systems",
+          "ok": true,
+          "t": 0.42
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.veeva.com",
+          "url": "http://www.veeva.com",
+          "ok": true,
+          "t": 9.45
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Veeva Systems | The Industry Cloud for Life Sciences', 199 links",
+          "url": "https://www.veeva.com/",
+          "ok": true,
+          "t": 9.88
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (20)",
+          "url": "",
+          "ok": null,
+          "t": 9.89
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers at Veeva - Building the Industry Cloud for Life Scie'",
+          "url": "https://careers.veeva.com/",
+          "ok": null,
+          "t": 9.96
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.veeva.com/",
+          "ok": null,
+          "t": 13.08
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Search Jobs' -> 'Search Jobs - Careers at Veeva'",
+          "url": "https://careers.veeva.com/job-search-results/",
+          "ok": null,
+          "t": 13.3
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=",
+          "ok": null,
+          "t": 16.03
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 60 job links, 8 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=",
+          "ok": true,
+          "t": 16.1
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View jobs in Boston \u2192' -> 'Search Jobs - Careers at Veeva'",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Boston",
+          "ok": null,
+          "t": 16.29
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View jobs in Columbus \u2192' -> 'Search Jobs - Careers at Veeva'",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Columbus",
+          "ok": null,
+          "t": 16.61
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View jobs in Kansas City \u2192' -> 'Search Jobs - Careers at Veeva'",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=Kansas+City",
+          "ok": null,
+          "t": 17.02
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=",
+          "ok": true,
+          "t": 17.06
+        },
+        {
+          "stage": "verify",
+          "message": "The LinkedIn job is also on the lever board behind this page: https://jobs.lever.co/veeva (867 open jobs)",
+          "url": "https://jobs.lever.co/veeva",
+          "ok": true,
+          "t": 19.34
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=",
+          "url": "https://careers.veeva.com/job-search-results/?search=&remote=false&ts=&regions=&office_locations=",
+          "ok": true,
+          "t": 19.34
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4472193423/",
+      "job_id": "4472193423",
+      "job_title": "Senior Backend Engineer (Python) - Computer Vision Platform",
+      "company_name": "Scandit",
+      "company_linkedin_url": "https://ch.linkedin.com/company/scandit",
+      "company_website": "https://progressivegrocer.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://job-boards.greenhouse.io/scandit",
+      "ats_board": "",
+      "status": "success",
+      "method": "ats_slug_probe",
+      "ats": "greenhouse",
+      "verified": true,
+      "job_count": 12,
+      "note": "greenhouse board 'scandit' has 12 open jobs, including the LinkedIn job's title",
+      "failed_stage": "",
+      "elapsed_s": 18.84,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4472193423; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4472193423/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Scandit | Job: Senior Backend Engineer (Python) - Computer Vision Platform",
+          "url": "https://ch.linkedin.com/company/scandit",
+          "ok": true,
+          "t": 4.0
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://progressivegrocer.com/retail-2027-vision-powered-store-action",
+          "url": "https://progressivegrocer.com/retail-2027-vision-powered-store-action",
+          "ok": true,
+          "t": 7.14
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Home Page | Progressive Grocer', 115 links",
+          "url": "https://progressivegrocer.com/",
+          "ok": true,
+          "t": 7.3
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 7.31
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 17.42
+        },
+        {
+          "stage": "fallback",
+          "message": "greenhouse board 'scandit' has 12 open jobs, including the LinkedIn job's title",
+          "url": "https://job-boards.greenhouse.io/scandit",
+          "ok": true,
+          "t": 18.84
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://job-boards.greenhouse.io/scandit",
+          "url": "https://job-boards.greenhouse.io/scandit",
+          "ok": true,
+          "t": 18.84
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4487843069/",
+      "job_id": "4487843069",
+      "job_title": "Senior DevOps / Cloud Engineer",
+      "company_name": "Aimo",
+      "company_linkedin_url": "https://se.linkedin.com/company/aimo-nordic",
+      "company_website": "https://www.aimo.se/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://career.aimopark.se/jobs",
+      "job_list_url": "https://career.aimopark.se/jobs",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 7 job links, 2 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 4.99,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4487843069; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4487843069/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Aimo | Job: Senior DevOps / Cloud Engineer",
+          "url": "https://se.linkedin.com/company/aimo-nordic",
+          "ok": true,
+          "t": 0.31
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.aimo.se",
+          "url": "http://www.aimo.se",
+          "ok": true,
+          "t": 3.65
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Alla dina mobilitetsbehov under ett tak - Aimo', 43 links",
+          "url": "https://www.aimo.se/",
+          "ok": true,
+          "t": 3.78
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Karri\u00e4r' (28)",
+          "url": "",
+          "ok": null,
+          "t": 3.78
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Karri\u00e4r' -> 'Lediga jobb - Aimo'",
+          "url": "https://career.aimopark.se/jobs",
+          "ok": null,
+          "t": 3.84
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 7 job links, 2 with role titles; the LinkedIn job is listed here",
+          "url": "https://career.aimopark.se/jobs",
+          "ok": true,
+          "t": 3.88
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://career.aimopark.se/jobs",
+          "url": "https://career.aimopark.se/jobs",
+          "ok": true,
+          "t": 4.99
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4498841219/",
+      "job_id": "4498841219",
+      "job_title": "Director of Brand & Demand Generation",
+      "company_name": "PLASKOLITE",
+      "company_linkedin_url": "https://www.linkedin.com/company/plaskolite-llc",
+      "company_website": "https://plaskolite.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://plaskolite.com/about/careers",
+      "job_list_url": "https://recruiting.ultipro.com/PLA1018PSK/JobBoard/1288925e-295c-4ebf-9900-53a08aba4bef",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "ukg",
+      "verified": true,
+      "job_count": null,
+      "note": "ukg board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 12.24,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4498841219; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4498841219/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: PLASKOLITE | Job: Director of Brand & Demand Generation",
+          "url": "https://www.linkedin.com/company/plaskolite-llc",
+          "ok": true,
+          "t": 0.31
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://plaskolite.com/",
+          "url": "https://plaskolite.com/",
+          "ok": true,
+          "t": 8.39
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Thermoplastic Sheet, Polymer & Lighting Solutions | Plaskolite', 84 links",
+          "url": "https://plaskolite.com/",
+          "ok": true,
+          "t": 9.3
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (18)",
+          "url": "",
+          "ok": null,
+          "t": 9.31
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers'",
+          "url": "https://plaskolite.com/about/careers",
+          "ok": null,
+          "t": 9.86
+        },
+        {
+          "stage": "verify",
+          "message": "ukg board https://recruiting.ultipro.com/PLA1018PSK/JobBoard/1288925e-295c-4ebf-9900-53a08aba4bef: ukg board loads (HTTP 200)",
+          "url": "https://recruiting.ultipro.com/PLA1018PSK/JobBoard/1288925e-295c-4ebf-9900-53a08aba4bef",
+          "ok": true,
+          "t": 12.24
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://recruiting.ultipro.com/PLA1018PSK/JobBoard/1288925e-295c-4ebf-9900-53a08aba4bef",
+          "url": "https://recruiting.ultipro.com/PLA1018PSK/JobBoard/1288925e-295c-4ebf-9900-53a08aba4bef",
+          "ok": true,
+          "t": 12.24
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4496930983/",
+      "job_id": "4496930983",
+      "job_title": "Intermediate DevOps Specialist",
+      "company_name": "MDA Space",
+      "company_linkedin_url": "https://ca.linkedin.com/company/mdaspace",
+      "company_website": "https://www.mda.space/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://mda.space/careers",
+      "job_list_url": "https://mda.space/careers",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 29.8,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4496930983; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4496930983/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: MDA Space | Job: Intermediate DevOps Specialist",
+          "url": "https://ca.linkedin.com/company/mdaspace",
+          "ok": true,
+          "t": 1.81
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.mda.space",
+          "url": "http://www.mda.space",
+          "ok": true,
+          "t": 16.74
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Your Trusted Space Mission Partner | MDA Space', 14 links",
+          "url": "https://mda.space/",
+          "ok": true,
+          "t": 17.86
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 17.86
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers | MDA Space'",
+          "url": "https://mda.space/careers",
+          "ok": null,
+          "t": 18.16
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://mda.space/careers",
+          "ok": null,
+          "t": 21.79
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'FR' -> 'Carri\u00e8res | MDA Space'",
+          "url": "https://mda.space/fr/carrieres",
+          "ok": null,
+          "t": 22.21
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://mda.space/fr/carrieres",
+          "ok": null,
+          "t": 26.16
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 26.19
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://mda.space/careers",
+          "ok": null,
+          "t": 28.47
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 28.47
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://mda.space/careers",
+          "url": "https://mda.space/careers",
+          "ok": false,
+          "t": 29.8
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4503096172/",
+      "job_id": "4503096172",
+      "job_title": "Senior Backend Engineer (AI-Driven)",
+      "company_name": "Xebia",
+      "company_linkedin_url": "https://www.linkedin.com/company/xebia",
+      "company_website": "https://xebia.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://xebia.com/careers/",
+      "job_list_url": "https://job-boards.greenhouse.io/xebiaapac",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "greenhouse",
+      "verified": true,
+      "job_count": 1,
+      "note": "greenhouse API: 1 open jobs",
+      "failed_stage": "",
+      "elapsed_s": 15.01,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4503096172; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4503096172/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Xebia | Job: Senior Backend Engineer (AI-Driven)",
+          "url": "https://www.linkedin.com/company/xebia",
+          "ok": true,
+          "t": 3.92
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://xebia.com",
+          "url": "https://xebia.com",
+          "ok": true,
+          "t": 14.39
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Xebia | AI Consulting, Software Engineering & Training', 90 links",
+          "url": "https://xebia.com/",
+          "ok": true,
+          "t": 14.55
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19); 'Life at Xebia' (11)",
+          "url": "",
+          "ok": null,
+          "t": 14.57
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Join Xebia: Top Digital Experts Wanted | People-First Cultur'",
+          "url": "https://xebia.com/careers/",
+          "ok": null,
+          "t": 14.82
+        },
+        {
+          "stage": "verify",
+          "message": "greenhouse board https://job-boards.greenhouse.io/xebiaapac: greenhouse API: 1 open jobs",
+          "url": "https://job-boards.greenhouse.io/xebiaapac",
+          "ok": true,
+          "t": 15.0
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://job-boards.greenhouse.io/xebiaapac",
+          "url": "https://job-boards.greenhouse.io/xebiaapac",
+          "ok": true,
+          "t": 15.01
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4483303207/",
+      "job_id": "4483303207",
+      "job_title": "Software Engineer III - Golang",
+      "company_name": "JPMorganChase",
+      "company_linkedin_url": "https://www.linkedin.com/company/jpmorganchase",
+      "company_website": "https://www.jpmorganchase.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+      "ats_board": "",
+      "status": "success",
+      "method": "homepage_ats",
+      "ats": "oracle",
+      "verified": true,
+      "job_count": null,
+      "note": "oracle board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 13.64,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4483303207; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4483303207/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: JPMorganChase | Job: Software Engineer III - Golang",
+          "url": "https://www.linkedin.com/company/jpmorganchase",
+          "ok": true,
+          "t": 4.35
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.jpmorganchase.com",
+          "url": "http://www.jpmorganchase.com",
+          "ok": true,
+          "t": 12.4
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Home | JPMorganChase', 69 links",
+          "url": "https://www.jpmorganchase.com/",
+          "ok": true,
+          "t": 12.54
+        },
+        {
+          "stage": "verify",
+          "message": "oracle board https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001: oracle board loads (HTTP 200)",
+          "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+          "ok": true,
+          "t": 13.64
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+          "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001",
+          "ok": true,
+          "t": 13.64
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4504574669/",
+      "job_id": "4504574669",
+      "job_title": "Frontend Developer Drupal/React",
+      "company_name": "Codefield",
+      "company_linkedin_url": "https://nl.linkedin.com/company/codefield",
+      "company_website": "https://www.codefield.nl/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://codefield.nl/vacatures",
+      "job_list_url": "https://codefield.nl/vacatures",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 5 job links, 5 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 10.91,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4504574669; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4504574669/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Codefield | Job: Frontend Developer Drupal/React",
+          "url": "https://nl.linkedin.com/company/codefield",
+          "ok": true,
+          "t": 1.98
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.codefield.nl",
+          "url": "http://www.codefield.nl",
+          "ok": true,
+          "t": 7.47
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Developers community en IT detachering Utrecht | codefield.nl', 20 links",
+          "url": "https://codefield.nl/",
+          "ok": true,
+          "t": 8.05
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Vacatures' (19); 'Azure Cloud Developer \u20ac 5.000 ' (7); 'Frontend Developer (Drupal / R' (7)",
+          "url": "",
+          "ok": null,
+          "t": 8.05
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Vacatures' -> 'Developer vacatures in Utrecht | codefield.nl'",
+          "url": "https://codefield.nl/vacatures",
+          "ok": null,
+          "t": 8.12
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 5 job links, 5 with role titles; the LinkedIn job is listed here",
+          "url": "https://codefield.nl/vacatures",
+          "ok": true,
+          "t": 8.13
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://codefield.nl/vacatures",
+          "url": "https://codefield.nl/vacatures",
+          "ok": true,
+          "t": 10.91
+        }
+      ]
+    }
+  ]
+}

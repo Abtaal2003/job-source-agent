@@ -1,0 +1,2058 @@
+{
+  "summary": {
+    "total": 20,
+    "success": 9,
+    "success_rate": 0.45,
+    "partial": 8,
+    "linkedin_step_ok": 20,
+    "website_step_ok": 19,
+    "methods": {
+      "crawl_list": 6,
+      "homepage_ats": 1,
+      "crawl_ats": 2
+    },
+    "ats": {
+      "self-hosted": 6,
+      "workday": 1,
+      "workable": 1,
+      "personio": 1
+    },
+    "failed_stage": {
+      "careers": 10,
+      "website": 1
+    },
+    "avg_seconds": 26.4,
+    "expected_checked": 0,
+    "expected_matched": 0
+  },
+  "results": [
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4495029922/",
+      "job_id": "4495029922",
+      "job_title": "Senior Legal Counsel",
+      "company_name": "MAM Gruppe",
+      "company_linkedin_url": "https://uk.linkedin.com/company/mam-gruppe",
+      "company_website": "https://mamgruppe.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.mamgruppe.com/cm/candidates/jobs",
+      "job_list_url": "https://www.mamgruppe.com/cm/candidates/jobs",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 6 job links, 6 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 15.1,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4495029922; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4495029922/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: MAM Gruppe | Job: Senior Legal Counsel",
+          "url": "https://uk.linkedin.com/company/mam-gruppe",
+          "ok": true,
+          "t": 0.4
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://mamgruppe.com",
+          "url": "http://mamgruppe.com",
+          "ok": true,
+          "t": 7.63
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'MAM Gruppe | Specialist Recruitment Agency Germany - MAM Gruppe', 24 links",
+          "url": "https://www.mamgruppe.com/",
+          "ok": true,
+          "t": 8.79
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Latest Jobs' (17)",
+          "url": "",
+          "ok": null,
+          "t": 8.8
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Latest Jobs' -> 'View jobs - MAM Gruppe'",
+          "url": "https://www.mamgruppe.com/cm/candidates/jobs",
+          "ok": null,
+          "t": 9.38
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 6 job links, 6 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.mamgruppe.com/cm/candidates/jobs",
+          "ok": true,
+          "t": 9.45
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.mamgruppe.com/cm/candidates/jobs",
+          "ok": null,
+          "t": 13.92
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://www.mamgruppe.com/cm/candidates/jobs",
+          "url": "https://www.mamgruppe.com/cm/candidates/jobs",
+          "ok": true,
+          "t": 13.98
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.mamgruppe.com/cm/candidates/jobs",
+          "url": "https://www.mamgruppe.com/cm/candidates/jobs",
+          "ok": true,
+          "t": 15.1
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4494761764/",
+      "job_id": "4494761764",
+      "job_title": "Software Engineer - ShopeePay",
+      "company_name": "Shopee",
+      "company_linkedin_url": "https://sg.linkedin.com/company/shopee",
+      "company_website": "https://careers.shopee.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.shopee.sg/jobs",
+      "job_list_url": "https://careers.shopee.sg/jobs",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 62.56,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4494761764; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4494761764/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Shopee | Job: Software Engineer - ShopeePay",
+          "url": "https://sg.linkedin.com/company/shopee",
+          "ok": true,
+          "t": 2.61
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://careers.shopee.com/",
+          "url": "http://careers.shopee.com/",
+          "ok": true,
+          "t": 10.84
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage (rendered): 'Shopee Careers - Create Impact That Lasts | Shopee Singapore', 22 links",
+          "url": "https://careers.shopee.sg/",
+          "ok": true,
+          "t": 19.86
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Jobs' (28); 'Early Careers' (20); 'How We Hire' (10)",
+          "url": "",
+          "ok": null,
+          "t": 19.86
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Jobs' -> 'Shopee Careers - Jobs | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/jobs",
+          "ok": null,
+          "t": 25.77
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Early Careers' -> 'Shopee Careers - Early Careers | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/early-careers",
+          "ok": null,
+          "t": 30.44
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'How We Hire' -> 'Shopee Careers - How We Hire | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/how-we-hire",
+          "ok": null,
+          "t": 34.98
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '#LifeAtShopee' -> 'Shopee Careers - Life at Shopee | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/life-at-shopee",
+          "ok": null,
+          "t": 40.03
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Business Development & Partnerships' -> 'Shopee Careers - Business Development and Partnerships | Sho' (rendered)",
+          "url": "https://careers.shopee.sg/our-teams/bd",
+          "ok": null,
+          "t": 44.9
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Business Intelligence & Data' -> 'Shopee Careers - Business Intelligence & Data | Shopee Singa' (rendered)",
+          "url": "https://careers.shopee.sg/our-teams/bi",
+          "ok": null,
+          "t": 48.78
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Cross-border' -> 'Shopee Careers - Cross-Border | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/our-teams/cross-border",
+          "ok": null,
+          "t": 53.7
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Engineering' -> 'Shopee Careers - Engineering | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/our-teams/eng",
+          "ok": null,
+          "t": 57.9
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Finance' -> 'Shopee Careers - Finance | Shopee Singapore' (rendered)",
+          "url": "https://careers.shopee.sg/our-teams/finance",
+          "ok": null,
+          "t": 62.29
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://careers.shopee.sg/jobs",
+          "ok": null,
+          "t": 62.36
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 62.36
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://careers.shopee.sg/jobs",
+          "url": "https://careers.shopee.sg/jobs",
+          "ok": false,
+          "t": 62.56
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4501301775/",
+      "job_id": "4501301775",
+      "job_title": "Software Engineer 2",
+      "company_name": "Illumina",
+      "company_linkedin_url": "https://www.linkedin.com/company/illumina",
+      "company_website": "https://www.illumina.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
+      "ats_board": "",
+      "status": "success",
+      "method": "homepage_ats",
+      "ats": "workday",
+      "verified": true,
+      "job_count": null,
+      "note": "workday board loads (HTTP 200)",
+      "failed_stage": "",
+      "elapsed_s": 19.52,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4501301775; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4501301775/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Illumina | Job: Software Engineer 2",
+          "url": "https://www.linkedin.com/company/illumina",
+          "ok": true,
+          "t": 4.87
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.illumina.com",
+          "url": "http://www.illumina.com",
+          "ok": true,
+          "t": 18.44
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Illumina | Sequencing and array solutions to fuel genomic discoveries', 254 links",
+          "url": "https://www.illumina.com/",
+          "ok": true,
+          "t": 18.81
+        },
+        {
+          "stage": "verify",
+          "message": "workday board https://illumina.wd1.myworkdayjobs.com/illumina-careers: workday board loads (HTTP 200)",
+          "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
+          "ok": true,
+          "t": 19.52
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://illumina.wd1.myworkdayjobs.com/illumina-careers",
+          "url": "https://illumina.wd1.myworkdayjobs.com/illumina-careers",
+          "ok": true,
+          "t": 19.52
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4503976649/",
+      "job_id": "4503976649",
+      "job_title": "Analyste confirm\u00e9 SOC F/H",
+      "company_name": "Bouygues Telecom",
+      "company_linkedin_url": "https://fr.linkedin.com/company/bouygues-telecom",
+      "company_website": "https://www.corporate.bouyguestelecom.fr/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+      "job_list_url": "https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 32.18,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4503976649; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4503976649/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Bouygues Telecom | Job: Analyste confirm\u00e9 SOC F/H",
+          "url": "https://fr.linkedin.com/company/bouygues-telecom",
+          "ok": true,
+          "t": 0.26
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+          "url": "https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+          "ok": true,
+          "t": 3.2
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Bouygues Telecom, op\u00e9rateur global de communications', 58 links",
+          "url": "https://www.corporate.bouyguestelecom.fr/",
+          "ok": true,
+          "t": 5.94
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 5.94
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Rejoignez Bouygues Telecom !'",
+          "url": "https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+          "ok": null,
+          "t": 16.79
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+          "ok": null,
+          "t": 22.51
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+          "ok": null,
+          "t": 31.05
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 31.05
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+          "url": "https://www.corporate.bouyguestelecom.fr/travailler-ensemble/",
+          "ok": false,
+          "t": 32.18
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4503365795/",
+      "job_id": "4503365795",
+      "job_title": "Senior Legal Counsel Based in London Waterloo",
+      "company_name": "DfT Operator",
+      "company_linkedin_url": "https://www.linkedin.com/company/dft-operator-limited",
+      "company_website": "https://www.gov.uk/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://nationalcareers.service.gov.uk/explore-careers",
+      "job_list_url": "https://nationalcareers.service.gov.uk/explore-careers",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 21.07,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4503365795; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4503365795/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: DfT Operator | Job: Senior Legal Counsel Based in London Waterloo",
+          "url": "https://www.linkedin.com/company/dft-operator-limited",
+          "ok": true,
+          "t": 0.29
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.gov.uk/government/organisations/dft-operator-limited",
+          "url": "https://www.gov.uk/government/organisations/dft-operator-limited",
+          "ok": true,
+          "t": 8.32
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Welcome to GOV.UK', 56 links",
+          "url": "https://www.gov.uk/",
+          "ok": true,
+          "t": 8.37
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Find a job' (22); 'Working, jobs and pensions' (10)",
+          "url": "",
+          "ok": null,
+          "t": 8.37
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Find a job' -> 'Find a job - GOV.UK'",
+          "url": "https://www.gov.uk/find-a-job",
+          "ok": null,
+          "t": 8.74
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.gov.uk/find-a-job",
+          "ok": null,
+          "t": 11.05
+        },
+        {
+          "stage": "careers",
+          "message": "Couldn't load 'Safer Jobs: advice on avoiding job scams' (403)",
+          "url": "http://www.safer-jobs.com/",
+          "ok": false,
+          "t": 15.32
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'National Careers Service: careers advice' -> 'Careers advice - job profiles, information and resources | G'",
+          "url": "https://nationalcareers.service.gov.uk/",
+          "ok": null,
+          "t": 15.86
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://nationalcareers.service.gov.uk/",
+          "ok": null,
+          "t": 19.05
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Explore careers' -> 'Explore careers | Get careers information and advice'",
+          "url": "https://nationalcareers.service.gov.uk/explore-careers",
+          "ok": null,
+          "t": 19.18
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Advertise a job' -> 'Advertise a job - GOV.UK'",
+          "url": "https://www.gov.uk/advertise-job",
+          "ok": null,
+          "t": 19.29
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Working, jobs and pensions' -> 'Working, jobs and pensions - GOV.UK'",
+          "url": "https://www.gov.uk/browse/working",
+          "ok": null,
+          "t": 19.61
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'jobs in Northern Ireland' -> 'JobApplyNI'",
+          "url": "https://www.jobapplyni.com/",
+          "ok": null,
+          "t": 19.89
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://nationalcareers.service.gov.uk/explore-careers",
+          "ok": null,
+          "t": 19.92
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 19.92
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://nationalcareers.service.gov.uk/explore-careers",
+          "url": "https://nationalcareers.service.gov.uk/explore-careers",
+          "ok": false,
+          "t": 21.07
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4497343442/",
+      "job_id": "4497343442",
+      "job_title": "Financial Accountant",
+      "company_name": "Hays",
+      "company_linkedin_url": "https://uk.linkedin.com/company/hays",
+      "company_website": "https://www.haysplc.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://careers.hays.co.uk/",
+      "job_list_url": "https://careers.hays.co.uk/",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 67.45,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4497343442; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4497343442/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Hays | Job: Financial Accountant",
+          "url": "https://uk.linkedin.com/company/hays",
+          "ok": true,
+          "t": 0.28
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.haysplc.com",
+          "url": "http://www.haysplc.com",
+          "ok": true,
+          "t": 10.34
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Hays - Working for your tomorrow', 142 links",
+          "url": "https://www.haysplc.com/",
+          "ok": true,
+          "t": 10.73
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Working at Hays' (9)",
+          "url": "",
+          "ok": null,
+          "t": 10.74
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Working at Hays' -> 'Welcome (Expert LR Web1.0) - Hays PLC' (rendered)",
+          "url": "https://careers.hays.co.uk/",
+          "ok": null,
+          "t": 15.21
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Hays PLC' -> 'Welcome (Expert LR Web1.0) - Hays PLC' (rendered)",
+          "url": "https://careers.hays.co.uk/web/guest",
+          "ok": null,
+          "t": 18.67
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Welcome (Expert LR Web1.0)' -> 'Welcome (Expert LR Web1.0) - Hays PLC' (rendered)",
+          "url": "https://careers.hays.co.uk/web/guest/home",
+          "ok": null,
+          "t": 22.59
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 22.6
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://careers.hays.co.uk/",
+          "ok": null,
+          "t": 65.33
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 65.33
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://careers.hays.co.uk/",
+          "url": "https://careers.hays.co.uk/",
+          "ok": false,
+          "t": 67.45
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4488375715/",
+      "job_id": "4488375715",
+      "job_title": "Data Scientist Confirm\u00e9 - H/F - CDI",
+      "company_name": "Talan",
+      "company_linkedin_url": "https://fr.linkedin.com/company/talan",
+      "company_website": "https://www.talan.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.talan.com/global/en/our-job-offers",
+      "job_list_url": "https://www.talan.com/global/en/our-job-offers",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 11 job links, 11 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 13.28,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4488375715; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4488375715/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Talan | Job: Data Scientist Confirm\u00e9 - H/F - CDI",
+          "url": "https://fr.linkedin.com/company/talan",
+          "ok": true,
+          "t": 1.32
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.talan.com",
+          "url": "http://www.talan.com",
+          "ok": true,
+          "t": 4.44
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Management, AI and Data Consulting Firm | Talan', 47 links",
+          "url": "https://www.talan.com/global/en",
+          "ok": true,
+          "t": 4.79
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Our job offers' (10); 'Careers' (10)",
+          "url": "",
+          "ok": null,
+          "t": 4.79
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Our job offers' -> 'Our job offers | Talan'",
+          "url": "https://www.talan.com/global/en/our-job-offers",
+          "ok": null,
+          "t": 4.91
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 11 job links, 11 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.talan.com/global/en/our-job-offers",
+          "ok": true,
+          "t": 4.98
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.talan.com/global/en/our-job-offers",
+          "ok": null,
+          "t": 9.35
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://www.talan.com/global/en/our-job-offers",
+          "url": "https://www.talan.com/global/en/our-job-offers",
+          "ok": true,
+          "t": 9.7
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.talan.com/global/en/our-job-offers",
+          "url": "https://www.talan.com/global/en/our-job-offers",
+          "ok": true,
+          "t": 13.28
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4501191240/",
+      "job_id": "4501191240",
+      "job_title": "Visual Designer",
+      "company_name": "Marimekko",
+      "company_linkedin_url": "https://fi.linkedin.com/company/marimekko",
+      "company_website": "https://www.marimekko.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.marimekko.com/fi_fi/about-us/careers",
+      "job_list_url": "https://www.marimekko.com/fi_fi/about-us/careers",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 27.17,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4501191240; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4501191240/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Marimekko | Job: Visual Designer",
+          "url": "https://fi.linkedin.com/company/marimekko",
+          "ok": true,
+          "t": 0.26
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.marimekko.com",
+          "url": "http://www.marimekko.com",
+          "ok": true,
+          "t": 3.17
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Tervetuloa ostoksille - Suomalainen designyritys | Marimekko', 32 links",
+          "url": "https://www.marimekko.com/fi_fi",
+          "ok": true,
+          "t": 4.02
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 4.03
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Marimekko | Marimekko' (rendered)",
+          "url": "https://www.marimekko.com/fi_fi/about-us/careers",
+          "ok": null,
+          "t": 9.34
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Marimekko | Marimekko' (rendered)",
+          "url": "https://www.marimekko.com/fi_fi/about/careers",
+          "ok": null,
+          "t": 13.29
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Marimekko | Marimekko' (rendered)",
+          "url": "https://www.marimekko.com/fi_fi/careers",
+          "ok": null,
+          "t": 16.89
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Marimekko | Marimekko' (rendered)",
+          "url": "https://www.marimekko.com/fi_fi/careers/jobs",
+          "ok": null,
+          "t": 20.88
+        },
+        {
+          "stage": "careers",
+          "message": "Opened '[guess]' -> 'Marimekko | Marimekko' (rendered)",
+          "url": "https://www.marimekko.com/fi_fi/careers/open-positions",
+          "ok": null,
+          "t": 24.92
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://www.marimekko.com/fi_fi/about-us/careers",
+          "ok": null,
+          "t": 24.96
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 24.96
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://www.marimekko.com/fi_fi/about-us/careers",
+          "url": "https://www.marimekko.com/fi_fi/about-us/careers",
+          "ok": false,
+          "t": 27.17
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4460424606/",
+      "job_id": "4460424606",
+      "job_title": "Experience Designer, Handheld Experiences - EA SPORTS\u2122 FC",
+      "company_name": "EA SPORTS",
+      "company_linkedin_url": "https://ca.linkedin.com/company/easports",
+      "company_website": "https://www.easports.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+      "job_list_url": "https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 14 job links, 1 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 42.0,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4460424606; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4460424606/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: EA SPORTS | Job: Experience Designer, Handheld Experiences - EA SPORTS\u2122 FC",
+          "url": "https://ca.linkedin.com/company/easports",
+          "ok": true,
+          "t": 14.74
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.easports.com/careers",
+          "url": "http://www.easports.com/careers",
+          "ok": true,
+          "t": 17.2
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'EA SPORTS\u2122 - It\u2019s In The Game -\\xa0 Electronic Arts', 30 links",
+          "url": "https://www.ea.com/sports",
+          "ok": true,
+          "t": 18.94
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'JOIN THE TEAM' (9)",
+          "url": "",
+          "ok": null,
+          "t": 18.94
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'JOIN THE TEAM' -> 'EA SPORTS\u2122 Video Game Studio \u2013 An Official Electronic Arts S'",
+          "url": "https://www.ea.com/ea-studios/ea-sports",
+          "ok": null,
+          "t": 21.35
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Remote Openings' -> 'Job Search | Electronic Arts'",
+          "url": "https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+          "ok": null,
+          "t": 23.43
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 14 job links, 1 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+          "ok": true,
+          "t": 23.46
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+          "ok": null,
+          "t": 28.69
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Open Roles' -> 'Job Search | Electronic Arts'",
+          "url": "https://jobs.ea.com/en_US/careers/SearchJobs",
+          "ok": null,
+          "t": 30.93
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://jobs.ea.com/en_US/careers/SearchJobs",
+          "ok": null,
+          "t": 36.49
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'EA Careers' -> 'Careers'",
+          "url": "https://www.ea.com/careers",
+          "ok": null,
+          "t": 38.38
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Electronic Arts' -> 'Job Search | Electronic Arts'",
+          "url": "https://jobs.ea.com/en_US/careers",
+          "ok": null,
+          "t": 40.73
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+          "url": "https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+          "ok": true,
+          "t": 40.79
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+          "url": "https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1",
+          "ok": true,
+          "t": 42.0
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4477143341/",
+      "job_id": "4477143341",
+      "job_title": "Lead Machine Learning Engineer, AI",
+      "company_name": "Zaizi",
+      "company_linkedin_url": "https://uk.linkedin.com/company/zaizi",
+      "company_website": "https://www.zaizi.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.zaizi.com/careers/",
+      "job_list_url": "https://apply.workable.com/zaizi/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "workable",
+      "verified": true,
+      "job_count": null,
+      "note": "workable board (bot check prevented a content check)",
+      "failed_stage": "",
+      "elapsed_s": 11.46,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4477143341; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4477143341/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Zaizi | Job: Lead Machine Learning Engineer, AI",
+          "url": "https://uk.linkedin.com/company/zaizi",
+          "ok": true,
+          "t": 0.26
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.zaizi.com",
+          "url": "http://www.zaizi.com",
+          "ok": true,
+          "t": 10.85
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Home - Zaizi', 39 links",
+          "url": "https://www.zaizi.com/",
+          "ok": true,
+          "t": 10.95
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 10.95
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers - Zaizi'",
+          "url": "https://www.zaizi.com/careers/",
+          "ok": null,
+          "t": 11.27
+        },
+        {
+          "stage": "verify",
+          "message": "workable board https://apply.workable.com/zaizi/: workable board (bot check prevented a content check)",
+          "url": "https://apply.workable.com/zaizi/",
+          "ok": true,
+          "t": 11.46
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://apply.workable.com/zaizi/",
+          "url": "https://apply.workable.com/zaizi/",
+          "ok": true,
+          "t": 11.46
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4502376677/",
+      "job_id": "4502376677",
+      "job_title": "Java Developer($5500)",
+      "company_name": "Tap Growth ai",
+      "company_linkedin_url": "https://www.linkedin.com/company/keron-research-labs",
+      "company_website": "",
+      "website_source": "",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "ats_board": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "company website not found",
+      "failed_stage": "website",
+      "elapsed_s": 17.93,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4502376677; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4502376677/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Tap Growth ai | Job: Java Developer($5500)",
+          "url": "https://www.linkedin.com/company/keron-research-labs",
+          "ok": true,
+          "t": 0.26
+        },
+        {
+          "stage": "website",
+          "message": "LinkedIn company page: no website listed on the LinkedIn company page",
+          "url": "https://www.linkedin.com/company/keron-research-labs",
+          "ok": false,
+          "t": 8.52
+        },
+        {
+          "stage": "website",
+          "message": "Trying likely domains for the company name",
+          "url": "",
+          "ok": null,
+          "t": 8.52
+        },
+        {
+          "stage": "website",
+          "message": "Searching the web for 'Tap Growth ai''s website",
+          "url": "",
+          "ok": null,
+          "t": 8.63
+        },
+        {
+          "stage": "website",
+          "message": "Company website not found",
+          "url": "",
+          "ok": false,
+          "t": 16.86
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 16.86
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: company website not found",
+          "url": "",
+          "ok": false,
+          "t": 17.93
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4477069519/",
+      "job_id": "4477069519",
+      "job_title": "Backend Developer",
+      "company_name": "Pro4all",
+      "company_linkedin_url": "https://nl.linkedin.com/company/pro4all",
+      "company_website": "https://www.pro4all.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.pro4all.com/careers",
+      "job_list_url": "https://pro4all.jobs.personio.com/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_ats",
+      "ats": "personio",
+      "verified": true,
+      "job_count": 7,
+      "note": "personio API: 7 open jobs; the LinkedIn job is on this board",
+      "failed_stage": "",
+      "elapsed_s": 3.61,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4477069519; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4477069519/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Pro4all | Job: Backend Developer",
+          "url": "https://nl.linkedin.com/company/pro4all",
+          "ok": true,
+          "t": 0.25
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.pro4all.com",
+          "url": "https://www.pro4all.com",
+          "ok": true,
+          "t": 3.15
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Software ecosystem for Data, Quality and Safety in construction | Pro4', 34 links",
+          "url": "https://www.pro4all.com/",
+          "ok": true,
+          "t": 3.38
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19)",
+          "url": "",
+          "ok": null,
+          "t": 3.39
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers at Pro4all | Join the Team'",
+          "url": "https://www.pro4all.com/careers",
+          "ok": null,
+          "t": 3.56
+        },
+        {
+          "stage": "verify",
+          "message": "personio board https://pro4all.jobs.personio.com/: personio API: 7 open jobs; the LinkedIn job is on this board",
+          "url": "https://pro4all.jobs.personio.com/",
+          "ok": true,
+          "t": 3.61
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://pro4all.jobs.personio.com/",
+          "url": "https://pro4all.jobs.personio.com/",
+          "ok": true,
+          "t": 3.61
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4502074386/",
+      "job_id": "4502074386",
+      "job_title": "Legal Counsel | In-house Lawyer",
+      "company_name": "Reo Group",
+      "company_linkedin_url": "https://au.linkedin.com/company/reo-group-au",
+      "company_website": "https://www.reogroup.com.au/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://reogroup.com.au/applywithus/?unit=km&industry=28854&search=1",
+      "job_list_url": "https://reogroup.com.au/applywithus/?unit=km&industry=28854&search=1",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 35.05,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4502074386; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4502074386/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Reo Group | Job: Legal Counsel | In-house Lawyer",
+          "url": "https://au.linkedin.com/company/reo-group-au",
+          "ok": true,
+          "t": 1.7
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.reogroup.com.au",
+          "url": "http://www.reogroup.com.au",
+          "ok": true,
+          "t": 6.71
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Reo Group - Recruitment | Executive Search | Professional Services', 39 links",
+          "url": "https://reogroup.com.au/",
+          "ok": true,
+          "t": 10.29
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Jobs' (11); 'Transform Your Career Through ' (10); 'Life At Reo' (10)",
+          "url": "",
+          "ok": null,
+          "t": 10.29
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Jobs' -> 'Job Portal - Reo Group'",
+          "url": "https://reogroup.com.au/applywithus/",
+          "ok": null,
+          "t": 11.4
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://reogroup.com.au/applywithus/",
+          "ok": null,
+          "t": 18.86
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Transform Your Career Through Self Maste' -> 'HOME | Stella Petrou Concha'",
+          "url": "https://www.stellapetrouconcha.com.au/",
+          "ok": null,
+          "t": 19.37
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Life At Reo' -> 'Life at Reo - Reo Group'",
+          "url": "https://reogroup.com.au/life-at-reo/",
+          "ok": null,
+          "t": 21.72
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://reogroup.com.au/life-at-reo/",
+          "ok": null,
+          "t": 27.71
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Apply Now' -> 'How we hire - Reo Group'",
+          "url": "https://reogroup.com.au/how-we-hire/",
+          "ok": null,
+          "t": 29.64
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View open roles' -> 'Job Portal - Reo Group'",
+          "url": "https://reogroup.com.au/applywithus/?unit=km&industry=28854&search=1",
+          "ok": null,
+          "t": 31.17
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 31.21
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://reogroup.com.au/applywithus/?unit=km&industry=28854&search=1",
+          "ok": null,
+          "t": 34.06
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 34.06
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://reogroup.com.au/applywithus/?unit=km&industry=28854&search=1",
+          "url": "https://reogroup.com.au/applywithus/?unit=km&industry=28854&search=1",
+          "ok": false,
+          "t": 35.05
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4499241086/",
+      "job_id": "4499241086",
+      "job_title": "Designer, 2 people (Finland & UK)",
+      "company_name": "F-Secure Corporation",
+      "company_linkedin_url": "https://fi.linkedin.com/company/f-secure-corporation",
+      "company_website": "https://www.f-secure.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://company.f-secure.com/en/careers",
+      "job_list_url": "https://company.f-secure.com/en/careers",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 26.67,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4499241086; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4499241086/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: F-Secure Corporation | Job: Designer, 2 people (Finland & UK)",
+          "url": "https://fi.linkedin.com/company/f-secure-corporation",
+          "ok": true,
+          "t": 13.93
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.f-secure.com",
+          "url": "https://www.f-secure.com",
+          "ok": true,
+          "t": 19.34
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Suojaa digitaaliset hetkesi | F\u2011Secure', 73 links",
+          "url": "https://www.f-secure.com/fi",
+          "ok": true,
+          "t": 20.1
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Liity joukkoomme' (8)",
+          "url": "",
+          "ok": null,
+          "t": 20.11
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Liity joukkoomme' -> 'Careers | F\u2011Secure'",
+          "url": "https://company.f-secure.com/en/careers",
+          "ok": null,
+          "t": 20.68
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://company.f-secure.com/en/careers",
+          "ok": null,
+          "t": 24.43
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View job' -> 'MLOps Engineer - F-Secure\\n    | Jobylon'",
+          "url": "https://emp.jobylon.com/jobs/338053-f-secure-mlops-engineer/",
+          "ok": null,
+          "t": 24.56
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View job' -> 'People & Culture Advisor, Rewards - F-Secure\\n    | Jobylon'",
+          "url": "https://emp.jobylon.com/jobs/400002-f-secure-people-culture-advisor-rewards/",
+          "ok": null,
+          "t": 24.92
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'View job' -> 'Machine Learning Engineer (Data) - F-Secure\\n    | Jobylon'",
+          "url": "https://emp.jobylon.com/jobs/400022-f-secure-machine-learning-engineer-data/",
+          "ok": null,
+          "t": 25.29
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 25.32
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://company.f-secure.com/en/careers",
+          "ok": null,
+          "t": 25.84
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 25.84
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://company.f-secure.com/en/careers",
+          "url": "https://company.f-secure.com/en/careers",
+          "ok": false,
+          "t": 26.67
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4184477436/",
+      "job_id": "4184477436",
+      "job_title": "Medior Front-End Developer",
+      "company_name": "DotControl",
+      "company_linkedin_url": "https://nl.linkedin.com/company/dotcontrol",
+      "company_website": "https://www.dotcontrol.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "ats_board": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "no careers page found",
+      "failed_stage": "careers",
+      "elapsed_s": 19.05,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4184477436; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4184477436/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: DotControl | Job: Medior Front-End Developer",
+          "url": "https://nl.linkedin.com/company/dotcontrol",
+          "ok": true,
+          "t": 0.33
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.dotcontrol.com",
+          "url": "http://www.dotcontrol.com",
+          "ok": true,
+          "t": 13.9
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'DotControl', 6 links",
+          "url": "https://dotcontrol.com/",
+          "ok": true,
+          "t": 14.22
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 14.22
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 16.98
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: no careers page found",
+          "url": "",
+          "ok": false,
+          "t": 19.05
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4498166735/",
+      "job_id": "4498166735",
+      "job_title": "Lawyer",
+      "company_name": "Aramex",
+      "company_linkedin_url": "https://ae.linkedin.com/company/aramex",
+      "company_website": "https://aramex.io/",
+      "website_source": "domain_guess",
+      "apply_url": "",
+      "careers_page": "",
+      "job_list_url": "",
+      "ats_board": "",
+      "status": "failed",
+      "method": "",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "no careers page found",
+      "failed_stage": "careers",
+      "elapsed_s": 33.39,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4498166735; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4498166735/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Aramex | Job: Lawyer",
+          "url": "https://ae.linkedin.com/company/aramex",
+          "ok": true,
+          "t": 13.79
+        },
+        {
+          "stage": "website",
+          "message": "LinkedIn company page: no website listed on the LinkedIn company page",
+          "url": "https://ae.linkedin.com/company/aramex",
+          "ok": false,
+          "t": 28.21
+        },
+        {
+          "stage": "website",
+          "message": "Trying likely domains for the company name",
+          "url": "",
+          "ok": null,
+          "t": 28.21
+        },
+        {
+          "stage": "website",
+          "message": "Website found by checking likely domains: https://aramex.io/",
+          "url": "https://aramex.io/",
+          "ok": true,
+          "t": 28.63
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Domain Registered at Safenames', 1 link",
+          "url": "https://aramex.io/",
+          "ok": true,
+          "t": 28.63
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 28.63
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 32.01
+        },
+        {
+          "stage": "done",
+          "message": "FAILED: no careers page found",
+          "url": "",
+          "ok": false,
+          "t": 33.39
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4494624865/",
+      "job_id": "4494624865",
+      "job_title": "Software Engineer API (f/m/d) - Node.js, SQL",
+      "company_name": "smartclip",
+      "company_linkedin_url": "https://de.linkedin.com/company/smartclip",
+      "company_website": "https://www.smartclip.tv/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://smartclip.tv/jobs/",
+      "job_list_url": "https://smartclip.tv/jobs/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 20 job links, 12 with role titles; the LinkedIn job is listed here",
+      "failed_stage": "",
+      "elapsed_s": 8.5,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4494624865; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4494624865/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: smartclip | Job: Software Engineer API (f/m/d) - Node.js, SQL",
+          "url": "https://de.linkedin.com/company/smartclip",
+          "ok": true,
+          "t": 1.62
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.smartclip.tv",
+          "url": "http://www.smartclip.tv",
+          "ok": true,
+          "t": 4.49
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'smartclip: Engineering the future of TV advertising', 26 links",
+          "url": "https://smartclip.tv/",
+          "ok": true,
+          "t": 5.1
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Jobs' (19); 'Blog \u2013 Life at smartclip' (10)",
+          "url": "",
+          "ok": null,
+          "t": 5.11
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Jobs' -> 'Careers | smartclip'",
+          "url": "https://smartclip.tv/jobs/",
+          "ok": null,
+          "t": 7.6
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 20 job links, 12 with role titles; the LinkedIn job is listed here",
+          "url": "https://smartclip.tv/jobs/",
+          "ok": true,
+          "t": 7.66
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://smartclip.tv/jobs/",
+          "url": "https://smartclip.tv/jobs/",
+          "ok": true,
+          "t": 8.5
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4496773887/",
+      "job_id": "4496773887",
+      "job_title": "Designer graphique",
+      "company_name": "Coveo",
+      "company_linkedin_url": "https://ca.linkedin.com/company/coveo",
+      "company_website": "https://www.coveo.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.coveo.com/en/company/careers",
+      "job_list_url": "https://www.coveo.com/en/company/careers",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 14 job links, 4 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 24.56,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4496773887; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4496773887/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Coveo | Job: Designer graphique",
+          "url": "https://ca.linkedin.com/company/coveo",
+          "ok": true,
+          "t": 0.33
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.coveo.com",
+          "url": "http://www.coveo.com",
+          "ok": true,
+          "t": 3.51
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Coveo: AI-Search for Enterprises: The AI Relevance\u2122 Platform', 114 links",
+          "url": "https://www.coveo.com/en",
+          "ok": true,
+          "t": 6.56
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (18)",
+          "url": "",
+          "ok": null,
+          "t": 6.58
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers in AI and SaaS - Coveo'",
+          "url": "https://www.coveo.com/en/company/careers",
+          "ok": null,
+          "t": 7.44
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 14 job links, 4 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.coveo.com/en/company/careers",
+          "ok": true,
+          "t": 7.53
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.coveo.com/en/company/careers",
+          "ok": null,
+          "t": 13.67
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Our job openings' -> 'Careers | Open Position'",
+          "url": "https://www.coveo.com/en/company/careers/open-positions",
+          "ok": null,
+          "t": 14.87
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.coveo.com/en/company/careers/open-positions#t=career-search&numberOfResults=9",
+          "ok": null,
+          "t": 22.14
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Saved Jobs' -> 'Saved Jobs | Careers in AI and SaaS - Coveo'",
+          "url": "https://www.coveo.com/en/company/careers/saved-jobs",
+          "ok": null,
+          "t": 23.28
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://www.coveo.com/en/company/careers",
+          "url": "https://www.coveo.com/en/company/careers",
+          "ok": true,
+          "t": 23.32
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.coveo.com/en/company/careers",
+          "url": "https://www.coveo.com/en/company/careers",
+          "ok": true,
+          "t": 24.56
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4496710039/",
+      "job_id": "4496710039",
+      "job_title": "GL-accountant",
+      "company_name": "Scandia Gear",
+      "company_linkedin_url": "https://nl.linkedin.com/company/scandiagear",
+      "company_website": "https://www.scandiagear.com/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://scandiagear.com/vacancies/",
+      "job_list_url": "https://scandiagear.com/vacancies/",
+      "ats_board": "",
+      "status": "partial",
+      "method": "crawl_careers_page",
+      "ats": "",
+      "verified": false,
+      "job_count": null,
+      "note": "careers page found, but no job list could be confirmed on it",
+      "failed_stage": "careers",
+      "elapsed_s": 27.93,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4496710039; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4496710039/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Scandia Gear | Job: GL-accountant",
+          "url": "https://nl.linkedin.com/company/scandiagear",
+          "ok": true,
+          "t": 6.15
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: http://www.scandiagear.com",
+          "url": "http://www.scandiagear.com",
+          "ok": true,
+          "t": 15.85
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Scandia Gear', 74 links",
+          "url": "https://scandiagear.com/",
+          "ok": true,
+          "t": 16.72
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Vacancies' (19)",
+          "url": "",
+          "ok": null,
+          "t": 16.72
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Vacancies' -> 'Careers at Scandia Gear \u2013 Join Our Global Team'",
+          "url": "https://scandiagear.com/vacancies/",
+          "ok": null,
+          "t": 17.03
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://scandiagear.com/vacancies/",
+          "ok": null,
+          "t": 21.25
+        },
+        {
+          "stage": "careers",
+          "message": "No convincing link left; trying common careers URLs and sitemap",
+          "url": "",
+          "ok": null,
+          "t": 21.36
+        },
+        {
+          "stage": "careers",
+          "message": "careers page found, but no job list could be confirmed on it",
+          "url": "https://scandiagear.com/vacancies/",
+          "ok": null,
+          "t": 23.86
+        },
+        {
+          "stage": "fallback",
+          "message": "Probing common ATSs for a board under the company's name that lists this job",
+          "url": "",
+          "ok": null,
+          "t": 23.86
+        },
+        {
+          "stage": "done",
+          "message": "PARTIAL: https://scandiagear.com/vacancies/",
+          "url": "https://scandiagear.com/vacancies/",
+          "ok": false,
+          "t": 27.93
+        }
+      ]
+    },
+    {
+      "input_url": "https://www.linkedin.com/jobs/view/4499488533/",
+      "job_id": "4499488533",
+      "job_title": "Senior Front-End Developer",
+      "company_name": "Auto & General Australia",
+      "company_linkedin_url": "https://au.linkedin.com/company/a&g-insurance-services",
+      "company_website": "https://www.autogeneral.com.au/",
+      "website_source": "linkedin_company_page",
+      "apply_url": "",
+      "careers_page": "https://www.autogeneral.com.au/careers/",
+      "job_list_url": "https://www.autogeneral.com.au/careers/",
+      "ats_board": "",
+      "status": "success",
+      "method": "crawl_list",
+      "ats": "",
+      "verified": true,
+      "job_count": null,
+      "note": "self-hosted list: 4 job links, 0 with role titles",
+      "failed_stage": "",
+      "elapsed_s": 19.65,
+      "steps": [
+        {
+          "stage": "linkedin",
+          "message": "Job id 4499488533; reading the public job page",
+          "url": "https://www.linkedin.com/jobs/view/4499488533/",
+          "ok": null,
+          "t": 0.0
+        },
+        {
+          "stage": "linkedin",
+          "message": "Company: Auto & General Australia | Job: Senior Front-End Developer",
+          "url": "https://au.linkedin.com/company/a&g-insurance-services",
+          "ok": true,
+          "t": 0.29
+        },
+        {
+          "stage": "website",
+          "message": "Website from LinkedIn company page: https://www.autogeneral.com.au/",
+          "url": "https://www.autogeneral.com.au/",
+          "ok": true,
+          "t": 4.9
+        },
+        {
+          "stage": "careers",
+          "message": "Loaded homepage: 'Auto & General', 40 links",
+          "url": "https://www.autogeneral.com.au/",
+          "ok": true,
+          "t": 5.06
+        },
+        {
+          "stage": "careers",
+          "message": "Best candidate links: 'Careers' (19); 'Career Opportunities' (18); 'Application Tips' (8)",
+          "url": "",
+          "ok": null,
+          "t": 5.06
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Careers' -> 'Careers'",
+          "url": "https://www.autogeneral.com.au/careers/",
+          "ok": null,
+          "t": 5.35
+        },
+        {
+          "stage": "verify",
+          "message": "self-hosted list: 4 job links, 0 with role titles (the LinkedIn job's title isn't on it; checking a few more pages first)",
+          "url": "https://www.autogeneral.com.au/careers/",
+          "ok": true,
+          "t": 5.37
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.autogeneral.com.au/careers/",
+          "ok": null,
+          "t": 7.74
+        },
+        {
+          "stage": "careers",
+          "message": "Opened 'Career Opportunities' -> 'Career Opportunities'",
+          "url": "https://www.autogeneral.com.au/careers/career-opportunities/",
+          "ok": null,
+          "t": 7.86
+        },
+        {
+          "stage": "careers",
+          "message": "Rendered the careers page in a headless browser to see JavaScript-loaded jobs",
+          "url": "https://www.autogeneral.com.au/careers/career-opportunities/",
+          "ok": null,
+          "t": 10.26
+        },
+        {
+          "stage": "verify",
+          "message": "Using the job list found earlier: https://www.autogeneral.com.au/careers/",
+          "url": "https://www.autogeneral.com.au/careers/",
+          "ok": true,
+          "t": 10.3
+        },
+        {
+          "stage": "done",
+          "message": "SUCCESS: https://www.autogeneral.com.au/careers/",
+          "url": "https://www.autogeneral.com.au/careers/",
+          "ok": true,
+          "t": 19.65
+        }
+      ]
+    }
+  ]
+}

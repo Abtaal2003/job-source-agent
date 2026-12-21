@@ -1,0 +1,84 @@
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run pytest -q
+.................................................................................                   [100%]
+============================================ warnings summary ============================================
+.venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent\.venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+81 passed, 1 warning in 13.73s
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python -m jobsource https://www.linkedin.com/jobs/view/4485164474/
+[   0.0s]  - linkedin  Job id 4485164474; reading the public job page
+[   8.8s] OK linkedin  Company: Harvey | Job: Deal Operations Analyst
+[  20.8s] OK website   Website from LinkedIn company page: http://www.harvey.ai
+[  21.0s] OK careers   Loaded homepage: 'Harvey | AI for legal and professional services', 79 links
+[  21.0s]  - careers   Best candidate links: 'Careers → Join our team and he' (19)
+[  21.3s]  - careers   Opened 'Careers → Join our team and help Harvey ' -> 'Careers | Harvey'
+[  24.3s]  - careers   Rendered the careers page in a headless browser to see JavaScript-loaded jobs
+[  24.4s] OK verify    self-hosted list: 204 job links, 193 with role titles; the LinkedIn job is listed here
+[  25.2s] OK verify    The LinkedIn job is also on the ashby board behind this page: https://jobs.ashbyhq.com/harvey (319 open jobs)
+[  25.2s] OK done      SUCCESS: https://www.harvey.ai/careers
+
+Company      : Harvey  (https://www.harvey.ai/)
+Job list page: https://www.harvey.ai/careers
+Job board    : https://jobs.ashbyhq.com/harvey  (the same jobs, on the company's ATS)
+Status       : success  via crawl_list
+Time         : 25.24s
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python scripts/sample_linkedin_urls.py --n 20 --seed 3033 --out data/final2_urls.txt
+  'machine learning' in Singapore: 10 jobs, 3 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'legal counsel' in Ireland: 0 jobs, 3 companies so far
+  'legal counsel' in United Kingdom: 10 jobs, 6 companies so far
+  'analyst' in France: 10 jobs, 9 companies so far
+  'accountant' in Australia: 10 jobs, 12 companies so far
+  'software engineer' in Netherlands: 10 jobs, 14 companies so far
+  'accountant' in Ireland: 10 jobs, 16 companies so far
+  'designer' in Canada: 10 jobs, 19 companies so far
+  'backend' in Netherlands: 10 jobs, 22 companies so far
+  'frontend' in Australia: 10 jobs, 25 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'marketing' in France: 0 jobs, 25 companies so far
+  'operations' in Australia: 10 jobs, 28 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'software engineer' in United Kingdom: 0 jobs, 28 companies so far
+  'devops' in Finland: 10 jobs, 31 companies so far
+  'frontend' in Netherlands: 10 jobs, 34 companies so far
+  'legal counsel' in Australia: 10 jobs, 37 companies so far
+  (LinkedIn answered HTTP 429; slowing down)
+  'accountant' in Remote: 0 jobs, 37 companies so far
+  'designer' in Finland: 10 jobs, 40 companies so far
+  'backend' in Germany: 10 jobs, 43 companies so far
+  'machine learning' in United Kingdom: 10 jobs, 46 companies so far
+  'data scientist' in France: 10 jobs, 49 companies so far
+  'software engineer' in Singapore: 10 jobs, 52 companies so far
+  'accountant' in Netherlands: 10 jobs, 55 companies so far
+  'nurse' in Germany: 10 jobs, 58 companies so far
+  'recruiter' in United Kingdom: 10 jobs, 61 companies so far
+
+Wrote 20 random job URLs to data/final2_urls.txt
+PS C:\Users\Abtaal\Downloads\job-source-agent\job-source-agent> uv run python -m jobsource.eval data/final2_urls.txt
+Running the agent on 20 LinkedIn job URLs (concurrency 3)
+
+ 1/20 OK  MAM Gruppe                   https://www.mamgruppe.com/cm/candidates/jobs  (15.1s)
+ 2/20 OK  Illumina                     https://illumina.wd1.myworkdayjobs.com/illumina-careers  (19.52s)
+ 3/20 ~   DfT Operator                 https://nationalcareers.service.gov.uk/explore-careers  (21.07s)
+ 4/20 ~   Bouygues Telecom             https://www.corporate.bouyguestelecom.fr/travailler-ensemble/  (32.18s)
+ 5/20 OK  Talan                        https://www.talan.com/global/en/our-job-offers  (13.28s)
+ 6/20 ~   Shopee                       https://careers.shopee.sg/jobs  (62.56s)
+ 7/20 ~   Marimekko                    https://www.marimekko.com/fi_fi/about-us/careers  (27.17s)
+ 8/20 OK  Zaizi                        https://apply.workable.com/zaizi/  (11.46s)
+ 9/20 OK  EA SPORTS                    https://jobs.ea.com/en_US/careers/Home/?4538=8382&4538_format=3021&4539=51028&4539_format=3022&listFilterMode=1  (42.0s)
+10/20 ~   Hays                         https://careers.hays.co.uk/  (67.45s)
+11/20 OK  Pro4all                      https://pro4all.jobs.personio.com/  (3.61s)
+12/20 XX  Tap Growth ai                company website not found  (17.93s)
+13/20 ~   F-Secure Corporation         https://company.f-secure.com/en/careers  (26.67s)
+14/20 XX  DotControl                   no careers page found  (19.05s)
+15/20 ~   Reo Group                    https://reogroup.com.au/applywithus/?unit=km&industry=28854&search=1  (35.05s)
+16/20 OK  smartclip                    https://smartclip.tv/jobs/  (8.5s)
+17/20 OK  Coveo                        https://www.coveo.com/en/company/careers  (24.56s)
+18/20 XX  Aramex                       no careers page found  (33.39s)
+19/20 ~   Scandia Gear                 https://scandiagear.com/vacancies/  (27.93s)
+20/20 OK  Auto & General Australia     https://www.autogeneral.com.au/careers/  (19.65s)
+
+Success rate: 9/20 = 45%   (partial: 8, total time 188s)
+Report: results\20261221-165653\report.md
